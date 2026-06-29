@@ -6,14 +6,10 @@ export default function ProfileHighlights() {
           <div className="surface-card__body stack-sm">
             <p className="eyebrow">Currently</p>
             <p className="body-text">
-              Looking for opportunities in Product, Operations, or{" "}
-              <a
-                href="/the-case-for-deployment-strategists"
-                className="inline-link"
-              >
-                Deployment Strategy
-              </a>{" "}
-              roles.
+              Doing my Masters in Public Policy with a focus on AI and
+              Technology at Carnegie Mellon. Open to a Summer 2027 internship
+              and a 2027-28 fellowship at the intersection of policy and
+              technology.
             </p>
           </div>
         </div>

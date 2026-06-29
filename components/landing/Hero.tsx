@@ -31,9 +31,9 @@ export default function Hero() {
           </div>
 
           <p className="lead-text max-w-3xl">
-            My goal is to improve the quality of living for people around the
-            world by creating accessible solutions that are user-centric, and
-            data-driven.
+            I am a technologist with the goal of building data-driven,
+            accessible solutions that improve the quality of living for people
+            around the world.
           </p>
 
           <div className="button-row">

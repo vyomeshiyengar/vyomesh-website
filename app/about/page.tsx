@@ -31,8 +31,8 @@ export default function AboutPage() {
               <p className="body-text">
                 Hey there! Thanks for stopping by my corner of the internet. My
                 name is Vyomesh (<em>vyo-may-sh</em>) Iyengar, and I&apos;m a
-                recent graduate from Management Engineering at the University of
-                Waterloo, currently living in New York City.
+                currently doing my Masters in Public Policy and Management with
+                a focus on AI and Technology, living in Pittsburgh.
               </p>
 
               <div className="muted-callout">
