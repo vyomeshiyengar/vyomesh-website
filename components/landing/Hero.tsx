@@ -1,48 +1,51 @@
 import Image from "next/image";
-import TypewriterText from "./TypewriterText";
 import ActionLink from "@/components/ui/ActionLink";
+import { homepageHero } from "@/data/homepage";
 import { siteAssets } from "@/data/siteContent";
+import styles from "./Hero.module.css";
 
 export default function Hero() {
   return (
-    <section className="site-shell section-space" aria-labelledby="home-hero">
-      <div className="hero-grid">
-        <div className="mx-auto w-full max-w-[17rem]">
-          <Image
-            src={siteAssets.heroIllustration}
-            alt="Illustrated portrait of Vyomesh Iyengar"
-            width={320}
-            height={390}
-            priority
-          />
-        </div>
-
-        <div className="stack-lg">
-          <div className="stack-sm">
-            <p className="eyebrow">
-              Hey there, it&apos;s nice to meet you! My name is
-            </p>
-            <h1 id="home-hero" className="page-title">
-              Vyomesh Iyengar
+    <section className={styles.section} aria-labelledby="home-hero">
+      <div className={`${styles.shell} ${styles.grid}`}>
+        <div className={styles.copy}>
+          <div className={styles.copyGroup}>
+            <p className={styles.eyebrow}>{homepageHero.eyebrow}</p>
+            <h1 id="home-hero" className={styles.title}>
+              <span>{homepageHero.title}</span>
             </h1>
-            <div className="min-h-9">
-              <TypewriterText />
-            </div>
           </div>
 
-          <p className="lead-text max-w-3xl">
-            I am a technologist with the goal of building data-driven,
-            accessible solutions that improve the quality of living for people
-            around the world.
-          </p>
+          <p className={styles.description}>{homepageHero.description}</p>
+          <p className={styles.typewriterWrap}>I’m probably dancing in the kitchen</p>
 
-          <div className="button-row">
-            <ActionLink href="#featured-work">
+          <div className={styles.actions}>
+            <ActionLink
+              href="#featured-work"
+              className={`${styles.button} ${styles.buttonPrimary}`}
+            >
               Check out my featured work
             </ActionLink>
-            <ActionLink href="/about" variant="secondary">
+            <ActionLink
+              href="/about"
+              variant="secondary"
+              className={`${styles.button} ${styles.buttonSecondary}`}
+            >
               Learn more about me
             </ActionLink>
+          </div>
+        </div>
+
+        <div className={styles.figure}>
+          <div className={styles.portraitRing}>
+            <Image
+              src={siteAssets.landingPortrait}
+              alt="Portrait of Vyomesh Iyengar"
+              width={384}
+              height={384}
+              className={styles.portrait}
+              priority
+            />
           </div>
         </div>
       </div>

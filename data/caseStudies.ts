@@ -3,6 +3,8 @@ import { CaseStudy } from "@/types";
 export const caseStudies: CaseStudy[] = [
   {
     slug: "roblox",
+    accentColor: "#F3CA8A",
+    calloutBg: "rgba(243, 202, 138, 0.22)",
     pageTitle: "ROBLOX PRODUCT DESIGN INTERNSHIP SUMMER 2023",
     subtitle: "Exploring the future of user safety at Roblox",
     skills: [
@@ -17,61 +19,173 @@ export const caseStudies: CaseStudy[] = [
     ],
     timeline: "May - August 2023",
     team: [
-      { name: "Tricia D'Antin", role: "Manager" },
-      { name: "Minseung Song", role: "Mentor" },
+      { name: "Tricia D'Antin", role: "Manager", linkedIn: "https://www.linkedin.com/in/triciadantin" },
+      { name: "Minseung Song", role: "Mentor", linkedIn: "https://www.linkedin.com/in/minseungsong" },
     ],
     isNDA: true,
     sections: [
       {
         heading: "Overview",
         paragraphs: [
-          "How can Roblox leverage the data signals within the platform to prompt positive responses to behaviour which uplifted the Code of Conduct?",
-          "This internship was focused on exploring the future of user safety at Roblox — using data, design, and cross-functional collaboration to identify new opportunities.",
+          "During my summer at Roblox, I was on the Trust and Safety team as a Product Design Intern working on an incredible team focused on helping improve the safety of users and civility of playing experiences across the platform.",
         ],
-      },
-      {
-        heading: "Part 1: Voice Safety Design Concepts",
-        paragraphs: [
-          "I conducted a competitive analysis of 20+ companies to understand how they approach voice safety. Working alongside a UX Researcher, I synthesized findings and presented impact and cross-functional requirements to stakeholders.",
-        ],
-      },
-      {
-        heading: "Part 2: Language Impact Analysis",
-        paragraphs: [
-          "Partnering with a Content Designer and Data Scientists, I mapped user journeys using platform data signals and developed quantitatively-defined user personas to ground design decisions in real user behaviour.",
-        ],
-      },
-      {
-        heading: "Part 3: Intervention Framework",
-        paragraphs: [
-          "I identified future opportunities across user journeys through cross-organization collaboration with designers, PMs, and engineers — ultimately developing MVP feature concepts within product timelines.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Data-Driven Decisions",
-            paragraphs: [
-              "Data signals enable more informed user personas and behavioural understanding beyond qualitative research alone.",
+            images: [
+              { src: "/webflow/65da60e68c280d989d8f8c9c_IMG_4698.jpg", alt: "My incredible Trust and Safety team at Roblox", caption: "My incredible Trust and Safety team at Roblox" },
             ],
           },
           {
-            heading: "Presentation Effectiveness",
+            callout: true,
+            heading: "THE PROBLEM SPACE I WORKED ON",
             paragraphs: [
-              "Tailoring information delivery — replacing lengthy bullet points with visuals, using document walkthroughs — ensures stakeholder comprehension and decision-making.",
+              "How to leverage the data signals within the platform to prompt positive responses to behaviour which uplifted the Code of Conduct, while preventing behaviour which could lead to users going against the Code of Conduct.",
             ],
           },
           {
-            heading: "Opportunity Identification",
+            paragraphs: ["My projects were split into three parts:"],
+            listOrdered: true,
+            listItems: [
+              "Creating **proof of design concepts to improve voice safety** based on a competitive analysis of 20+ companies and current engineering capabilities.||During this process, I collaborated heavily with our User Experience Researcher to understand research best practices and how to **present my ideas in a way which both communicated the potential impact of my work, while explaining the actions required by cross-functional stakeholders** to make these features a reality.",
+              "Determining the **impact of language on user interactions.**||I worked closely with our Content Designer and Data Scientists to understand how different types of language can lead to different user actions, and how different user journeys can be mapped by data signals in the platform, to create more **quantitatively defined user personas, and as a result more informed features.**",
+              "Creating a framework to identify **areas of opportunity for future interventions** based on different user journeys informed by data signals.||I worked with designers, product managers, and engineers from across the organization to understand what features were already being built, **how to incorporate these new features within the product timeline**, and how to create MVP versions of the proposed features with existing technologies. Talking to people from different teams was very useful during this process, since it allowed me to view these features from different lenses and understand how a Safety feature could potentially provide value, or even take away from another feature proposed by another team.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Learnings",
+        subBlocks: [
+          {
+            heading: "1. Data-driven decisions give you the ammunition to make better products",
             paragraphs: [
-              "Coming in as the most junior member of the team, I didn't know if I was allowed to find something other than my assigned work interesting — but vocalizing my interests led to some of the most meaningful project work I did all summer.",
+              "While I was aware going in that data was very important to make better products, I wasn't aware of the extent to how much it could help in everyday decisions. Previously, I had only made user personas and journeys from research sessions/qualitative conversations, but being able to leverage the data signals we had to better identify different user groups and behaviours allowed me to curate what I was building to their explicit needs, as well as understand how it impacted them after launch.",
             ],
           },
           {
-            heading: "Safety Mindset",
+            heading: "2. Tailoring the information I present to get decisions made",
             paragraphs: [
-              "Everyday features can be leveraged for nefarious means. Proactively considering misuse scenarios is part of responsible design.",
+              "People naturally tune out during long meetings, and it is my job as the presenter to ensure that key information is communicated clearly and effectively. Whether that's replacing five bullet points with a visual representation, or presenting a Google Doc walkthrough instead of a presentation. The method of presentation isn't as important as communicating expectations/needs, and getting the information across.",
+            ],
+          },
+          {
+            heading: "3. Identify areas of opportunity, and figure out how to solve them",
+            paragraphs: [
+              "My most interesting projects were those where I found an area of improvement, told someone about it, and worked on a team to solve it. While this may not always be possible, it's important to be vocal about things you want to do. Coming in as the most junior (by a long shot) on the team, I didn't know if I was \"allowed\" to find something other than my assigned work interesting, but actually expressing what I thought was important allowed me to work on projects I found interesting and gain a better understanding of how business goals lead to prioritization of work.",
+            ],
+          },
+          {
+            heading: "4. Safety first, and safety always",
+            paragraphs: [
+              "During my internship I came across the book Design for Safety by Eva PenzeyMoog, which talked about the different ways everyday features can be leveraged for nefarious means by those who want to do so. Talking to my manager, mentor, and the rest of my team about this was very eye-opening because this was something they thought about often when making decisions. This has led me to consider the same thought process when making design decisions on future projects: how can this feature be leveraged by those who want to use it for bad intentions, and what can we do to limit this?",
+            ],
+          },
+        ],
+      },
+    ],
+    gallery: [],
+    galleryTitle: "Photo Library",
+    galleryDescription: "Check out my photo collection below to see the incredibly cool people I met, and activities I did over the summer!",
+    specialThanks:
+      "The past summer was a phenomenal experience, due in large part to the extremely welcoming Roblox community; I had the chance to sit down and chat with so many different people from the organization to learn about so many different topics. I want to give a specifically huge thank you to my Safety Design team - *Tricia*, *Minseung*, *Alex*, *Sonali*, *Kelly*, and *Yumo* - for being incredibly supportive, taking the time to teach me how to become a better designer and communicator, and allowing me the chance to explore different aspects of being a product designer. It was a great experience, and I took so much learning away from my time there.",
+    relatedWork: ["zynga", "kpmg"],
+  },
+  {
+    slug: "kpmg",
+    accentColor: "#8C97FA",
+    calloutBg: "#E5E4FD",
+    pageTitle: "KPMG PRODUCT MANAGEMENT INTERNSHIP FALL 2022",
+    subtitle: "Building internal tools for tax practitioners at Ignition Tax",
+    skills: [
+      "Project scoping",
+      "Cross-functional collaboration",
+      "Usability testing",
+      "User story writing",
+      "Creating training documents",
+    ],
+    results: [
+      "Led the redesign and development of the internal Product Home page",
+      "Created over 10 training guides and supporting documentation",
+      "Helped define the MVP for a new product line",
+    ],
+    timeline: "September - December 2022",
+    team: [
+      { name: "Amrita Persaud", role: "Manager", linkedIn: "https://ca.linkedin.com/in/amritapersaud" },
+      { name: "Harsh Sharma", role: "Mentor", linkedIn: "https://in.linkedin.com/in/harshisnotai" },
+      { name: "Cynthia Wang", role: "Mentor", linkedIn: "https://ca.linkedin.com/in/wangcynthia" },
+    ],
+    isNDA: true,
+    sections: [
+      {
+        heading: "Overview",
+        paragraphs: [
+          "During my term at KPMG, I was a Product Management Intern on the Ignition Tax team. The Ignition team focuses on how to improve operations in tax processes by providing innovative and intelligent technologies to tax practitioners. They work closely with teams across the organization to provide in-depth and holistic solutions, from design to post-launch.",
+          "I had the opportunity to work on a variety of projects and explore many parts of the product management function, while collaborating with designers, developers, business stakeholders, and users.",
+        ],
+        imageFloat: true,
+        images: [
+          { src: "/webflow/65ad7151c19cc829661979f9_image%20132.png", alt: "KPMG intern group photo", caption: "Some of my fellow interns and I!" },
+        ],
+      },
+      {
+        heading: "Key accomplishments and learnings",
+        paragraphs: [
+          "Here are some of my key accomplishments and learnings from the term:",
+        ],
+        subBlocks: [
+          {
+            heading: "1. Conducting the scoping process for intake of a new business line to expand our product offering",
+            paragraphs: [
+              "Throughout this process, I worked with another product manager, a designer, and the Go-to-Market team to identify the problem area, understand the technical/business constraints, and narrow down the MVP, proposed pricing models, and timeline.",
+              "I was able to determine key questions to ask to develop a better understanding of a business' problem space, and developed an understanding of when a current solution could be leveraged versus a new solution created.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/webflow/65fafa85f10a400f0bd11674_IMG_0430-p-1080.png", alt: "KPMG business line scoping session" },
+            ],
+          },
+          {
+            heading: "2. Leading the redesign and development of a new internal Product Portal, and leading usability testing with business users",
+            paragraphs: [
+              "With the incoming launch of a new version of our flagship product, I worked with the engineering and business teams to collect the necessary requirements, understand the technical constraints and lead the redesign of our new Product Portal.",
+              "I also worked with our business users to ensure that key tasks were usable, easily accessible, and intuitive. This was my first time leading a project team on my own with multiple stakeholders involved - being given the opportunity to do this on a smaller project allowed me to develop my communication style, prioritization of requirements, and key metrics for success.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/webflow/65fafa85b35c228bd17a2c77_IMG_0429-p-1080.png", alt: "KPMG product portal redesign" },
+            ],
+          },
+          {
+            heading: "3. Leading in-person, and online trainings after our product launch to users across the country",
+            paragraphs: [
+              "Since the goal of our product was to improve efficiency of tax practitioners, it was imperative that they were well aware of the tool's capabilities. To help with this process, I led training sessions both in person and online across Canada to different parts of the organization. I also created release notes, training guides, and videos for internal users to reference.",
+              "When it comes to uptake of a new tool/process, its very important to ensure that users are aware of the purpose of the product, how it benefits them to use it, and where they can go to get questions answered. The process of conducting trainings required that I was innately familiar with all of the processes of the tool, and also that I felt comfortable to bring in other experts to answer questions I didn't know the answer to.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/webflow/65fafa850c917d3c1da206a5_IMG_0428-p-1600.png", alt: "KPMG user training session" },
+            ],
+          },
+          {
+            heading: "4. Working with developers and QA on user story refinement, understanding technical constraints to make decisions, writing user stories, and testing edge cases to provide signoff",
+            paragraphs: [
+              "A core part of my role was translating user needs into user stories, prioritizing them based on impact/effort, collaborating with engineers/QA to ensure that they provided the necessary clarity required, understanding technical constraints, and ensuring edge cases were well accounted for.",
+              "Throughout this process my biggest takeaway was determining how to collect the necessary information I needed to make decisions by asking the right questions. When making decisions, its important to be aware of how specific factors may lead to different paths and exploring the impact these will have before landing on a choice.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/webflow/65fafa851f4c59559c757d24_IMG_0426-p-1080.png", alt: "KPMG user story development" },
+            ],
+          },
+          {
+            heading: "5. Participating in strategy sessions to define product pillars, performance indicators, and connecting them to the business goals",
+            paragraphs: [
+              "Working in a traditionally business-centric organization, product pillars are there in place to help bridge the gap between business needs, and user needs and inform our team how to best build products which satisfy both. During my term, I worked with the Product team to help define what this looked like for our team, how to implement key performance indicators to measure our success, and how to turn this into a long term plan.",
+              "Being at the defining point of a product team was really interesting for me! Understanding the different considerations that have to be taken into account when defining what a good product looks like for a team requires a very in-depth understanding of every stakeholder's needs and how to blend them together. While I was only on the team during the beginning of this process, being in these conversations allowed me to learn a lot.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/webflow/65fafa86eb952b73575a3afb_IMG_0427-p-1080.png", alt: "KPMG strategy and product definition" },
             ],
           },
         ],
@@ -79,69 +193,14 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [],
     specialThanks:
-      "Thank you to Tricia, Minseung, Alex, Sonali, Kelly, and Yumo for the mentorship, guidance, and making this summer unforgettable.",
-    relatedWork: ["zynga", "kpmg"],
-  },
-  {
-    slug: "kpmg",
-    pageTitle: "KPMG PRODUCT MANAGEMENT INTERNSHIP FALL 2022",
-    subtitle: "Building internal tools for tax practitioners at KPMG",
-    skills: [
-      "Cross-functional collaboration",
-      "Product launch",
-      "Stakeholder management",
-      "Requirements scoping",
-    ],
-    results: [
-      "Led the redesign of the internal homepage used by thousands of tax practitioners",
-      "Scoped and delivered new project requirements for the product team",
-    ],
-    timeline: "September - December 2022",
-    team: [],
-    isNDA: true,
-    sections: [
-      {
-        heading: "Overview",
-        paragraphs: [
-          "At KPMG, I worked within the internal product team to redesign the internal homepage and work with stakeholders to scope out new projects — bridging the gap between technical capabilities and user needs for tax practitioners.",
-        ],
-      },
-      {
-        heading: "Redesigning the Internal Homepage",
-        paragraphs: [
-          "The existing internal homepage was cluttered and difficult to navigate. I led interviews with practitioners to understand pain points, synthesized findings into actionable requirements, and collaborated with designers and engineers to deliver a cleaner, more intuitive experience.",
-        ],
-      },
-      {
-        heading: "Stakeholder Collaboration",
-        paragraphs: [
-          "Working across multiple practice areas, I facilitated workshops to prioritize features and align stakeholders on the product roadmap. This involved navigating competing priorities and building consensus across teams.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
-        subBlocks: [
-          {
-            heading: "Internal Products Deserve the Same Rigour",
-            paragraphs: [
-              "Internal tools are often deprioritized — but the practitioners using them every day deserve thoughtful design just as much as external customers.",
-            ],
-          },
-          {
-            heading: "Stakeholder Management at Scale",
-            paragraphs: [
-              "Managing a product at a firm with thousands of employees taught me how to communicate clearly, prioritize ruthlessly, and build trust across diverse groups.",
-            ],
-          },
-        ],
-      },
-    ],
-    gallery: [],
+      "A huge thank you to the entire Ignition Tax team for being such a fun, and encouraging place to work at! I want to specifically thank the Product team - *Amrita*, *Kevin*, *Cynthia*, *Harsh*, and *Ailya* - for allowing me to take ownership of so many different ideas, providing mentorship, and allowing me to both grow and safely fail. I had such a great time working with an amazing group of people, and learnt a ton along the way!",
     relatedWork: ["roblox", "zynga"],
   },
   {
     slug: "accuweather",
-    pageTitle: "ACCUWEATHER PRODUCT DESIGN INTERNSHIP WINTER 2022",
+    accentColor: "#FFA34F",
+    calloutBg: "rgba(255, 163, 79, 0.12)",
+    pageTitle: "TRIBALSCALE PRODUCT DESIGN INTERNSHIP WINTER 2022",
     subtitle: "Designing the first weather app for Android Automotive OS",
     skills: [
       "Client collaboration",
@@ -155,8 +214,8 @@ export const caseStudies: CaseStudy[] = [
     ],
     timeline: "January - April 2022",
     team: [
-      { name: "Lance Xie", role: "Designer" },
-      { name: "Brandon Wallace", role: "Product Manager" },
+      { name: "Lance Xie", role: "Designer", linkedIn: "https://ca.linkedin.com/in/lancexie57" },
+      { name: "Brandon Wallace", role: "Product Manager", linkedIn: "https://ca.linkedin.com/in/brandwallace" },
       { name: "Sebastian Valencia", role: "Engineer" },
       { name: "Sherish Sohaib", role: "Engineer" },
       { name: "Luna Ticeu", role: "QA" },
@@ -167,83 +226,262 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Overview",
         paragraphs: [
-          "How can we build a weather application satisfying the guidelines of Android Automotive OS (AAOS) while ensuring that required information is displayed in an intuitive and clear way?",
-          "Android Automotive OS is Google's standalone entertainment system for vehicle dashboards — distinct from Android Auto, which requires a connected smartphone.",
+          "AccuWeather has products built for mobile, desktop, television, and many more; however with their new partnership with Volvo's Polestar, they needed their weather application to be adapted for Android Automotive Operating System (AAOS) – Google's Android operating system tailored for vehicle dashboards.",
         ],
-      },
-      {
-        heading: "Design Constraints",
+        columns: true,
         subBlocks: [
           {
-            heading: "Template Restrictions",
+            heading: "Problem",
             paragraphs: [
-              "Weather apps weren't specifically addressed in AAOS guidelines. We had to adapt weather content into existing categories: communication, media, and driving.",
+              "How can we build a weather application satisfying the guidelines of AAOS while ensuring that the required information is displayed in an intuitive and clear way?",
             ],
           },
           {
-            heading: "Brand Compliance",
+            heading: "Outcome",
             paragraphs: [
-              "AccuWeather's brand colors, icons, and copy had to be maintained throughout — limiting our visual vocabulary.",
-            ],
-          },
-          {
-            heading: "Emerging Technology",
-            paragraphs: [
-              "Engineers worked with emulators, discovering new AAOS limitations daily. Design and engineering had to iterate concurrently.",
-            ],
-          },
-          {
-            heading: "Scope Management",
-            paragraphs: [
-              "A six-week timeline required strict MVP feature selection to prevent scope creep.",
+              "We launched the AccuWeather AAOS app in over 64,000 Polestar 2 cars in the first launch. Throughout this process we also collaborated with the AAOS Google team to present ideas on how to future-proof AAOS for other types of applications.",
             ],
           },
         ],
       },
       {
-        heading: "Information Architecture",
-        paragraphs: [
-          "We defined three app states: Drive, Parked, and Error — and for each state, categorized core vs. optional information. This content-first approach was unconventional but critical for a constrained environment.",
-        ],
-      },
-      {
-        heading: "Design for Driving Principles",
-        listItems: [
-          "Keep information current and glanceable",
-          "Encourage hands-on driving",
-          "Prioritize driving tasks",
-          "Discourage distraction",
-        ],
-        paragraphs: [
-          "Technical requirements included: all user flows limited to 5 steps maximum, large and distinct interaction targets, and low cognitive load for all decision-making.",
-        ],
-      },
-      {
-        heading: "Visual Exploration",
-        paragraphs: [
-          "We explored five navigation bar options before settling on Search + a dynamic Alert button (outline when inactive, filled when active). Settings were excluded due to low usage frequency; a home shortcut was removed as the back button was redundant.",
-          "The home screen went through three major iterations — from dynamic backgrounds (ruled out by technical constraints) to a focused essentials view, to the final list-based layout that separated important information while keeping everything else one step away.",
-        ],
-      },
-      {
-        heading: "Future Proofing",
-        paragraphs: [
-          "After launch, we collaborated with Google's Android Automotive team to identify guideline limitations and propose new templates — contributing to the framework's future expansion.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
+        heading: "Defining requirements",
         subBlocks: [
           {
-            heading: "Leading Design Discussions",
+            heading: "Defining terminology",
+            callout: true,
             paragraphs: [
-              "Rationale-based decisions are essential. Defending your choices while genuinely incorporating stakeholder feedback requires preparation and confidence.",
+              "Throughout this case study, I'll be referring to Android Automotive OS (AAOS) and Android Auto (AA). The core difference between the two is that AAOS is an entertainment system itself so it does not rely on the user's smartphone to be connected to the vehicle, while AA does.",
             ],
           },
           {
-            heading: "Research Impact",
+            heading: "Constraints",
             paragraphs: [
-              "Visiting a Volvo dealership to understand the actual dashboard experience proved more valuable than any emulator walkthrough.",
+              "**Working within templates:** The AAOS rules were very specific due to the safety required when designing for drivers, but the type of app we were designing (weather app) wasn't included in any of the categories mentioned in the guidelines. Due to this, we had to modify our designs to fit within the templates set out for other app types (communication, media, driving).",
+              "**Brand guidelines:** Since the project was in partnership with AccuWeather, we had to ensure that their brand guidelines, colours, icons, and copy were maintained throughout all of the designs.",
+              "**New technologies:** Given the nature of the new technology that our engineers were working with, they had to use an emulator for testing purposes and were discovering limitations in AAOS on a daily basis. This resulted in our designs being created very much in tandem with them testing the functionalities of the features, creating lots of rapid changes.",
+              "**Short timeline:** Working in an agency setting also meant that we were on a short timeline of six weeks, after working with the clients to decide the MVP features we had to regularly make sure that we did not encounter scope-creep in the designs which we were creating.",
+            ],
+          },
+          {
+            heading: "What do we need to include?",
+            paragraphs: [
+              "The first step in this process was understanding what information needed to be displayed at what point of the interaction, and the different states we would be designing for. For each of these there would have to be a different variation of the information displayed. The different states we landed on were: drive state, parked state, and error state.",
+              "We laid out the core information and optional information required in each screen. Doing this early on allowed us to design with the content in mind instead of thinking about the content afterwards. This was particularly useful later on when exploring the different templates we could use as we slot in the information into different parts of the template to explore how it would change the user experience.",
+            ],
+            images: [
+              { src: "/assets/65adecc7c404c76595d96f83_aw-ia-p-1600.png", alt: "Information architecture for drive, parked, and error states", caption: "Information architecture for drive, parked, and error states." },
+              { src: "/assets/65aded196f2c57641a8df7f6_aw-info.png", alt: "Content model for AAOS weather app", caption: "Designing with the content model first made later template work easier." },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Design for Driving guidelines 🚗",
+        subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "A core part of our learning for this design process was becoming innately familiar with the principles, interaction models, layouts, and components in Design for Driving for AAOS.",
+            ],
+          },
+          {
+            paragraphs: [
+              "In particular when designing for drivers it's important to keep the following principles (from Design for Driving) in mind:",
+            ],
+            listItems: [
+              "Keeping information current and glanceable",
+              "Encouraging hands-on driving",
+              "Prioritizing driving tasks",
+              "Discouraging distraction",
+            ],
+          },
+          {
+            paragraphs: [
+              "To ensure the above principles we had to ensure that the content was easy to read, targets were large and distinct, and that there was a low mental load when users made decisions. We also had to follow the conditions that all flows were 5 steps or less, and that buttons with states could only be used in list rows.",
+              "**We discovered during the design process that we were limited to using the 7 general purpose templates designed for all applications.**",
+              "To better understand the space we had to work with, our engineers provided us an overview of how much space we had to work with in the navigation bar, status, and screen area. The other designer on the team also went to the Polestar display store to give us a better understanding of the interactions already present.",
+            ],
+            images: [
+              { src: "/assets/aaos-emulator.png", alt: "The AAOS emulator", caption: "The AAOS emulator" },
+              { src: "/assets/65adeed202af1193aeda95d3_IMG_9007.png", alt: "The maps AAOS application in a Polestar vehicle", caption: "The maps AAOS application" },
+            ],
+          },
+          {
+            images: [
+              { src: "/assets/65adeef1e2f794d0e9b07553_status%20bar%20AAOS.png", alt: "Status bar and screen area measurements for AAOS" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Exploring the landscape",
+        paragraphs: [
+          "To gain a better understanding of how the current market was displaying weather information in cars, we explored how other cars displayed their information on the existing Android Auto system.",
+          "We found that there were a variety of different ways the same information was displayed, while some manufacturers leveraged columns to display daily data with more visuals, others used rows in order to display more information.",
+        ],
+        subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "A common theme between all of them were that images and iconography were heavily used in order to allow users to have a glanceable way to understand the information provided. Colours were also sparsely used, and only correlated to one type of message (i.e. sunny was yellow, rainy is blue, red is an alert).",
+            ],
+          },
+          {
+            images: [
+              { src: "/assets/65adf0425912b424138b9551_Frame%2033964.png", alt: "Competitive analysis of in-car weather displays on Android Auto", caption: "A scan of how existing car systems display weather information." },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Carrying forward patterns",
+        paragraphs: [
+          "Since we were designing under the AccuWeather brand of products, it was important that we understood the current design patterns and flows across other platforms, specifically their offering on Android Auto.",
+          "By doing this we found that the typical design pattern followed by AccuWeather is to have horizontal rows to show as much as possible. There was a carefully decided hierarchy of information which we could leverage when designing our version.",
+        ],
+        imageFloat: true,
+        images: [
+          { src: "/assets/65adf1bd5912b424138c4861_aw-aa-p-1600.png", alt: "AccuWeather Android Auto existing design patterns and information hierarchy" },
+        ],
+      },
+      {
+        heading: "Collaboration",
+        paragraphs: [
+          "Our main collaborative partners throughout this process were the engineers on our team (development and QA), as well as the stakeholders from AccuWeather and Volvo.",
+          "My experience collaborating with the engineers on this project was unlike anything I had ever done before. We were working together continuously to test out different ideas and variations of layouts we could use in order to better showcase the information. We created a page on our Figma with mockups of screens to test for feasibility and the particular part of the screen we wanted to test. Doing this was very helpful because it provided the engineering team with visuals of what we were looking for, and allowed us to quickly consider alternative designs if a particular aspect of a screen was technically unfeasible.",
+          "When it came to collaborating with AccuWeather and Volvo, our main priority was ensuring that we were adhering to their respective brand standards and vehicle regulations. We checked in with the AccuWeather team once a week, communicating with their internal design and product team when it came to making key product and information architecture decisions. Through this project, I had the opportunity to discuss the design decisions I was making with stakeholders, justify my reasoning behind them, and absorb different perspectives before making a final decision.",
+        ],
+      },
+      {
+        heading: "Visual exploration",
+        paragraphs: [
+          "When we initially started our visual design approach we were not aware of the specific templates we had, but only the general space constraints to follow. The key parts of the process we explored were the navigation bar and the current weather screen.",
+        ],
+        subBlocks: [
+          {
+            heading: "Navigation bar",
+            paragraphs: [
+              "We were limited to having only two options in our sticky navigation bar at the top of the screen. The options we could show in the navigation were: alerts, settings, search, hourly weather, home shortcut.",
+              "In order to determine which two options to choose, we made mockups of each version and created a path showing how the user would interact with the screen given each situation. Based on this, we realized that having the settings on the navigation bar would not be useful since this is not a commonly used path. Having the shortcut to the home screen was also redundant since there was already a back button on the left side of the navigation bar which we could leverage.",
+              "After talking to our engineers, we found that we could have a dynamic alert button which went from outline to filled when there was a live alert in the location that the user had selected. Due to this we were left with two options for the second icon, search or hourly weather.",
+            ],
+            images: [
+              { src: "/assets/65adf4a5b9187368a0d0c1f5_Frame%2033965.png", alt: "Navigation bar option explorations" },
+              { src: "/assets/65adf6c0d6e8611d021444b7_Frame%2033966.png", alt: "Navigation bar user path analysis" },
+            ],
+          },
+          {
+            callout: true,
+            paragraphs: [
+              "Based on our understanding of the industry standard in other AAOS applications and the constraints we had, we chose to include the search and dynamic alert buttons in the navigation bar.",
+            ],
+          },
+          {
+            images: [
+              { src: "/assets/65adf385be4d854a16b58a8a_navbarfinal-aw.png", alt: "Final navigation bar design with search and dynamic alert button", caption: "We landed on search plus a dynamic alert button in the navigation bar." },
+            ],
+          },
+          {
+            heading: "Current weather explorations",
+            paragraphs: [
+              "When designing the home screen, we had a lot of information to be displayed, but had to ensure that all of it was clearly understandable. A key part of this was using large iconography, hierarchy within the text, and only showing the information that was relevant.",
+            ],
+          },
+          {
+            paragraphs: [
+              "For the first iteration of the design, we explored using the background image to help indicate the temperature. We put both the hourly and daily temperatures on the same screen using font sizes to separate the information.",
+              "While there was some level of hierarchy in the information displayed, there was still too much information presented on the screen. We found that at a quick glance it was not possible to immediately find the required information. After talking to the engineers, we also realized that it was not possible to have a dynamic background page.",
+            ],
+          },
+          {
+            paragraphs: [
+              "**In the second iteration we focused on only including the necessary information.** After exploring different versions of how the current weather should be placed in relation to the navigation bar, we found that having a top navigation bar with the current weather centered worked best.",
+            ],
+            images: [
+              { src: "/assets/65adf6b3ca4e4a4adea35a13_Frame%2033967.png", alt: "Current weather screen explorations and alert state variations", caption: "Visual exploration of alternative current-weather states and alert states." },
+            ],
+          },
+          {
+            paragraphs: [
+              "In the third iteration, we explored alternative visual representations of the information, as well as the different states that would have to be present. We found that having visual representation was very important, but one clear icon helped convey the message best. A very important state in weather applications is the alert state which should both be visible and clear. In all of the designs, it was important that there was space for this state without making any of the other information too small.",
+            ],
+          },
+          {
+            heading: "Design templates",
+            paragraphs: [
+              "After going through this process, we realized that many of these were not possible due to the templates we had found. As a result we decided to choose the panel, search, list, and long message templates, and leveraged our earlier visual explorations to decide on the final versions.",
+            ],
+            images: [
+              { src: "/assets/65bc22ed02c1e232d49d9a46_templates.png", alt: "The four AAOS templates selected: panel, search, list, and long message" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Final designs",
+        subBlocks: [
+          {
+            heading: "Home screen",
+            paragraphs: [
+              "We used the list template, and leveraged the top row to show the current information with the other options as menu rows. Doing this helped separate the important information, while ensuring that everything else was only 1 step away.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/assets/65bdb3bff2a284760a13e742_landing.png", alt: "AccuWeather AAOS home screen final design", caption: "The final home screen separated critical information while keeping depth shallow." },
+            ],
+          },
+          {
+            heading: "Hourly/Daily",
+            paragraphs: [
+              "In order to show the hourly and daily weather, we also used the list view but had three lines of content, each with different levels of importance. Having the days of the week/hours in a different colour helped create smaller sections for each time block.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/assets/65bdb41e9760d726322facf5_Daily.png", alt: "AccuWeather AAOS daily and hourly forecast screen", caption: "Daily and hourly views used hierarchy and color to keep the layout glanceable." },
+            ],
+          },
+          {
+            heading: "Today",
+            paragraphs: [
+              "For the today view we used the pane layout, as this provided a glanceable way to understand the overall weather of the day with optional details. In each level of the pane the information is also separated into primary and secondary information.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/assets/65bdb23c35c3344bd7150f8e_Today.png", alt: "AccuWeather AAOS today pane view" },
+            ],
+          },
+          {
+            heading: "Alert details",
+            paragraphs: [
+              "Since this screen is typically very content heavy and would require in-depth knowledge of the situation, we opted to use the long message view as we felt that the use of iconography here would not convey the detail that the text would.",
+            ],
+            imageFloat: true,
+            images: [
+              { src: "/assets/65bdb45d35c3344bd716846e_Alert%20Detail.png", alt: "AccuWeather AAOS alert detail long message view" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Future proofing",
+        paragraphs: [
+          "After concluding this project, we found that there were still many limitations in the AAOS guidelines for future applications/versions which could be developed using this framework. By discussing this with the AccuWeather team, we were able to set up a call with the Google Android Automotive team to provide our ideas on how to mold the roadmap of features to be introduced. Since I had a fairly in depth knowledge of AAOS templates and Design for Driving guidelines, I created template screens for new menu options, which have since been shown to the team at Google.",
+        ],
+      },
+      {
+        heading: "Learnings",
+        subBlocks: [
+          {
+            heading: "1. Importance of leading effective design discussions",
+            paragraphs: [
+              "Since there were many people involved in the design decision making process, it was very important that all of my decisions were made with rationale. I learnt how to not only defend my decisions, but also take into account feedback from others and how to incorporate it into my work.",
+            ],
+          },
+          {
+            heading: "2. The impact of research on design",
+            paragraphs: [
+              "A large part of this project was understanding the limitations we were working under. Since the regulations were fairly new, we relied on unconventional avenues of research, such as going to a Volvo dealership to understand how the AAOS system behaved. This was incredibly cool, and I had so much fun learning how to design with new technologies!",
             ],
           },
         ],
@@ -251,237 +489,887 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [],
     specialThanks:
-      "Thank you to the TribalScale design team — Shruti, Lance, Dave, John, and Eaodin — for the mentorship and collaboration.",
+      "A huge thank you to the TribalScale design team - *Shruti*, *Lance*, *Dave*, *John*, and *Eaodin* - for helping me explore new challenges, interface with clients, and grow as a designer!",
     relatedWork: ["kpmg", "tpc"],
   },
   {
     slug: "cookies",
+    accentColor: "#5FA6FF",
+    calloutBg: "rgba(95, 166, 255, 0.15)",
     pageTitle: "ONTARIO DIGITAL SERVICE PRODUCT DESIGN INTERNSHIP SUMMER 2021",
-    subtitle:
-      "Defining Ontario.ca's privacy policy and cookie consent banner",
+    subtitle: "Designing Ontario.ca's cookie consent banner",
     skills: [
-      "Content design",
-      "Accessibility",
-      "Government design standards",
-      "Stakeholder alignment",
+      "Competitive analysis",
+      "Designing for privacy",
+      "Usability testing",
+      "Iterative design",
     ],
     results: [
-      "Defined the privacy policy and cookie consent banner for Ontario.ca",
-      "Ensured compliance with provincial privacy legislation",
+      "Established a standard for user-centric cookie consent applicable across Canadian jurisdictions",
+      "Created an end-to-end MVP addressing content and flow for informed cookie selection",
     ],
     timeline: "May - August 2021",
-    team: [],
+    team: [
+      { name: "Sharon Lam", role: "Mentor" },
+      { name: "Flora Guo", role: "Co-intern" },
+    ],
     isNDA: false,
     sections: [
       {
+        callout: true,
+        paragraphs: [
+          "Please note that the work conducted in this case study is preliminary, and the government has made no commitment to the creation of this product.",
+          "The work done in this case study is a part of my Summer 2021 internship at the Ontario Digital Service, a digital service office within the Government of Ontario which aims to rethink how online services are designed and make them faster, clearer and simpler for people. During my time there, I was a Product Design and User Research Intern in the Experience Design Chapter.",
+        ],
+      },
+      {
         heading: "Overview",
-        paragraphs: [
-          "At the Ontario Digital Service, I worked on defining the privacy policy and cookie consent experience for Ontario.ca — one of the most visited government websites in Canada.",
-        ],
-      },
-      {
-        heading: "The Challenge",
-        paragraphs: [
-          "Government websites face a unique challenge: they must be transparent, legally compliant, and accessible — all while communicating to a diverse public audience. The cookie consent banner needed to be clear enough for all users while satisfying legal requirements.",
-        ],
-      },
-      {
-        heading: "Process",
-        paragraphs: [
-          "I worked with legal, accessibility, and product stakeholders to align on requirements, drafted content in plain language, and designed the banner experience to be non-intrusive but informative.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
+        columns: true,
         subBlocks: [
           {
-            heading: "Plain Language is a Design Tool",
+            heading: "Problem",
             paragraphs: [
-              "Government content must serve everyone — clear, concise language is not just good writing, it is an accessibility requirement.",
+              "On the Ontario.ca website, there is no notice provided to users about the use of cookies. The Marketing and Digital Strategy team wanted to introduce marketing cookies. **In order to comply with Canada’s Anti-Spam Legislation there must be a tested cookie consent banner on the Ontario.ca website.** This banner must meet business needs and provides Ontarians with relevant information.",
             ],
           },
           {
-            heading: "Alignment Across Disciplines",
+            heading: "Outcome",
             paragraphs: [
-              "Getting legal, product, and design teams to agree on a single implementation required significant stakeholder management.",
+              "We created and tested a cookie consent banner with **behaviours, content, and functionalities that were understandable** and easy for Ontarians to use. We also revamped the policy pages in collaboration with our Content Writer.",
+              "It was necessary that we walked the fine line between informing Ontarians about their cookie options, and not distracting them from their task at hand.",
+            ],
+          },
+        ],
+        images: [
+          { src: "/assets/overview-cookies.png", alt: "Overview of the Ontario.ca cookie consent banner design process", width: 1244, height: 225 },
+        ],
+      },
+      {
+        heading: "Preliminary research",
+        paragraphs: [
+          "In order to have an evidence-based first iteration, we conducted a wide range analysis of other banners in various jurisdictions and private sector companies to determine banner best practices. Since my team and I were going to be creating a product explaining their functionalities – it was imperative that I educated myself on what cookies did.",
+        ],
+        subBlocks: [
+          {
+            heading: "What is a cookie?! 🍪",
+            paragraphs: [
+              "Cookies are small text files that are placed on a user’s computer by a website. They help websites remember information about your visit, making your next visit easier. Since we were going to be creating a product about cookies, it was imperative that I understood exactly what they did.",
+            ],
+          },
+          {
+            heading: "Learning about cookies",
+            imageFloat: true,
+            paragraphs: [
+              "I began by understanding what cookies are, accessible cookie consent prompts, and guidelines for banner design. Then I dove into understanding Ontario-specific cookies, and determining considerations from policy and development.",
+            ],
+            images: [
+              { src: "/assets/65bef0c16bb1c09b8eb1821f_61ce3747caa26643a2bb6e0b_image%25203-p-500.png", alt: "Cookie consent banner research moodboard", width: 500, height: 207 },
+            ],
+          },
+          {
+            heading: "Exploring the landscape",
+            imageFloat: true,
+            paragraphs: [
+              "My team and I then explored various other design systems and examples of cookie consent banners. Our inspiration ranged from other Government organizations, to examples of retailer sites (baby gifts, hotels, and more!) we found while navigating through the web.",
+            ],
+            images: [
+              { src: "/assets/65bef0c16638b0f7cc8c3b53_61ce3747caa2662078bb6e14_image%25204-p-500.png", alt: "Landscape research of cookie consent banners", width: 500, height: 186 },
+            ],
+          },
+          {
+            heading: "UK Government standard",
+            imageFloat: true,
+            imageCentered: true,
+            paragraphs: [
+              "We found that the GOV.UK website had also begun their discovery process into creating a cookie consent banner, and were continuously publishing their findings. We looked into their discoveries to see if we could find anything important, and used their banner as the basis of our design.",
+            ],
+            images: [
+              { src: "/assets/65bef0c1a1b156aad4a237c5_61ce3747caa266238ebb6e23_image%207.png", alt: "GOV.UK cookie consent banner reference", width: 220, height: 220 },
+            ],
+          },
+          {
+            heading: "User flows mapping",
+            imageFloat: true,
+            paragraphs: [
+              "Finally, we mapped out the various user flows that participants could encounter, depending on their entry point into the Ontario website, and their subsequent actions.",
+            ],
+            images: [
+              { src: "/assets/user-flows.png", alt: "User flows mapping for Ontario.ca cookie consent banner", width: 500, height: 688 },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Version One",
+        subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "Based on our research, and the required business needs, the first iteration of the cookies consent banner was created to bring to testing.",
+            ],
+          },
+          {
+            images: [
+              { src: "/assets/v1-cookies.png", alt: "Version one of the Ontario.ca cookie consent banner on Ontario.ca desktop mockup", width: 1080, height: 624 },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Zoomin’ through usability testing",
+        paragraphs: [
+          "For our first round of testing we had 11 semi-structured one on one interviews that were 45 minutes each. Since we were designing for both mobile and computer users, we had 7 users test the product on their computer and 4 on their mobile phones using Zoom.",
+          "During the testing, we had diversity in demographics, accessibility needs, and concern with internet privacy (as determined from our initial screener).",
+          "**We asked participants to complete two information-seeking tasks where they encountered cookie consent banners, to understand their organic reaction for both use cases. After the tasks, participants were invited to discuss their experience with the task and the banner, as well as review the ‘Cookie settings’ page and ‘Privacy statement’.** Some limitations to consider were that participants may not be in an environment where they would organically encounter the banner, and may have approached the tasks differently as a result.",
+        ],
+        subBlocks: [
+          {
+            heading: "What we found and what we changed",
+            subBlocks: [
+              {
+                callout: true,
+                paragraphs: [
+                  "Overall, we found that users felt forced to accept all cookies. They felt skeptical and unsure of the information they were seeing.",
+                ],
+              },
+              {
+                images: [
+                  {
+                    src: "/assets/65bef447148e4c2b545dd7d6_612a7b2ad079111d6c226d1c_R1%20Cookies%20Notes-min-p-1080.jpeg",
+                    alt: "Affinity map from round one of cookies usability testing",
+                    caption: "During the usability tests, we took notes of participant quotes and key findings. In order to synthesize our results, we conducted an affinity mapping exercise for each of the pages we tested.",
+                    width: 1080,
+                    height: 449,
+                  },
+                ],
+              },
+              {
+                heading: "Key finding",
+                findingNumber: 1,
+                paragraphs: [
+                  "Participants felt a lack of autonomy due to only having one call-to-action button on the banner.",
+                ],
+                quote: "“Slightly irritating and dishonest. I would want accept all cookies and something equally prominent that is not require all cookies.”",
+                quoteIcon: "/assets/cookies-1.png",
+              },
+              {
+                heading: "Changes",
+                listItems: [
+                  "**Secondary button** added to the banner to allow users to accept only essential cookies",
+                  "**Tertiary expandable** option added to the banner to let users make personalized choices",
+                  "**Hyperlinked option** removed since it was not visible or clear enough for users to understand its purpose",
+                ],
+              },
+              {
+                images: [
+                  {
+                    src: "/assets/65bef8ec77b20b5b095a5513_Frame%2033981.png",
+                    alt: "Version one banner and the changes made from usability tests",
+                    caption: "The first version of the banner and the changes made from the usability tests",
+                    width: 1185,
+                    height: 147,
+                  },
+                ],
+              },
+              {
+                heading: "Key finding",
+                findingNumber: 2,
+                paragraphs: [
+                  "Most participants felt the banner was too large, and wanted more information on the cookies’ impact in their life.",
+                ],
+                quote: "“It’s really not very informational. It barely says anything really. This is really big.”",
+                quoteIcon: "/assets/cookies-2.png",
+              },
+              {
+                heading: "Changes",
+                listItems: [
+                  "The banner was moved to the **bottom left** of the page to reduce the amount of space taken if more information is added, especially on mobile. In the case that more important banners such as a COVID banner is put on the page, moving the cookies banner ensures that new banners are noticeable.",
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Version Two",
+        subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "Based on our findings from our usability testing, and changes to copy, the second iteration of the cookies consent banner was created.",
+            ],
+          },
+          {
+            images: [
+              { src: "/assets/v2-cookies.png", alt: "Version one and version two of the Ontario.ca cookie consent banner on desktop mockups", width: 1080, height: 495 },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Talking to stakeholders",
+        paragraphs: [
+          "We shared our findings and corresponding changes to our colleagues at the Marketing, Business, and Data departments of Cabinet Office, who were very receptive to hearing the results of our user testing. However, they mentioned that the **main business need of the project was to get uptake on the communication and marketing cookies, and were concerned that providing a tertiary option would take away from achieving the business need**. Since we had already provided a secondary button to increase user autonomy which had not been tested yet, we removed the tertiary expansion option to determine if users were comfortable with just having two calls to action.",
+          "We also changed the background colour of the popup from white to grey in order to have it stand out more as the business team wanted to make sure that some action was taken on the popup to determine how users felt about the options provided.",
+        ],
+        images: [
+          { src: "/assets/stakeholders-cookies.png", alt: "Version two and final version of the cookie consent banner side by side", width: 1080, height: 413 },
+        ],
+      },
+      {
+        heading: "Final Version",
+        subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "After talking with stakeholders and making changes to reflect business needs, the third iteration of the cookies consent banner was created.",
+            ],
+          },
+          {
+            images: [
+              {
+                src: "/assets/65bf03582193026029bea45a_61ce3cb1091d54dca3511c68_61288fa7f4b9d57d763e3e24_Apple%20Macbook%20Pro%2016_%20Silver-cookies-p-1080.png",
+                alt: "Final cookie consent banner in context on Ontario.ca desktop",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Zoomin’ through usability testing (round 2!)",
+        hideToc: true,
+        paragraphs: [
+          "For our second round of testing, we asked participants to complete one information-seeking task where they encountered cookie consent banners, to understand their organic reaction with the redesign. After the tasks, participants were asked to **discuss their experience with the task and the banner, as well as read through the new ‘Cookie settings’ and ‘Privacy statement’ pages.**",
+          "A limitation in the testing was that we were asking users to read through policy statements which most users indicated that they would never organically do.",
+        ],
+        subBlocks: [
+          {
+            heading: "What we found",
+            subBlocks: [
+              {
+                callout: true,
+                paragraphs: [
+                  "Users appreciated having the choice to accept or decline, and felt that the language used in policy pages was very digestible.",
+                ],
+              },
+              {
+                paragraphs: ["Based on our usability tests we came to the following conclusions:"],
+                listItems: [
+                  "**Keep the definition of cookies in the banner, as all participants found it helpful.**",
+                  "Conduct live A/B testing to explore variations of other ways to provide accept and reject options.",
+                  "Add examples of analytics, settings and preferences, and advertising cookies to be more topical.",
+                  "Provide information about how blocking all cookies through their browser would impact their experience.",
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What did I learn?",
+        subBlocks: [
+          {
+            heading: "1. Conducting user interviews",
+            paragraphs: [
+              "Working at the ODS, I was able to conduct usability tests with observers and get feedback on how I could improve. I learnt the importance of letting the user fill the silence, and building questions on the spot based on participants’ actions and reactions.",
+            ],
+          },
+          {
+            heading: "2. Delayed deadlines are part of the game",
+            paragraphs: [
+              "What started off as our ‘starter project’ meant for 2 weeks ended up taking 4 whole months, with our final presentation the day before my internship ended! I learnt how to work in Agile sprints and focus on the getting the short term tasks done, knowing that it would all fit together at the end.",
+            ],
+          },
+          {
+            heading: "3. Involving a holistic team",
+            paragraphs: [
+              "As one of the primary team members in an ever-expanding team, I had the chance to work with all the various departments involved. I learnt the importance of cross-functional collaboration with content designers, developers, and business stakeholders in order to ensure that all the various points of view are considered.",
             ],
           },
         ],
       },
     ],
-    gallery: [],
+    gallery: [
+      { src: "/assets/65bf02a077a6b18b995038fa_Frame%2033982.png", alt: "ODS Lab summer meetup group photo", caption: "Summer meetup after COVID lockdown!", width: 998, height: 384 },
+    ],
+    specialThanks: "A huge thank you to the ODS Lab – *Shannah*, *Mira*, *Sukhi*, *Sharon*, *Joel*, *Flora*, *Garima*, *Jamie*, *Fatima*, *Mehak*, and *Gianina* – for helping me through my first internship, allowing me to bring products to the people of Ontario, and letting me work doing so many things I enjoy!",
     relatedWork: ["olt", "tpc"],
   },
   {
     slug: "tpc",
-    pageTitle: "KW PREGNANCY CENTER DONATION HUB",
-    subtitle: "Creating a donation hub for the KW Pregnancy Center",
+    accentColor: "#1A4C56",
+    headerDark: true,
+    pageTitle: "UW BLUEPRINT PRODUCT DESIGN NON PROFIT WORK SUMMER 2021",
+    subtitle: "Designing an admin matching portal for the KW Pregnancy Center",
     skills: [
-      "Interaction design",
-      "Engineering collaboration",
-      "User research",
-      "Non-profit design",
+      "Product thinking",
+      "Dev-designer collaboration",
+      "Visual design",
+      "Journey mapping",
+      "Usability testing",
     ],
     results: [
-      "Created an admin matching portal that facilitated a 200% increase in donation matches for new mothers",
+      "Increased monthly donations by 225%",
+      "Helped bring awareness to a local non-profit and improve their workflow",
     ],
-    timeline: "Summer 2021",
-    team: [],
+    timeline: "May - August 2021",
+    team: [
+      { name: "Judy Zhong", role: "Design mentor" },
+      { name: "Amanda Du", role: "Designer" },
+      { name: "Ainley Peña", role: "Product" },
+      { name: "Megan Niu", role: "Developer" },
+      { name: "Anand Issac", role: "Developer" },
+      { name: "Phillips Xu", role: "Developer" },
+      { name: "Molly Xu", role: "Developer" },
+      { name: "Kevin Wang", role: "Developer" },
+      { name: "Guy Romm", role: "Developer" },
+    ],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
         paragraphs: [
-          "The KW Pregnancy Center connects new mothers in need with donors who have items to give. The existing process was entirely manual — staff had to match donors and recipients by hand, which was slow and error-prone.",
+          "The KW Pregnancy Centre (TPC) is a Kitchener-Waterloo based non-profit helping local families make healthy and informed pregnancy decisions. One program — the Care Closet — allows donors to fulfill donation requests for clients (families) in need.",
+          "With a growing number of donations and a small team, TPC struggled to evaluate incoming donations, determine a corresponding client need, and make matches in a timely manner — relying on a manual process of checking every client request against each donation.",
         ],
       },
       {
-        heading: "The Problem",
+        heading: "Design Statement",
         paragraphs: [
-          "How might we help The Pregnancy Center manage donations more efficiently, so that more mothers can receive the items they need, faster?",
+          "How might we ensure that incoming donations are matched with the correct client request in a timely manner?",
+          "The outcome: a feature in the Donation Portal where TPC Admins can approve items for donation, match, and unmatch them — removing the necessity for offline tracking and reducing time-to-match.",
         ],
       },
       {
-        heading: "Design Process",
+        heading: "Determining Requirements",
         paragraphs: [
-          "I conducted interviews with staff to understand the matching workflow, identified key bottlenecks, and designed an admin portal that automated the matching process and gave staff visibility into donation status.",
+          "Since this feature was an MVP item, key functionalities were determined through user stories. Four user stories defined the core: viewing incoming donation forms, approving and matching donations to clients, auto-updating donation status, and viewing a filtered list of approved-only donations.",
+          "A journey map outlined all entry points into the matching feature and the outcomes that followed — ensuring holistic thinking about the entire user journey, not just the individual feature.",
+        ],
+      },
+      {
+        heading: "Design Iterations",
+        subBlocks: [
+          {
+            heading: "Version One",
+            paragraphs: [
+              "Card display for item selection with simple client assignment. Issue: no way to track which specific donor provided which item when multiple donors contributed the same product.",
+            ],
+            images: [
+              { src: "/assets/65dc1ae99f6b400b3881df58_Frame%2033984-p-2600.png", alt: "TPC donation matching portal version one design" },
+            ],
+          },
+          {
+            heading: "Version Two",
+            paragraphs: [
+              "Color-coded system (green = available, light grey = satisfied by current donor, dark grey = satisfied by a different donor). Split screen for multi-item assignment. Added original donation form view. Issue: the graphical card pattern was not widely understood.",
+            ],
+            images: [
+              { src: "/assets/65dc1e3a459b80db8ac5376e_Frame%2033985.png", alt: "TPC donation matching portal version two with color-coded system" },
+            ],
+          },
+          {
+            heading: "Version Three",
+            paragraphs: [
+              "Inspired by traditional cart displays — row format with clear table structure. Added/removed items near the client name for visual association. Split screen retained. Issue: content overflow in item description; resolved by moving the detail panel to the right side.",
+            ],
+            images: [
+              { src: "/assets/65e37c68ceae6d35155f59f2_tpc-1-p-1600.png", alt: "TPC donation matching portal version three screen one" },
+              { src: "/assets/65e37c66d436149bffbe406a_tpc-2-p-1600.png", alt: "TPC donation matching portal version three screen two" },
+              { src: "/assets/65e37c6440c1d7ac69b8f018_tpc-3-p-1600.png", alt: "TPC donation matching portal version three screen three" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Developer Collaboration",
+        paragraphs: [
+          "After presenting to the PM and technical lead, technical feasibility constraints required revisiting designs. Three process options were evaluated; the team selected option three — individual donation items linked to both a donation and client request, with manual incrementation and status changes — providing the most in-depth tracking while remaining buildable.",
+        ],
+      },
+      {
+        heading: "Usability Testing",
+        paragraphs: [
+          "Walk-through usability testing with TPC revealed needed changes: an additional exit point through the 'Forms' header, a 'TPC Client' addition for offline matching, and video walkthroughs explaining the difference between 'Quantity' and 'Total Required.'",
         ],
       },
       {
         heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Design for the Admin, Not Just the End User",
+            heading: "Dev-Design Collaboration",
             paragraphs: [
-              "The real unlock here was making the staff's job easier — which in turn meant more matches for mothers. Sometimes the most impactful design is invisible to the end user.",
+              "Starting from the logic of a feature, creating holistic design specifications, and clearly communicating the importance of design decisions while understanding technical feasibility — all of this was learned through direct collaboration from day one.",
             ],
           },
           {
-            heading: "Engineering Collaboration",
+            heading: "Starting Midway",
             paragraphs: [
-              "Working closely with developers from the start ensured the designs were feasible and reduced rework during implementation.",
+              "Picking up a project midway required two weeks of deep immersion before starting new work. Understanding the holistic picture first enabled better decisions about how new work fit in.",
+            ],
+          },
+          {
+            heading: "MVP versus MVP + 1",
+            paragraphs: [
+              "With significant autonomy, critically analyzing user needs to determine which features went into development first — versus those pushed to future iterations — was a skill actively developed throughout this project.",
             ],
           },
         ],
       },
     ],
     gallery: [],
+    specialThanks:
+      "A huge thank you to my design mentors at UW Blueprint - *Judy*, *Joslyn*, *Carmen*, *Shaahana*, and *Amanda* - for taking me under your wing and teaching me about what it means to work on a team with so many people, how to navigate challenges as a junior designer, and pushing me to do more iterations to see what ideas I can come up with. Appreciate you guys!",
     relatedWork: ["community-fridge", "jump-math"],
   },
   {
     slug: "community-fridge",
-    pageTitle: "KW COMMUNITY FRIDGE SCHEDULING PORTAL",
-    subtitle: "Designing a donation scheduling portal for the KW Community Fridge",
-    skills: ["Interaction design", "Scheduling UX", "Non-profit design"],
-    results: [
-      "Designed a scheduling portal to streamline donation drop-offs at the KW Community Fridge",
+    accentColor: "#852868",
+    headerDark: true,
+    pageTitle: "UW BLUEPRINT PRODUCT DESIGN NON PROFIT WORK FALL 2021",
+    subtitle: "Defining and designing a donation scheduling process for the KW Community Fridge",
+    skills: [
+      "Design system",
+      "Project scoping",
+      "Iterative design",
+      "User research",
+      "Visual design",
     ],
-    timeline: "Fall 2021",
-    team: [],
+    results: [
+      "Helped bring awareness to a local non-profit and improve their workflow",
+    ],
+    timeline: "September - December 2021",
+    team: [
+      { name: "Stacy Kwok", role: "Designer" },
+      { name: "Binalpreet Kalra", role: "Designer" },
+      { name: "Ainley Peña", role: "Product" },
+      { name: "Molly Xu", role: "Product" },
+      { name: "Hanlin Chen", role: "Developer" },
+      { name: "Sheryar Suleyman", role: "Developer" },
+    ],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
         paragraphs: [
-          "The KW Community Fridge is a free food-sharing initiative that relies on community donations. Coordinating drop-off times was chaotic without a dedicated scheduling system.",
+          "The KWCF admin team consists of less than 10 individuals who manage a variety of operations activities, which primarily include scheduling donor drop offs and coordinating volunteer shifts. Currently, all donor drop-offs are managed by one admin who keeps track of everything in their email. This causes issues when the admin is absent, or when others need access to information.",
+          "Our team built a donation and volunteer scheduling platform for the KWCF, so that they have a centralized database of the following information: Which donors will be arriving, what they are bringing, and their donation times; Immediate understanding of times the Fridge is low on stock; When volunteers are required, and when volunteered have signed up for shifts. The duration of the project was scheduled to be 8 months, and I was assigned to this team for the first 4 months of the project. Due to this, most of my work focused on laying the groundwork for the project by scoping it, and creating the design system. I also created the first feature to be deployed on the product - the donor scheduling flow for food drop offs.",
         ],
       },
       {
-        heading: "Process",
+        heading: "Project scoping",
         paragraphs: [
-          "I designed a scheduling portal that allowed donors to book a time slot for drop-offs, reducing crowding and making it easier for organizers to manage supply.",
+          "This section covers our discovery from conversations with the KWCF team, and volunteers. We were able to identify the key pain points and opportunities for each of our user groups, and create a user flow outlining how our solution would solve their problems. Since we were starting this project from scratch, we had to understand what the problem area was, who it was affecting, and how much of it we would be tackling. The goals of scoping were the following: Building a shared understanding of the problem. Drawing on any different viewpoints. Identifying & prioritizing challenges (with a focus on MVP). Expanding on the current vision.",
         ],
-      },
-      {
-        heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Simplicity for All Users",
+            heading: "Admin",
             paragraphs: [
-              "The user base ranged from tech-savvy young adults to older community members. The interface had to be intuitive enough for everyone.",
+              "We sat down with the KWCF team to gauge an understanding of their key problem areas in their everyday processes. After several conversations, this was narrowed down to the following: Non-centralized space for information management. Inability to identify gaps in donation schedule. No way to contact all the volunteers at once to notify them of changes quickly.",
+            ],
+          },
+          {
+            heading: "Volunteers",
+            paragraphs: [
+              "We did the same with 5 different KWCF volunteers and found that their specific pain points were not knowing what was expected of them at their volunteer shift, and oftentimes having to wait around for extended period of time while doing nothing until the donor arrived.",
+            ],
+          },
+          {
+            heading: "Donors",
+            paragraphs: [
+              "While we were not able to directly speak with any donors at this part of the research due to a lack of comfort from the KWCF team, we gathered some insight from conversations with the Admin team instead and our personal research with family and friends who have donated in the past. Based on this, the assumed pain points for the donors were: Lack of ease for rescheduling and recurring donations. Multi-platform communication. Lead time in confirmation. We recognized that these challenges were assumptions that we had made based on secondary research, which needed to be validated upon testing of a MVP version of the product.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Creating a design system",
+        subBlocks: [
+          {
+            heading: "Research",
+            paragraphs: [
+              "We began by looking at Google's Material Design and Apple's Human Interface Guidelines to maintain standards of accessibility, and to understand what the basics of any good design system was. To boil this down into something more understandable for us, we also looked at various other design systems such as Uber's Base, Salesforce Lightning, and Spotify's Encore. Doing this allowed us to better understand how to create principles which actually could be applied in the context of the product we were creating. One major consideration we had to take into consideration was the fact that our engineers had to build the product within 2 months, and so creating a systematic, componentized system from the start was of the essence. We decided to use Chakra UI as the basis of our components, and build off of it so that our engineers could focus on the functionality of the product rather than spending too much time developing the interface.",
+            ],
+          },
+          {
+            heading: "Version One",
+            paragraphs: [
+              "Since the KWCF already had some typography, colors, and branding elements, we used that as a starting point for our system. We drew inspiration from their colourful personality and brand of being welcoming to everyone. After implementing the colours into some of our low fidelity mocks, we realized that there was a large accessibility issue present since there were three different primary colours which when used together did not pass WCAG standards, and gave the product a very messy look. Since these colours were not related to each other, it was difficult for connections to be made between colours and to establish a sense of hierarchy in the actions and buttons.",
+            ],
+          },
+          {
+            heading: "Version Two",
+            paragraphs: [
+              "To fix this we chose to use pink as the primary theme in the system, with dark and light tones as well as grey, black, and white. This presented a more cohesive look, and allowed us to leverage darker colours as to denote important functions and lighter colours to show less urgent functions. By putting our design system into practice and iterating on it, we were able to identify faults which did not stand out to us when theoretically constructing the system.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Facilitating donations",
+        paragraphs: [
+          "This section covers my process in creating the donation scheduling feature. I discuss my process of creating a better understanding of the donor user group, and designing the navigation bar. The key feature that I focused on designing this term was the donor experience for scheduling. This was the first feature in our product roadmap, and so it was important that the preliminary designs were able to be completed within the first half of the term.",
+        ],
+        subBlocks: [
+          {
+            heading: "Setting the ground work",
+            paragraphs: [
+              "Before starting, I wanted a more holistic overview of the donor user base since they were the primary users of this feature. Since we were not able to conduct user interviews with the users, it was even more important that all the assumptions I was making when creating the scheduling feature for donors were clearly recorded and that each part of the feature related back to a specific need of the donors. I created a persona which went over the key needs of the user as well as their current solutions to identify what currently worked, and what didn't.",
+            ],
+          },
+          {
+            heading: "Understanding the market",
+            paragraphs: [
+              "We looked at four competitor scheduling websites to determine their strengths, weaknesses, areas for inspiration, and features which we knew didn't work. Conducting a competitive analysis of the current market allowed us to better gauge what was currently being done well and what needed to be improved on. We found that most websites currently had good automation, view availability for a large group of people, and allowed for communication within the platform itself. Some of the key pain points we found were that some platforms did not allow you to edit your timeslot, while other platforms allowed you to edit everyone's time slot- both of which were not features we wanted to include. After doing this, I set the following as the flow of information to be collected: Date and time information, including frequency; Donation information; Summary. By having the information laid out in a more systematic way, it decreased the chance of donors feeling overwhelmed, and allowed for admin to view the information in a more approachable way. Breaking the complex tasks into smaller steps allows for the cognitive load to be decreased, and gave us the opportunity to gradually introduce the difference choices which needed to be made.",
+            ],
+            images: [
+              { src: "/assets/65ecd23fceb36811f6a80533_62680ca5d632dc44f6ec38ec_Donation%20Information%20Desktop%20(1).png", alt: "Donation information scheduling form for KWCF donors", width: 1440, height: 482 },
+              { src: "/assets/65ecd23fe0e153f539020f8f_626712e3317d781622e73c4d_Scheduling%20-%2018%20(1).png", alt: "KWCF donor scheduling flow", width: 375, height: 421 },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Designing the navigation bar",
+        subBlocks: [
+          {
+            heading: "Version One",
+            paragraphs: [
+              "In the first version of the navigation bar, I had a simple line which was filled in to indicate how much of the process was completed. While this solved the need to show donors how far into the process they were visually, there was no clear indicator on how many parts there were in total.",
+            ],
+          },
+          {
+            heading: "Version Two",
+            paragraphs: [
+              "To combat this problem. I created a version where there were circles as visual indicators with numbers in them to show how many parts were in the process in total, and which part the user was currently on. I also added in checkmarks and changed the colour of completed sections of the form to add a visual indicator to differentiate between completed sections, current sections, and sections left to complete. Doing this provided a holistic look at where the user was in a way which reflected patterns on other websites and did not overwhelm the user with too much information.",
+            ],
+          },
+          {
+            heading: "Desktop version",
+            paragraphs: [
+              "For the desktop version of the navigation bar I kept with the stylistic choices made in the mobile version, however instead of having the numbers present as indicators I changed it to include the title of each page since I had more room. This allowed for more information to be given to the user given the lack of space constraints present in this viewport.",
+            ],
+            images: [
+              { src: "/assets/65ecd23f3af4c369d4f75d70_626716bf4b5a92485fb98e14_Volunteer%20Information-2%20(1).png", alt: "KWCF volunteer information desktop view", width: 375, height: 421 },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Key takeaways",
+        subBlocks: [
+          {
+            heading: "Scoping and strategy",
+            paragraphs: [
+              "This project was my first time taking part in the scoping and discovery process. I was able to understand how to dive into the root of a problem, and then break it down systematically to tackle it in different phases. I learnt how to strategize product features, and how it plays into the broader roadmap.",
+            ],
+          },
+          {
+            heading: "Creating an iterative design system",
+            paragraphs: [
+              "This was a really interesting experience for me! While I had the opportunity to interact with large design systems before, this was the first time I was tasked with creating one. I learnt that just like designing screens, it's important to have an iterative design system and make sure that the system you are creating makes sense for the final product.",
             ],
           },
         ],
       },
     ],
-    gallery: [],
+    gallery: [
+      {
+        src: "/assets/65ecd3eab95a73171e743003_Frame%2033986.png",
+        alt: "KWCF Blueprint team photo collage",
+        caption: "The KWCF Blueprint team!",
+      },
+    ],
+    specialThanks:
+      "A huge thank you to my co-designers on the KWCF team- *Stacy* and *Binal*! You guys are the absolute best, thank you for making me a better designer and friend- can't wait for our next catchup meal :)",
     relatedWork: ["tpc", "jump-math"],
   },
   {
     slug: "jump-math",
-    pageTitle: "JUMP MATH ASSESSMENT PLATFORM",
+    accentColor: "#F3EA9F",
+    calloutBg: "#F3EA9F",
+    externalLink: { label: "CHECK OUT THE LIVE WEBSITE", url: "https://jump-math-prod.web.app/" },
+    pageTitle: "UW BLUEPRINT PRODUCT DESIGN NON PROFIT WORK FALL 2022",
     subtitle: "Designing an assessment creation platform for Jump Math",
-    skills: ["Product design", "EdTech", "Teacher experience design"],
+    skills: ["Design system", "Modular design", "High fidelity design"],
     results: [
-      "Designed an assessment creation platform to help teachers build and deploy math assessments",
+      "Improved the assessment process for 260,000 students annually across Canada",
     ],
-    timeline: "Fall 2022",
-    team: [],
+    timeline: "September - December 2022",
+    team: [
+      { name: "Bonnie Chin", role: "Designer" },
+      { name: "Riishi Jeevakumar", role: "Designer" },
+      { name: "Mehak Dhaliwal", role: "Product" },
+      { name: "Joyce Shi", role: "Developer" },
+      { name: "Carissa Tang", role: "Developer" },
+      { name: "Boya Zhang", role: "Developer" },
+      { name: "Saransh Duggal", role: "Developer" },
+      { name: "Victor Yun", role: "Developer" },
+      { name: "Wais Hundekar", role: "Developer" },
+      { name: "Janet Chen", role: "Developer" },
+    ],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
-        paragraphs: [
-          "Jump Math is a non-profit dedicated to improving math education. Teachers using Jump Math's curriculum needed a tool to create and manage assessments — something that didn't exist in their ecosystem.",
-        ],
-      },
-      {
-        heading: "Process",
-        paragraphs: [
-          "I worked with teachers and Jump Math staff to understand assessment workflows, mapped the end-to-end journey from question creation to student delivery, and designed an interface that felt natural within their existing teaching practice.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Teachers are Power Users",
+            callout: true,
             paragraphs: [
-              "Teachers have complex workflows and strong opinions about their tools. Listening deeply to their frustrations with existing solutions was the most valuable research activity.",
+              "Jump Math is an international math-focused learning platform which empowers student's education by helping children overcome 'math anxiety' by building their confidence and resilience through tackling incrementally more challenging concepts at each stage of learning. They partner with schools to create math programs and curricula to be administered to students.",
+            ],
+          },
+          {
+            columns: true,
+            subBlocks: [
+              {
+                heading: "Problem",
+                paragraphs: [
+                  "Currently the process of creating new assessments for schools, distributing it to teachers, collecting data on performance, and making changes based on this is a very manual and tedious process. There are lots of people involved and many moving parts which result in not enough time to create more tailored content. In order to increase efficiency of the work, **this process needed to be automated and more accessible.**",
+                ],
+              },
+              {
+                heading: "Outcome",
+                paragraphs: [
+                  "We created a platform for admins to create assessments, teachers to distribute assessments as per their timeline, and students to complete the assessments. My focus was on establishing the initial design system, creating the admin management flow, assessment creation flow, and assessment preview once it was created.",
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Visual designs",
+        subBlocks: [
+          {
+            heading: "Admin management",
+            images: [
+              {
+                src: "/assets/65ee2af04e63c78ded5d4f0c_Frame%2033993-p-2600.png",
+                alt: "Jump Math admin management database view showing admin table and Add Admin modal",
+                caption: "Admins can manage teachers and admins through a searchable database, and add new users via the Add Admin modal",
+              },
+            ],
+          },
+          {
+            heading: "Assessment creation",
+            paragraphs: [
+              "In order to allow the most flexibility for admin when creating assessments, we had to allow for a variety of question and answer types. We provided a single and double column layout option, as well as the ability to upload images. To mimic the hierarchal structure of typical exam papers, we had a Question option for the main question and a Text option for additional information provided.",
+              "For response types, we offered multiple-choice, multi-select, and short answer. These were the most common question types Jump Math offered and were the ones that could easily be marked automatically. It was also possible to move elements throughout the page and delete elements similar to other modular platforms.",
+            ],
+            images: [
+              {
+                src: "/assets/65ee315f474caed9e50057e0_Desktop%20-%2083.png",
+                alt: "Jump Math assessment creation editor showing question and response type components",
+                caption: "Teachers can build assessments using question, text, and image components with multiple response type options",
+              },
+              {
+                src: "/assets/65ee316175f511dd884b4987_Desktop%20-%2082.png",
+                alt: "Jump Math assessment creation image upload interface",
+                caption: "Images can be uploaded directly into question content to support visual problem types",
+              },
+              {
+                src: "/assets/65ee315f328404b87b7ecb0b_Desktop%20-%2032.png",
+                alt: "Jump Math multiple choice question creation modal",
+                caption: "Creating a multiple choice question — admins define answer options and mark the correct answer",
+              },
+              {
+                src: "/assets/65ee22944a77785f4db889c2_Apple%20Macbook%20Pro%2016_%20Silver-p-1600.png",
+                alt: "Jump Math assessment creation with uploaded image content",
+                caption: "The assessment creation interface in context — images are rendered inline within question content",
+              },
+            ],
+          },
+          {
+            heading: "Assessment preview",
+            images: [
+              {
+                src: "/assets/ass-preview-jm.png",
+                alt: "Jump Math student assessment preview showing a Grade 5 Ontario Math assessment",
+                caption: "Students complete assessments directly in the platform — all question types render in a clean, accessible format",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Learnings",
+        subBlocks: [
+          {
+            heading: "1. Choosing a path is key",
+            paragraphs: [
+              "When starting off this project, there were so many different problem spaces we could tackle and different ways we could go about it. We were in a bit of a decision paralysis due to not knowing how to proceed and spent a lot of time debating options. I found that sometimes it's best to just pick a path and run with it (after doing some due diligence of course), and figure it out along the way.",
+            ],
+          },
+          {
+            heading: "2. Overcommunicate",
+            paragraphs: [
+              "Especially on remote teams, overcommunicating is an underrated skill. It's essential to communicate timelines, processes, and expectations to everyone involved very clearly and ensure that nothing is implied. Doing this creates a healthy team dynamic and allows everyone to feel appreciated for the work that they are contributing!",
             ],
           },
         ],
       },
     ],
-    gallery: [],
+    gallery: [
+      {
+        src: "/assets/65ee28be06620d0d7bde6d3d_Frame%2033992.png",
+        alt: "Jump Math Blueprint team photos — escape room and team dinner",
+        caption: "L-R: The team fails to get out of an escape room in Waterloo, team dinner in Toronto!",
+        width: 998,
+        height: 384,
+      },
+    ],
+    specialThanks:
+      "Huge shoutout to the Jump Math Blueprint team for being so much fun to work with! *Bonnie*, *Riishi*, *Joyce*, and *Mehak* it was so much fun collaborating with you guys and I learnt so much.",
     relatedWork: ["tpc", "community-fridge"],
   },
   {
     slug: "dr-pill",
-    pageTitle: "DR. PILL — MEDICAL INTAKE REDESIGN",
+    accentColor: "#BFE7E7",
+    pageTitle: "MSCI 343 CLASS PROJECT FALL 2023",
     subtitle: "Improving medical intake practices for the elderly",
-    skills: [
-      "Healthcare UX",
-      "Accessibility design",
-      "User research",
-      "Prototyping",
-    ],
+    skills: ["Physical prototype design", "User flows"],
     results: [
-      "Designed a medical intake experience that reduces cognitive load for elderly patients",
+      "Created an MVP prototype of a reimagined pill box, connecting it to key user needs",
     ],
-    timeline: "Fall 2023",
-    team: [],
+    timeline: "September - December 2023",
+    team: [
+      { name: "Inesh Jacob", role: "", linkedIn: "https://ca.linkedin.com/in/ineshjacob" },
+      { name: "Rodrigo Tiscareno", role: "", linkedIn: "https://www.linkedin.com/in/rodrigo-tiscareno" },
+      { name: "Devansh Kaloti", role: "", linkedIn: "https://ca.linkedin.com/in/devanshkaloti" },
+      { name: "Youssef Abadeer", role: "", linkedIn: "https://www.linkedin.com/in/yabadeer" },
+    ],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
         paragraphs: [
-          "Medical intake forms are notoriously difficult to use — especially for elderly patients who may have limited digital literacy, vision impairments, or cognitive challenges. Dr. Pill reimagines the intake experience to be more accessible and human.",
+          "MSCI 343 (Human-Centered Design) focused on interaction design, the design of interactive products to support the way people communicate and interact in their everyday and working lives. For our term project my team chose to explore how physical and digital products work together by creating a prototype of a pill box and an accompanying mobile app.",
         ],
-      },
-      {
-        heading: "Process",
-        paragraphs: [
-          "We conducted contextual interviews with elderly users and their caregivers to understand barriers in the current intake process, then prototyped and tested multiple solutions focused on reducing cognitive load and improving clarity.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Accessibility is Not Optional",
+            heading: "Problem",
             paragraphs: [
-              "Designing for edge cases — low vision, motor impairments, digital unfamiliarity — often produces better experiences for everyone.",
+              "With 69% of American adults aged 40-79 taking 1 or more prescriptions, and 39% of adults forgetting to take their medications, we looked to solving the problem of the lack of medical adherence.",
+            ],
+          },
+          {
+            heading: "Outcome",
+            paragraphs: [
+              "We combined a physical pill box which dispensed medicines with mobile app to track when refills were needed, automatically send alerts when medicines were missed, and alert emergency contacts if needed.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Research",
+        paragraphs: [
+          "We began by conducting user interviews with our own elderly grandparents to gather some information on their typical processes, when they would take medications, and the different requirements before or after. Having helped my own grandparents whenever I visited them, I leveraged this knowledge to think of some edge cases that would have to be accounted for in the end product.",
+        ],
+        subBlocks: [
+          {
+            heading: "User flows",
+            paragraphs: [
+              "We created user flows of the setup process of the box, how it would ideally behave on a given day, the unhappy path, and various edge cases. It was very important that this product could very easily be integrated within the existing processes that a person would have in order to not inconvenience them and increase initial uptake. Two interesting edge cases we considered were that some medications had to be stored in cold temperatures, and people were often not at home all day and needed to be able to carry the required medications with them. We used the user flows as a summary of pain points we needed to address, and referred back to them when designing our solution space.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Designing",
+        paragraphs: [
+          "We designed our physical prototype and mobile app in parallel in order to ensure that they worked well together and could be tested.",
+        ],
+        subBlocks: [
+          {
+            heading: "Physical box",
+            paragraphs: [
+              "For the prototype of our physical pillbox we demonstrated the following features:",
+            ],
+            listItems: [
+              "Loading space to refill medications at the top so that all medications are stored in one place",
+              "Automatic dispensing to a tray at the bottom based on the intake time",
+              "Live tracking of what medications have been taken at the top of the box",
+              "The ability to mark a 'task' (eating, waking up, etc.) as complete to indicate that a medication prerequisite has been completed",
+              "Muting the box",
+              "The ability to request 'medication to go' and carry it in a smaller box (at the back of the box) if the patient is travelling for the day",
+            ],
+            subBlocks: [
+              {
+                paragraphs: [
+                  "We included the above features in the box itself since these were the core functionalities of the box; even without the complementary mobile application, patients should be able to get the full benefit of the pillbox and ensure that they are adhering to their prescribed medication intake schedule.",
+                ],
+              },
+            ],
+          },
+          {
+            heading: "Mobile app",
+            paragraphs: [
+              "The purpose of the mobile app was to serve as an accompaniment to the physical box. It allowed for remote monitoring of the status of the box, what medications have been taken, and if refills were required. This could be done by the patient themselves or they could connect their account with a caretaker.",
+            ],
+            subBlocks: [
+              {
+                heading: "Onboarding",
+                paragraphs: [
+                  "In the onboarding, after creating a profile we connected the physical box to the app through a QR code in order to easily facilitate the connection.",
+                  "The primary user was also invited to connect caretaker to their account, who would then get sent a unique code they could enter on their app to connect to the primary user.",
+                ],
+                images: [
+                  { src: "/assets/65ee37fcf9067f2f20c2bf61_pill1.png", alt: "Dr. Pill app onboarding screen one" },
+                  { src: "/assets/65ee60d5428799557fab61ba_iPhone%2014%20%26%2015%20Pro%20Max%20-%2012.png", alt: "Dr. Pill app onboarding QR code connection screen" },
+                ],
+              },
+              {
+                heading: "Notifications",
+                paragraphs: [
+                  "Notifications can be sent to both the patient and the caretaker. These can be about the status of medication intake, the pillbox, or emergency alerts.",
+                ],
+                images: [
+                  { src: "/assets/65ee65c631eb4ae0c2904c5c_Basic%20reminder%20-%20Caretaker.png", alt: "Dr. Pill caretaker reminder notification" },
+                  { src: "/assets/65ee65c666cb99503d20d194_iPhone%20-%20Lock%20Screen%20-%20Notifications%20Collapsed%20-%20Light.png", alt: "Dr. Pill lock screen notification collapsed" },
+                ],
+              },
+              {
+                heading: "Home screen",
+                paragraphs: [
+                  "Both caretakers and patients are able to tell how many medications they have taken, how many are remaining, when they need to be taken, prerequisites and stock remaining reminders. This is present in order to provide a holistic view right off the bat of their intake health.",
+                ],
+                images: [
+                  { src: "/assets/65ee60d58f3060668511efd0_Patient%201.png", alt: "Dr. Pill patient home screen" },
+                  { src: "/assets/65ee633ba6602ea7e7a5cc9d_Home%20Caretaker%20Final2.png", alt: "Dr. Pill caretaker home screen" },
+                ],
+              },
+              {
+                heading: "Status monitoring",
+                paragraphs: [
+                  "In order to have both a history and forecast of medication intake, it is possible to see the upcoming schedule for a given date as well as taken and missed medicines for a specific day.",
+                ],
+                images: [
+                  { src: "/assets/65ee65b5a4a3293c33fba6c9_Schedule2.png", alt: "Dr. Pill schedule and status monitoring screen" },
+                  { src: "/assets/65ee65b6a6602ea7e7a6b9d5_Medicine%20-%20regular.png", alt: "Dr. Pill medication tracking screen" },
+                  { src: "/assets/65ee57f5e679f7ec3c9654b6_pill3%201.png", alt: "Dr. Pill app screen three" },
+                  { src: "/assets/65ee57888b7e9b7aa4e41e90_pill4%201.png", alt: "Dr. Pill app screen four" },
+                  { src: "/assets/65ee42280a440ab8f8d1c7b5_pill5.png", alt: "Dr. Pill app screen five" },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Learnings",
+        paragraphs: ["Here are some of my key learnings from the term:"],
+        subBlocks: [
+          {
+            heading: "1. How to design with physical products in mind",
+            paragraphs: [
+              "This was my first time designing a physical product that would accompany a digital one – it was a really interesting experience to think about hardware functionalities, and how the two would have to work together. I found that doing the two in parallel allowed for a cohesive view of the interactions that would be done by the user in order to account for all the cases.",
+            ],
+          },
+          {
+            heading: "2. Simplifying complex user flows",
+            paragraphs: [
+              "With medications and daily processes that have so many edge cases, it is easily to get overwhelmed by the many options present. In order to create an MVP, it's necessary to simplify these user flows and focus on creating solutions that work for most use cases and then iterating to consider everything else.",
             ],
           },
         ],
@@ -492,24 +1380,236 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "leafup",
+    accentColor: "#F5FBF6",
     pageTitle: "LEAFUP — SUSTAINABLE UPCYCLING",
-    subtitle: "Promoting sustainable practices through gamified upcycling",
-    skills: ["Gamification", "Sustainability design", "Mobile UX"],
+    subtitle: "Design for Change case study",
+    skills: [
+      "Market analysis",
+      "User interviews",
+      "Journey mapping",
+      "Usability testing",
+      "Prototyping",
+    ],
     results: ["WLU Design for Change Finalist 2021"],
-    timeline: "2021",
-    team: [],
+    timeline: "March 2021",
+    team: [
+      { name: "Yi Nan Zhang", role: "Designer" },
+      { name: "Janice Chen", role: "Designer" },
+    ],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
         paragraphs: [
-          "LeafUp is a gamified upcycling platform that encourages users to repurpose items they would otherwise discard — turning sustainable behaviour into a rewarding experience.",
+          "This project was done as part of the Wilfrid Laurier Design for Change designathon, where our team was one of the finalists!",
+        ],
+        subBlocks: [
+          {
+            heading: "Problem",
+            paragraphs: [
+              "People often throw out items that are unused or do not serve its initial purpose anymore. This causes a huge problem for the environment, as the items build up in landfills and increase the amount of waste generated. When looking for new products, individuals simply purchase new items from stores, and continue this cycle of purchasing items, and throwing out.",
+            ],
+          },
+          {
+            heading: "Solution",
+            paragraphs: [
+              "Creating a platform where users can find inspiration for what they can do with their disposable items, and provide incentives for users to create sustainable alternatives for store purchased goods.",
+            ],
+          },
         ],
       },
       {
-        heading: "Process",
-        paragraphs: [
-          "We identified that the main barrier to sustainable behaviour was motivation — not knowledge. By applying gamification mechanics (points, streaks, community challenges), we designed a system that made doing good feel good.",
+        heading: "Discovering the problem",
+        subBlocks: [
+          {
+            heading: "USER SURVEYS",
+            paragraphs: [
+              "In order to get an understanding of the general public's knowledge of upcycling and gauge their enthusiasm to start learning, we created and distributed a survey which collected basic demographic information, current familiarity, and willingness to start upcycling if they learnt more about the process.",
+              "Collecting demographic information allowed us to understand what parts of the population we were getting input from, and who was being excluded so that we could make more informed decisions for future iterations.",
+              "This data informed us that we would have to include an educational component during both the onboarding and throughout the application experience as well in order to continuously provide new knowledge on upcycling habits.",
+              "Since majority of our respondents were in the age group of 18-24, we decided to gear our design and user interface to be more modern, and using topical design themes.",
+            ],
+          },
+          {
+            heading: "USER INTERVIEWS",
+            paragraphs: [
+              "To get a deeper understanding of peoples main motivations and frustrations in the current upcycling process, we conducted user interviews with 7 individuals, who fell under three main categories: undergraduate student, teenager, and adult. Based on the interviews, we came to the following conclusions:",
+            ],
+            subBlocks: [
+              {
+                paragraphs: ["Biggest obstacles:"],
+                listItems: [
+                  "Access to information: there is a lack of information regarding how upcycling works and what/how people can do, which causes hesitancy to start due to unfamiliarity.",
+                  "Inconvenience: users don't know what items they have to use or how much time it will take to create new items.",
+                  "Lack of ideas: it is difficult to come up with ideas for creations based on the items that people have at home, especially when just starting up.",
+                ],
+              },
+              {
+                paragraphs: ["Biggest motivators:"],
+                listItems: [
+                  "Competition: people are motivated by competing against their friends, and getting ideas based on what others have done.",
+                  "Impact visualization: showing their actual impact will motivate them to do more and give back.",
+                  "Saving money: people tend to keep used packaging materials and reuse it for other purposes as this retains quality.",
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Who are the users?",
+        subBlocks: [
+          {
+            heading: "USER PERSONA",
+            paragraphs: [
+              "In order to summarize all the data we found from our user interviews and surveys, we created a user persona which describes the main user base we were targeting the application to be for. Based on this, we created the features listed below.",
+            ],
+            images: [
+              { src: "/assets/65ed6b7c1d2d4ecefd5d9264_Group%252014-p-2000.png", alt: "Leafup user persona overview" },
+            ],
+            listItems: [
+              "Inspiration page for users to view others creations, as well as find instructions to create similar products",
+              "Create function for users to post their own creations, difficulty level and required materials",
+              "Points system and leaderboard to encourage friendly competition and create a gamified aspect to creating more sustainable solutions",
+              "Visualized impact in the profile page for individuals to get a quantitative understanding of the impact they have made; we chose to do this in amount of CO2 saved, and number of trees planted (where 100 points equaled to 1 tree)",
+            ],
+          },
+          {
+            heading: "JOURNEY MAPPING",
+            paragraphs: [
+              "To ensure that the features we ideated and journey we created actually made a noticeably positive impact on the users' journeys, we mapped out a user journey of purchasing a new item to its end of usability, and compared the process with and without the application.",
+              "We found that while there was still a dip in user emotion when the usability of a product ended, instead of continuing that dip downwards, the new application allowed for the feeling to be reversed. Since the user now had a new challenge to tackle, and was able to both be educated and take part in friendly competition, they felt better about their impact on the world compared to if they had simply thrown out their product.",
+            ],
+            images: [
+              { src: "/assets/65ed6c54fdebfc980f46cd8c_Group%2079.png", alt: "Leafup user journey map with and without the application" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Bringing it to life!",
+        subBlocks: [
+          {
+            heading: "WIREFRAMES",
+            paragraphs: [
+              "Based on our user research, we created wireframes for each of the main features we planned on including. After deciding the finer points of what each of the features consisted of, we drew out multiple layout options for each of them in order to visualize how a user would navigate through it.",
+              "Doing this helped us get an idea of which features provided the most benefits to the user and contributed to the user journey. By exploring various layout options in each of the sections, we found common UX principles which could be applied to make the features as easy to access as possible.",
+            ],
+            images: [
+              { src: "/assets/65ed6c434891515fa158e426_1_Rd39pt7ZBOuMjkYyB3CClQ.png", alt: "Leafup wireframe layouts for core features" },
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1cda_1_2JhoPQuhGWqAEr4gDuc8QQ.png", alt: "Leafup wireframe exploration screen two" },
+            ],
+          },
+          {
+            heading: "STYLE GUIDE",
+            paragraphs: [
+              "Since this product was targeted at an extremely large audience, it was important to have an inclusive and accessible design. This was done by ensuring that our colour use met the WCAG standards, and that all the icons we used had some form of text accompanying it so as to avoid assumptions for a diverse audience.",
+            ],
+          },
+          {
+            heading: "MEDIUM FIDELITY MOCKUPS",
+            paragraphs: [
+              "Based on our initial wireframes, we created mid-fi prototypes on Figma. Throughout this process, we focused on the most important features we wanted to test, so that we could then get feedback on what to improve for future iterations.",
+            ],
+            images: [
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1cdd_1_Gp4kiSS_EeOv0xcSl5GEjw.png", alt: "Leafup medium fidelity mockup one" },
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1ce0_1_1sh4tPBZIVx2YAH966WO4Q.png", alt: "Leafup medium fidelity mockup two" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Will it meet the test?",
+        subBlocks: [
+          {
+            heading: "USER TESTING",
+            paragraphs: [
+              "In order to get an unbiased response to the application, we used non-leading questions such as the following:",
+            ],
+            listItems: [
+              "What is the first task you would do?",
+              "How do you find the information on the page?",
+              "What is your thought process when seeing this screen?",
+              "What do you expect to happen based on your actions?",
+              "What do you like/dislike the most?",
+            ],
+            subBlocks: [
+              {
+                paragraphs: ["Based on our user testing, we made the following changes:"],
+                listItems: [
+                  "Revamped the impact section to include more tangible numbers which helps quantify the users impact in more common terms",
+                  "Added more labels, titles and descriptions to explain the more niche aspects of the application",
+                  "Implemented an onboarding process to explain the leaf points system",
+                  "Refined the leaderboard to be more indicative of where the user fell in the group, as well as how they could reach the next level",
+                ],
+              },
+            ],
+          },
+          {
+            heading: "ONBOARDING",
+            paragraphs: [
+              "Through a comprehensive onboarding, users are both able to understand the product and also set up their personal preferences to allow for customized recommendations to populate.",
+            ],
+          },
+          {
+            heading: "UPLOADING",
+            paragraphs: [
+              "One of the main features of the application is to easily allow users to upload their upcycled creation as a post for the global community to see. This allows them to get inspired by millions of people and their creations from across the world!",
+            ],
+          },
+          {
+            heading: "HOME SCREEN",
+            paragraphs: [
+              "Users can read the fact of the day for informative environmental news, and view their current standing.",
+            ],
+          },
+          {
+            heading: "INSPIRATION",
+            paragraphs: [
+              "Users can follow quick blogs or videos for an easy tutorial on hundreds of creations.",
+            ],
+          },
+          {
+            heading: "LEADERBOARD",
+            paragraphs: [
+              "They can also collect leaf points to compete with their friends, and check their standings on the leaderboard.",
+            ],
+          },
+          {
+            heading: "PROFILE",
+            paragraphs: [
+              "Users can admire their previous creations and collections, as well as view, share, and save their impact on the environment.",
+            ],
+            images: [
+              { src: "/assets/65ed6c49c836e1218abbb7bd_Group%201425.jpg", alt: "Leafup final profile screen mockup" },
+              { src: "/assets/65ed6c4b1d59ddbdaad440fc_Group%201424.png", alt: "Leafup final app screens collection" },
+              { src: "/assets/65ed6c581e5bfcd07e55b0f6_profilev5.gif", alt: "Leafup profile page interaction" },
+              { src: "/assets/65ed6c581e5bfcd07e55b0fa_4.gif", alt: "Leafup create post flow" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What I learnt",
+        subBlocks: [
+          {
+            heading: "WORKING IN A TEAM",
+            paragraphs: [
+              "This project was my first time going through the entire design process with a team, from initial ideation all the way to prototyping, and in a one month timeline. I learnt the importance of dividing up the work we had, but also being able to implement each other's conclusions within our individual work in order to create a cohesive product. Since I focused on the user research and usability testing, I learnt how to successfully communicate my key takeaways without bias to the rest of the team, as well as my ideas for the implementation of what I learnt, so that it could then be done in future iterations. Having multiple eyes on the product was very effective in ensuring that we addressed the entire user flow, and did not simply focus on the technology aspect, but also how we could have it embedded within the users life.",
+            ],
+          },
+          {
+            heading: "USABILITY TESTING",
+            paragraphs: [
+              "Since this was my first time conducting any sort of usability testing, I went in with the preconceived notion that any user feedback was feedback on my ideas. However the feedback I received was simply their experience, and any criticism was on how the application functioned within their required task. When I took 'myself' out of the ideas, I was able to remove the bias and subjectivity on how I perceived them, which enabled me to generate real key takeaways. I also found the importance of open-ended questions, and understanding user perceptions before moving on to task based activities.",
+            ],
+          },
+          {
+            heading: "ACCESSIBILITY IN BRANDING",
+            paragraphs: [
+              "This project was my first foray into learning more about accessible design, and I was able to learn more about implementing WCAG standards with the colours I used, as well as how different font sizes and typography was viewed to different people. Doing this is incredibly important, as the branding is one of the first points of contact for the user and having it be usable to everyone is the only way people would be willing to use the solution created.",
+            ],
+          },
         ],
       },
     ],
@@ -518,31 +1618,239 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "olt",
-    pageTitle: "ONTARIO LAND TRIBUNAL WEBSITE REDESIGN",
+    accentColor: "#D5F0D4",
+    pageTitle: "ONTARIO DIGITAL SERVICE PRODUCT DESIGN INTERNSHIP SUMMER 2021",
     subtitle: "Redesigning the Ontario Land Tribunal's website",
     skills: [
-      "Government UX",
-      "Information architecture",
-      "Accessibility",
-      "Content design",
+      "Jurisdictional analysis",
+      "Affinity mapping",
+      "Stakeholder communication",
+      "Design thinking",
+      "Prototyping",
+      "Usability testing",
     ],
     results: [
-      "Redesigned the Ontario Land Tribunal website to improve navigability for legal professionals and the public",
+      "Redesigned the Ontario Land Tribunal website to improve navigability for legal professionals, planning professionals, homeowners, and municipal workers",
     ],
-    timeline: "Summer 2021",
-    team: [],
+    timeline: "June - August 2021",
+    team: [
+      { name: "4 product designers", role: "" },
+      { name: "1 project manager", role: "" },
+    ],
     isNDA: false,
     sections: [
       {
-        heading: "Overview",
+        callout: true,
         paragraphs: [
-          "The Ontario Land Tribunal handles land use planning and appeals in Ontario. Its website served both legal professionals and members of the public — a wide audience with very different needs.",
+          "Please note that the work conducted in this case study is preliminary, and the government has made no commitment to the creation of this product.",
+          "The work done in this case study is a part of my Summer 2021 internship at the Ontario Digital Service, a digital service office within the Government of Ontario which aims to rethink how online services are designed and make them faster, clearer and simpler for people. During my time there, I was a Product Design and User Research Intern in the Experience Design Chapter.",
         ],
       },
       {
-        heading: "Process",
+        heading: "Problem",
         paragraphs: [
-          "I conducted a heuristic evaluation of the existing site, performed user research with both legal professionals and general public users, and redesigned the information architecture and visual design to serve both audiences more effectively.",
+          "In order to design a new website for the Ontario Land Tribunal, my team and I were brought in to conduct discovery work to determine user pain points, as well as make recommendations on what could be improved for the new site. The Ontario Land Tribunal website encounters about 3000 new users a month, but is found to be vastly confusing due to recent legislative changes and a lack of tested information architecture.",
+        ],
+      },
+      {
+        heading: "Understanding the project",
+        subBlocks: [
+          {
+            heading: "A LITTLE BIT ABOUT GOVERNMENT",
+            paragraphs: [
+              "The reason this project was started was because the Local Planning Appeal Tribunal (LPAT), Environmental Review Tribunal (ERO), Board of Negotiation (BON), Conservation Review Board (CRB), and the Mining and Lands Tribunal (MLT) were merged into a single entity called the Ontario Land Tribunal (OLT). Due to this, the OLT put together a quickly constructed website which is loaded with too much information. As a part of this project we were working with the Ontario Land Tribunals Business and Communication Team under the Ministry of the Attorney General to redesign their current website.",
+            ],
+          },
+          {
+            heading: "WHAT IS HAPPENING RIGHT NOW",
+            paragraphs: [
+              "We laid out the current site flows that users were using to best understand the problem space we would be tackling, as well as the users we would be talking to. We started off the project by setting out expectations, scoping out what needed to be done, and discussing what status the current website was at. During this process, we identified what changes had been made based on the amalgamation and understood what the OLT team assumed to be the main goal of the website.",
+              "We also identified the key user groups based on the analytics the OLT team currently had.",
+              "In order to better understand the functionalities of the current website, we went mapped out the three main flows users were going through (below).",
+            ],
+            images: [
+              { src: "/assets/65ed718bdb726d79da2ac68b_OLT-vm-full.jpg", alt: "Current OLT user flows: filing an appeal, attending a hearing, and checking case status", caption: "Three processes illustrated: filing an appeal, attending a hearing, and checking case status." },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "PROJECT CONSTRAINT",
+        paragraphs: [
+          "After coming to a preliminary understanding of the project scope, we decided to conduct user research sessions with lawyers, planning professionals, municipal workers, and homeowners. However, the OLT team mentioned that they were against compensation due to a possibility of being seen as partial in a case outcome.",
+          "While we understood where they were coming from, it was imperative for us to compensate users, especially those from the general public in order to get a diverse range of participants. After spending various meeting sessions discussing the importance of inclusivity and accessibility within our research and communicating this to the Ministry of the Attorney General, we were able to set out very clear guidelines on which participant types would and would not receive compensation.",
+        ],
+      },
+      {
+        heading: "Interviews and analysis",
+        paragraphs: [
+          "As a team we conducted 10 interviews with 4 law professionals, 1 planning professional, 3 home owners, and 2 municipal workers.",
+          "In order to better understand the problem, we did the following as our analysis:",
+        ],
+        listItems: [
+          "Created affinity maps based on key user quotes to create a problem statement",
+          "Identified jobs to be done and UI issues",
+          "Made empathy maps to understand pain points",
+          "Defined multiple user journeys to understand the holistic process",
+        ],
+        subBlocks: [
+          {
+            heading: "COMING TO CONCLUSIONS",
+            paragraphs: [
+              "After completing all the interviews we wrote down the main pain points from each user interview to understand the commonalities between the various participants, and what was repeated. If a specific comment or concern was repeated across multiple users, we made sure to note it down as a key problem that hindered the user experience.",
+              "We then combined the recurring user quotes for each user group into affinity maps, as well as identified the main uses they had for the website.",
+            ],
+            images: [
+              { src: "/assets/65ed71988090071627c94129_olt-kf-1.jpg", alt: "Affinity map for homeowners with key findings and main website uses", caption: "Affinity map for homeowners, with key findings and main website uses." },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Identifying the problem statement",
+        paragraphs: [
+          "Based off of this we identified the key problem statement to be:",
+          "The current Ontario Land Tribunal's website is not meeting user needs, which has resulted in increased workflow time, inefficient use of resources, and users feeling an overall lack of care from the Tribunal.",
+          "Our goal as a team was to:",
+          "Create a one-stop shop where users would be able to easily find access and edit the information they needed, and feel as though they were being supported throughout the entire process.",
+        ],
+        subBlocks: [
+          {
+            heading: "EMPATHY MAPPING",
+            paragraphs: [
+              "Following this, we created an empathy map for each user group, which helped us separate the key insights into pains, gains, and actions that are completed. This gave us a better understanding of the key tasks each page was used for by each user group and their intended outcomes.",
+              "From the empathy maps we noted the key jobs to be done which connected the tasks to the current website workflow and UI issues present which were presented to the stakeholders as 'easy fixes' for them to tackle.",
+            ],
+            images: [
+              { src: "/assets/65ed719f823b2294e185ca2e_jtbd-olt.jpg", alt: "OLT jobs to be done page", caption: "One of the jobs to be done pages." },
+              { src: "/assets/65ed719f823b2294e185ca37_uii-olt.jpg", alt: "OLT UI issues observation board", caption: "One of the UI issues observation boards." },
+            ],
+          },
+          {
+            heading: "USER JOURNEYS",
+            paragraphs: [
+              "In order to consolidate all of this, we created user journeys (below) for key areas of navigation and laid out the users who went through this process, steps to perform the action, barriers currently present, and what is important to successfully get to the desired outcome. This helped us create a cohesive understanding of where the problem areas laid, how they were encountered, and what the intended goals of the actions were.",
+              "Doing this allowed us to isolate key problems, ideate improvements, and come up with new functionalities which would provide a better solution for the user's needs.",
+            ],
+            images: [
+              { src: "/assets/65ed71a2b4235d718c586771_user-journey.jpg", alt: "OLT user journey map for key website navigation areas" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What we found and what it meant",
+        paragraphs: [
+          "Our recommendations were broken down into nine categories based on the various parts of the website, but focused on the overall information architecture, E-Services (Calendar, Status, Decisions), content reframing, improving accessibility, and embedding changes in the offline process.",
+        ],
+        subBlocks: [
+          {
+            heading: "ASSUMPTIONS",
+            paragraphs: [
+              "An assumption we made in our recommendations was that users would know what tribunal their case was filed under, and some basic information to identify their individual case (appellant name, defendant name, location, etc.). We also assumed that the information presented on the website would be timely, and up-to-date from all of the municipal and provincial offices involved.",
+            ],
+          },
+          {
+            heading: "CONSTRAINTS",
+            paragraphs: [
+              "A constraint that we faced was that the large amount of information posted on the website (various versions of laws, forms, etc.) cannot be saved on the database. Due to this, it became important to clearly identify when external links would be leading the user to a different page and what actions could be completed on the next page.",
+            ],
+          },
+          {
+            heading: "KEY FINDING 1",
+            paragraphs: [
+              "Users have difficulty locating their case due to the large number of open and closed cases present, with very limited searching capacities.",
+              "Recommendations: Allow for increased searching options beyond just the case file number; Add a filtering functionality for year and tribunal type; Reorder cases to show open cases first; Allow users to sign up to receive email notifications for updates on a case; Improve the municipality selection option with a type-ahead search; Change file naming and description conventions to make them more descriptive following industry standards.",
+            ],
+            images: [
+              { src: "/assets/65e3f3dff75f133236b89c1a_kf1-p-2600.png", alt: "OLT key finding 1: case search and filtering redesign recommendations" },
+              { src: "/assets/65ed71ab34196b9c90b56d30_olt-q1-1.png", alt: "OLT e-services case status redesign screen one" },
+              { src: "/assets/65ed71ab34196b9c90b56d35_olt-q1-2.png", alt: "OLT e-services case status redesign screen two" },
+              { src: "/assets/65ed71ab34196b9c90b56d32_olt-q1-3.png", alt: "OLT e-services case status redesign screen three" },
+            ],
+          },
+          {
+            heading: "KEY FINDING 2",
+            paragraphs: [
+              "Users do not have enough accurate information being shown in a timely manner to determine what availabilities there are in the calendar.",
+              "Recommendations: Consolidate the case dates for all the tribunals into one calendar to ensure all the information is kept up to date; Follow the Apple/Google Calendar standard of display to increase readability and reduce interactions required; Evaluate the offline process to understand where there are bottlenecks in scheduling; Provide clarity on what dates are available for booking.",
+            ],
+            images: [
+              { src: "/assets/65e3f467342fae21f3e2bc8e_kf2-p-2600.png", alt: "OLT key finding 2: calendar and scheduling redesign recommendations" },
+              { src: "/assets/65ed7184823b2294e185b798_olt2-p-1080.png", alt: "Screenshot of the OLT current E-Calendar page", caption: "Screenshot of the Ontario Land Tribunal's current E-Calendar page." },
+              { src: "/assets/65ed7184823b2294e185b79e_olt3-p-1080.png", alt: "Screenshot of the OLT redesigned E-Calendar page", caption: "Screenshot of the Ontario Land Tribunal's redesigned E-Calendar page." },
+              { src: "/assets/65ed71ad84b3fb349d5f1491_olt-q2-1.png", alt: "OLT calendar redesign screen one" },
+              { src: "/assets/65ed71ad84b3fb349d5f148b_olt-q2-2.png", alt: "OLT calendar redesign screen two" },
+            ],
+          },
+          {
+            heading: "KEY FINDING 3",
+            paragraphs: [
+              "Hyperlinks and headings are identical in forms and users can only differentiate between the two using hover state which is not available on mobile.",
+              "Recommendations: Improve the visual hierarchy and formatting of how forms are displayed by following Ontario.ca style guidelines; Create a scannable and searchable table for forms; Clearly indicate the difference between PDF, HTML, and Word documents as well as what each of their functionalities are.",
+            ],
+            images: [
+              { src: "/assets/65e3f467200e9c39f9a56daf_kf3-p-2600.png", alt: "OLT key finding 3: forms and document hierarchy recommendations" },
+              { src: "/assets/65ed71b0567ae9e58b2cadd5_olt-q3-1.png", alt: "OLT forms redesign screen one" },
+              { src: "/assets/65ed71b0567ae9e58b2cadd2_olt-q3-2.png", alt: "OLT forms redesign screen two" },
+              { src: "/assets/65ed71b0567ae9e58b2cadd7_olt-q3-3.png", alt: "OLT forms redesign screen three" },
+            ],
+          },
+          {
+            heading: "KEY FINDING 4",
+            paragraphs: [
+              "All of the many fees are listed in a long table that makes finding specific information difficult, especially given users' lack of knowledge regarding the process.",
+              "Recommendations: Implement a better visual hierarchy with grouped components; Allow for an ability to filter or search through different types of fees; Provide pricing based on an interactive model, such as a diagnostic quiz.",
+            ],
+            images: [
+              { src: "/assets/65e3f466c7732269dfa3dec2_kf4-p-2600.png", alt: "OLT key finding 4: fees table redesign recommendations" },
+              { src: "/assets/65ed71b54fd479f1cb2f6fd5_olt-q4-1.png", alt: "OLT fees redesign screen one" },
+              { src: "/assets/65ed71b54fd479f1cb2f6fd7_olt-q4-3.png", alt: "OLT fees redesign screen two" },
+            ],
+          },
+          {
+            heading: "KEY FINDING 5",
+            paragraphs: [
+              "Users find it difficult to understand the purpose of each part of the website and how to find important information relevant to them.",
+              "Recommendations: Use the homepage to provide users with access to frequently-used content; Improve navigability and discoverability of pages by implementing a single navigation bar with minimal sub-groups; Provide a clearer overview and timeline of the appeals process for those who are unfamiliar with the system; Consider using elements of the Ontario Design System such as typography and form components.",
+            ],
+            images: [
+              { src: "/assets/65e3f464140209a7c216b109_kf5-p-2600.png", alt: "OLT key finding 5: homepage and navigation redesign recommendations" },
+              { src: "/assets/65ed71b9bebb9ab36f8930b5_olt-q5-1.png", alt: "OLT homepage redesign screen one" },
+              { src: "/assets/65ed71b9bebb9ab36f8930b7_olt-q5-2.png", alt: "OLT homepage redesign screen two" },
+              { src: "/assets/65ed71b9bebb9ab36f8930ba_olt-q5-3.png", alt: "OLT homepage redesign screen three" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Next steps and key learnings",
+        paragraphs: [
+          "While this project is now being passed off to the OLT team to work with a vendor, our research will still lay the foundation for major reworkings of the website.",
+          "Throughout this project, not only did I learn a lot about discovery research, but also stakeholder communications and leading a project team through a sprint.",
+        ],
+        subBlocks: [
+          {
+            heading: "PRESENTING NORTH STAR VISIONS",
+            paragraphs: [
+              "During this project, there were many recommendations that we provided that were not immediately feasible, due to many external factors. While we understood this, it was incredibly important for us to present our visions for what the most user-centric product would look like to decision-making stakeholders.",
+              "We made sure that while we presented these North Star visions, we accompanied them with more feasible options of how to address the user needs based on the current constraints in place.",
+            ],
+          },
+          {
+            heading: "COMPROMISING WITH STAKEHOLDERS",
+            paragraphs: [
+              "Since this project involved working with another Ministry who had their own set of rules and regulations, it was extremely important that all correspondence to the public was done in a way which met our needs and their standards. I learnt how to communicate the reasoning behind our needs to conduct user research, while also understanding their reasons for hesitation.",
+              "Similar to understanding the user's problem with a product, I determined the root cause of the Ministry's hesitation and facilitated a very open working environment with frequent checkpoints where the stakeholder team could bring up any concerns they had.",
+            ],
+          },
+          {
+            heading: "HOW OFFLINE CHANGES IMPACT ONLINE PROCESSES",
+            paragraphs: [
+              "We realized quite quickly during this project that the improvement of the online process was very closely tied with much needed improvements to the holistic offline process. During many of the user interviews, participants mentioned that they used the website as their primary means of communication from the overall Tribunal body. Facilitating a slow-moving offline process into an online medium, meant that the resultant product would also be slow-moving.",
+              "To resolve this, I delved into the problem area to understand what offline processes could be improved in our recommendations. We provided this, along with the impacts it would have on making an overall user-centric solution.",
+            ],
+          },
         ],
       },
     ],
@@ -551,25 +1859,165 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "smartstop",
+    accentColor: "#FFEEF0",
     pageTitle: "SMARTSTOP — TRAFFIC & PARKING",
-    subtitle: "Improving traffic and parking flow around the city",
-    skills: ["Mobile UX", "Civic tech", "Prototyping"],
+    subtitle: "Managing traffic in local roads, parking lots, and popular areas",
+    skills: [
+      "As-is mapping",
+      "User personas",
+      "How might we mapping",
+      "MoSCoW prioritization",
+      "Wireframing",
+      "Prototyping",
+    ],
     results: ["First design project — exploring urban mobility challenges"],
-    timeline: "Fall 2020",
+    timeline: "December 2020",
     team: [],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
-        paragraphs: [
-          "SmartStop was my first product design project — an exploration of how technology could reduce traffic congestion and help drivers find parking more efficiently.",
-          "This project was where I fell in love with the product design process: understanding a problem deeply, generating ideas, and prototyping solutions.",
+        subBlocks: [
+          {
+            heading: "Problem",
+            paragraphs: [
+              "Drivers are often unsure on how to plan their trip, whether it is long queues at curb-side pickup or not knowing where to find a parking spot, making trip planning a tedious process",
+            ],
+          },
+          {
+            heading: "Solution",
+            paragraphs: [
+              "Having a community driven platform where users contribute information about current conditions to inform others so that they can plan appropriately.",
+            ],
+          },
         ],
       },
       {
-        heading: "Key Learnings",
+        heading: "BACKGROUND",
         paragraphs: [
-          "Starting with user needs — not features — was the biggest lesson. It sounds obvious, but as a first-time designer, it took real practice to stop jumping to solutions.",
+          "I first encountered this problem at the elementary school near my house where parents complained about having to wait almost two hours ahead of time to secure a spot in line at the end of the day.",
+          "I found that this problem was not isolated and occurred at various locations everyday during peoples commutes.",
+          "Being prepared ahead of time would allow drivers to either depart at an optimal time or make alternative arrangements on how to circumvent the wait times.",
+        ],
+      },
+      {
+        heading: "User Research",
+        subBlocks: [
+          {
+            heading: "AS-IS MAPPING",
+            paragraphs: [
+              "In order to understand the users exact pain point during the entire journey, I created two as-is maps of the users thoughts, feelings, and actions. Since the problem was two-pronged, there were two possible ways a user might chose to come into the problem space.",
+              "Doing this allowed me to identify where in the users' life the solution would fit into. I found that the solution created would have to be quick and easily navigable, with little onboarding. Since the user is approaching the application from a place of frustration, it is imperative to reduce that with as little user input as possible.",
+            ],
+            images: [
+              { src: "/assets/65ed6e184fd479f1cb2d7134_As%2520Is%2520Map%2520Parking-p-1080.jpeg", alt: "SmartStop as-is map for the parking and wait time user journey" },
+            ],
+          },
+          {
+            heading: "PERFECTING PERSONAS",
+            paragraphs: [
+              "In order to identify how the application will fit in with the lifestyle and practices of the user, I created user personas of the target users. The two user personas helped formulate the paths a standard user would take and determine where the two types of actions would cause the path to diverge.",
+              "Since Esther's problems are geared towards calculating line wait times, determining the optimal time and route to take to arrive at a location by a specific time, this user persona was used to determine the potential constraints that she may face when navigating the application.",
+              "Jacob's persona focused on using the application to plan ahead and find parking spots- his persona helped determine the finer points that the application would address and how to incorporate it with the rest of the platform.",
+            ],
+            images: [
+              { src: "/assets/65ed6e09c7531e81687e6a26_Group%25202-p-1600.png", alt: "SmartStop user personas overview" },
+              { src: "/assets/65ed6e1b37778e83140f6385_image%252022-p-1080.png", alt: "SmartStop Esther user persona — focused on line wait times" },
+              { src: "/assets/65ed6e1b37778e83140f6397_image%252023-p-1080.png", alt: "SmartStop Jacob user persona — focused on parking planning" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Ideation",
+        subBlocks: [
+          {
+            heading: "HOW MIGHT WE MAP",
+            paragraphs: [
+              "After identifying the place in the journey the user would be most affected, I began ideating potential problem areas that could be addressed through a How Might We Map (click here to view). This was done to create a frame around which I would solidify my ideas- by having the outer boundaries of what the solution would encompass, I knew how far in the problem space to ideate for.",
+              "Doing this helped me put out all of the possible ideas that could be implemented into the solution area, and then break it down into what would work as an MVP feature compared to what would be less important. Instead of immediately considering feasibility, I was able to put down any idea that could solve the problem.",
+            ],
+          },
+          {
+            heading: "MOSCOW PRIORITIZATION",
+            paragraphs: [
+              "In order to lay out the functional requirements of the application and gain a full understanding of what the project entails, I made a MoSCoW Prioritization chart (click here to view) in order to relate all the various aspects of the application together.",
+              "After coming to an understanding of initial features, I used this to make a value by feasibility chart to come up with the worthiness of implementing each feature into the application. Doing this filtered the ideas that were most relevant to the problem at hand and allowed considerations for what should be included in the minimum viable product. During this process I found that some features such as recommending an optimal entry- way into a location diverged from the original purpose, and removed it during the mockups.",
+            ],
+          },
+          {
+            heading: "WIREFRAMES",
+            paragraphs: [
+              "Upon ideating what features to include, I drew out these initial wireframes to go through the flow of how they will be laid out, using usability heuristics to guide the layout. This was done to get a better understanding of the whole user flow, and how each part would fit together.",
+              "This created the base for the UI of the application. It informed me where to keep room for icons, what content should be present, what images and taskbar to use, and how I wanted notification screens to appear based on certain commands.",
+            ],
+          },
+          {
+            heading: "MOCKUPS AND TYPOGRAPHY",
+            paragraphs: [
+              "In order to begin the visual design process and set out a sitemap for how the application would be structured, I created medium fidelity mockups to illustrate where example content would be, the hierarchy of the headings compared to the text, and what images would need to be sourced. I also set out the the typography and colours for the design.",
+              "This set the base for what would become the final version of the application. I was thoroughly able to create an understanding of the core flows to employ, and how to best display the information required for each of these flows. I set out the primary and secondary buttons to use, as well as designed the main selection screens.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Onboarding",
+        paragraphs: [
+          "The onboarding process is a way to introduce new users to what SmartStop offers, provides them with a change to setup their initial information, and gives them a run through of important functions in the application. Here, I have chosen to focus on the searching and viewing of a location during the onboarding so that any potential user has a chance to utilize the application for its core purpose right off the bat.",
+        ],
+        images: [
+          { src: "/assets/65ed6edc0fd2d285794f5b1f_onboarding.gif", alt: "SmartStop onboarding flow" },
+          { src: "/assets/65ed6e1b37778e83140f6380_1-ss-p-1080.png", alt: "SmartStop onboarding screen" },
+        ],
+      },
+      {
+        heading: "Add Conditions",
+        paragraphs: [
+          "Due to the community-based nature of the application, users will have to contribute information regarding the current conditions of locations they are at. They will be able to search through both locations, and parking lots to find the one they are looking for and add both numerical and general information about the current conditions. If a location does not currently exist on the map, the user will be able to manually add it in.",
+        ],
+        images: [
+          { src: "/assets/65ed6edc0fd2d285794f5b25_add-locations.gif", alt: "SmartStop add conditions flow" },
+          { src: "/assets/65ed6e1b37778e83140f638d_2-ss-p-1080.png", alt: "SmartStop add location conditions screen" },
+        ],
+      },
+      {
+        heading: "Search",
+        paragraphs: [
+          "When looking to depart to a destination, users can use the Search function to find the current wait times/space at the location. This also presents them with directions to the locations, and then prompts them to add information about the locations current information to help future users.",
+        ],
+        images: [
+          { src: "/assets/65ed6edc0fd2d285794f5b21_search.gif", alt: "SmartStop search flow" },
+          { src: "/assets/65ed6e1b37778e83140f6392_3-s-p-1080.png", alt: "SmartStop search screen" },
+        ],
+      },
+      {
+        heading: "Create Alert",
+        paragraphs: [
+          "Instead of simply looking at current conditions, it is also possible to plan trips in advance, whether alone or with friends. Users will select a location, date, indicate the possibility of repetition, and will be allowed to invite friends to the trip as well. Each confirmed trip will have its own screen where each invitee's status can be seen, as well as allow for changes to the trip's information. The prototype also allows for a view of the notification the user will get prior to the time of departure.",
+        ],
+        images: [
+          { src: "/assets/65ed6edc0fd2d285794f5b23_alert.gif", alt: "SmartStop create alert flow" },
+          { src: "/assets/65ed6e1b37778e83140f637a_4-ss-p-1080.png", alt: "SmartStop create alert screen" },
+        ],
+      },
+      {
+        heading: "What did I learn?",
+        subBlocks: [
+          {
+            heading: "BRAINSTORMING TECHNIQUES",
+            paragraphs: [
+              "Since this was my first design project, I focused on understanding how to go from the brainstorming stage to a cohesive application prototype. I learnt how to use various brainstorming techniques, and compiling my ideas while bringing it back to the original user needs before narrowing down on one final idea. I explored various brainstorming techniques to understand the benefit each of them brings to the ideation process.",
+            ],
+          },
+          {
+            heading: "FUTURE SCALABILITY",
+            listItems: [
+              "In the future, it will be possible to improve the current model by incorporating user testing, and evaluating what processes currently work, what could be improved on, and deciding if any should be removed.",
+              "Future versions can look at implementing an incentive based system for members to add information regarding locations, either within the application using a tier based membership system or in conjunction with a third party application offering rewards.",
+              "It can also offer data for certain dates and times based on historical data to offer better preparedness for users, but this would require the application to be in circulation for enough data to be gathered to predict trends.",
+            ],
+          },
         ],
       },
     ],
@@ -578,25 +2026,250 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "howl",
-    pageTitle: "HOWL — TEAM COMMUNICATION",
-    subtitle: "Enabling effective communication on product teams",
-    skills: ["Product design", "Team collaboration tools", "UX research"],
+    accentColor: "#EDDBD9",
+    pageTitle: "HOWL",
+    subtitle: "Allowing managers to curate personality based groups",
+    skills: [
+      "As-is mapping",
+      "User personas",
+      "How might we mapping",
+      "MoSCoW prioritization",
+      "Wireframing",
+      "Prototyping",
+    ],
     results: ["Second design project — exploring team communication challenges"],
-    timeline: "Fall 2020",
+    timeline: "December 2020",
     team: [],
     isNDA: false,
     sections: [
       {
         heading: "Overview",
-        paragraphs: [
-          "Howl was my second design project — a communication tool designed to reduce information overload and improve async communication on product teams.",
-          "The challenge was distinguishing Howl from existing tools like Slack or Notion. What unique problem could it solve?",
+        subBlocks: [
+          {
+            heading: "Problem",
+            paragraphs: [
+              "How can we improve the efficiency of work, and collaboration between members of a team to ensure optimal output of tasks and the completion of the team's purpose while maintaining team relations?",
+            ],
+          },
+          {
+            heading: "Solution",
+            paragraphs: [
+              "By gathering information regarding each member to assign them to tasks which play to their strengths/interests, and providing the team with a methodology to follow which removes a strict order of project phases, but instead focuses on constantly evolving processes through rapid iteration.",
+            ],
+          },
+          {
+            heading: "BACKGROUND",
+            paragraphs: [
+              "Working through a semester of online school, like many others I found efficiency in teams to be difficult, especially working in different time zones on multiple parts of a project. It becomes difficult to get to know those you are working with, and successfully be able to understand each member's strengths and weaknesses.",
+              "In order to develop a system which brings out the best in each team member allowing for the best working experience, I researched the Tuckman's Stages of Development, Myers-Briggs Type Indicator Test, and Agile concepts and frameworks and analyzed how to implement them into a team management application. While Tuckman focused on creating an empathy map to understand the mentality of the group, the MBTI focused on understanding the user, and Agile concepts focused on improving the processes.",
+            ],
+          },
         ],
       },
       {
-        heading: "Key Learnings",
-        paragraphs: [
-          "Competitive analysis is not just about features — it's about understanding what emotional and functional jobs existing tools are hired to do, and where the gaps are.",
+        heading: "Understanding the problem",
+        subBlocks: [
+          {
+            heading: "HOW MIGHT WE MAP",
+            paragraphs: [
+              "Before closing in on one idea or feature, I thought of any and all problems which could possibly be addressed during the process. In order to do this, I created a How Might We Board (click here to view) where I listed every single possible problem which could be addressed. The main theme I was brainstorming under was team management. During this process I brainstormed all the ideas I could think of, instead of focusing on the feasibility, or work required- I simply looked at 'what are some problems', and phrased them as a question which could be solved.",
+              "Some of the questions I considered when coming up with the How Might We were:",
+            ],
+            listItems: [
+              "What could go wrong?",
+              "What am I overlooking: simple processes such as closing/going back are often glossed over.",
+              "Who is this helping?",
+              "What emotions am I helping to avoid/bring out?",
+              "What are the problems each user 'type' is facing?",
+              "When considering an end-to-end process, what are the steps that a user would have to take?",
+              "Where is the destination to the experience?",
+            ],
+          },
+          {
+            heading: "AFFINITY MAPPING",
+            paragraphs: [
+              "After having a jumble of ideas all together, I put them in different groups. By doing this I planned out clear concepts I wanted to address in the objective of the application, creating the Affinity Map.",
+              "This allowed me to remove any redundancies and determine which concepts came up multiple times, as well as the depth of each group.",
+            ],
+            images: [
+              { src: "/assets/65ed72c04fd479f1cb2ffbc6_Affinity%2520Mapping-p-1600.jpeg", alt: "Howl affinity map grouping all problem space ideas" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Understanding the user",
+        subBlocks: [
+          {
+            heading: "PRODUCT JOURNEY",
+            paragraphs: [
+              "To consider how each part of the objective met with the needs of each potential user of the project, I created five different roles, for whom this project was directed at. These five roles have different responsibilities in any team, and will be completing different actions at each part of the project cycle.",
+            ],
+            listItems: [
+              "The project manager is in charge of the overall project",
+              "The sprint manager takes care of their respective sprint",
+              "Team members work on all the sprints",
+              "The talent manager allocates members to teams based on their skills",
+              "The resource manager adds and removes team members",
+            ],
+            subBlocks: [
+              { paragraphs: ["The product journey map assesses how each user would interact with the project and if their need for using it is met."] },
+            ],
+          },
+          {
+            heading: "USER PERSONAS",
+            paragraphs: [
+              "In order to make this more broadly applicable for general users of the application, I created two user personas- one of a busy businessperson, and another of an overwhelmed student. This allowed for two use cases to be explored: one where the likelihood of having one person for each role is high, and another where it is likely that one person has to take on multiple roles in the group/organization. Through this I was able to determine how to make the product scalable.",
+            ],
+            images: [
+              { src: "/assets/65ed72c5cad7c4900b886f77_Guy%20Hawkins.png", alt: "Howl user persona: Guy Hawkins (busy businessperson)" },
+              { src: "/assets/65ed72c5cad7c4900b886f7a_Jenny%20Wilson.png", alt: "Howl user persona: Jenny Wilson (overwhelmed student)" },
+            ],
+          },
+          {
+            heading: "SYSTEM REQUIREMENTS MAPPING",
+            paragraphs: [
+              "The last part of the ideation stage was gathering all the information to list out the system requirements (click here to view) in the project. Doing this is extremely important as it helps to understand the importance of each function, how it works, and what it does to improve the user experience.",
+              "The features marked as 'High' priority are those which directly connect to the objective of the platform. These contribute towards solving the immediate root of the problem, and are essential for success. Those marked as 'Medium' and 'Low' respectively are add-ons, and can be used as additions if resources are available. While not required for the success of the platform, it adds extra features which could be helpful in avoiding future problems.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Ideation",
+        subBlocks: [
+          {
+            heading: "WIREFRAMES",
+            paragraphs: [
+              "After deciding what features are to be included in the platform, I created a low fidelity wireframe which illustrated the basics of each major screen that was going to be present.",
+              "I used colours to highlight the relationships between different screens, and indicated my flow of thought.",
+              "From the low-fidelity model I separated the actions the user could take into three groups, which would be decided at the login button. They could either create a profile, create a team, or sign in. While these screens have the potential of leading to each other, separating them allows for easier grouping of ideas.",
+            ],
+          },
+          {
+            heading: "SITEMAPPING",
+            paragraphs: [
+              "In order to break down the attributes of each group and what commands the system would have to provide to the user for ease of use, I created a sitemap with an overview of all pages (blue), actions required (red), and system commands (green).",
+              "Doing this allows for a clear outline of every page in the application and how it causes further actions down the line, creating the information architecture of the application.",
+            ],
+            images: [
+              { src: "/assets/65ed72c837778e8314119ea5_sitemap-small-p-1080.png", alt: "Howl sitemap showing all pages, required actions, and system commands" },
+            ],
+          },
+          {
+            heading: "MEDIUM FIDELITY MOCKUPS",
+            paragraphs: [
+              "In the medium fidelity mockup I specified what components would be in which page, the input fields required, as well as the overall action items which would be present on each screen. This laid a basis for the prototype as it provides a basic understanding of the resources which need to be allocated towards each section, as well as advises the flow of the entire system.",
+              "It is important to ensure intuitiveness for the user, and the mockup presents a check for this. While there are not any images or colour present, the overall ideas remain the same.",
+            ],
+            images: [
+              { src: "/assets/65ed72c837778e8314119ead_medfi.png", alt: "Howl medium fidelity mockup screens" },
+            ],
+          },
+          {
+            heading: "TYPOGRAPHY",
+            paragraphs: [
+              "Prior to prototyping, the last aspect which needed to be considered was the typography, and fonts for the application itself. Since the focus group was for any type of team, the colour scheme would have to remain traditionally professional, leaning towards darker colours. However, since the theme was surrounding wolves and packs, I focused on purples and dark blues with light pink used for accentuating important information.",
+              "The fonts used were Open Sans, Montserrat, PT Sans and Source Sans Pro in various sizes and highlights. The Serif fonts lent themselves to the professional theme throughout, and the use of Montserrat as a geometric sans typeface was used for titles and headings.",
+            ],
+            images: [
+              { src: "/assets/65ed72c837778e8314119eb2_image%252032-p-1600.png", alt: "Howl typography and colour palette overview" },
+              { src: "/assets/65ed72c837778e8314119eba_image%2035.png", alt: "Howl typography style guide detail" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Final Version",
+        images: [
+          { src: "/assets/65ed72d053c949d83042f002_Group%201(1).png", alt: "Howl final version screen: manage members" },
+          { src: "/assets/65ed72d053c949d83042efe6_Group%201(2).png", alt: "Howl final version screen: update sprint information" },
+          { src: "/assets/65ed72d053c949d83042efee_Group%201(3).png", alt: "Howl final version screen: edit profile" },
+          { src: "/assets/65ed72d053c949d83042eff6_Group%201(4).png", alt: "Howl final version screen: manage sprint" },
+          { src: "/assets/65ed72d053c949d83042eff2_Group%201(5).png", alt: "Howl final version screen: view personality type" },
+          { src: "/assets/65ed72d053c949d83042efea_Group%201(6).png", alt: "Howl final version screen: project overview" },
+          { src: "/assets/65ed72d053c949d83042effa_Group%201(7).png", alt: "Howl final version screen: calendar" },
+          { src: "/assets/65ed72d053c949d83042effe_Group%201(8).png", alt: "Howl final version screen: chats and announcements" },
+        ],
+        subBlocks: [
+          {
+            heading: "MANAGE MEMBERS",
+            paragraphs: [
+              "Team members are able to view others' profiles, their current roles and their information (strengths, personality type, interests). Team managers will use this area to add or remove team members, as well as reassign them to a different team.",
+            ],
+          },
+          {
+            heading: "UPDATE SPRINT INFORMATION",
+            paragraphs: [
+              "Members are able to schedule meetings, add tasks to sprint, update sprint status with comments, and move items from the backlog to the burndown- allowing for member autonomy. These can only be done in sprints that they have been assigned to. Team leaders set the initial values for each sprint upon creation of the team and subteams.",
+            ],
+          },
+          {
+            heading: "EDIT PROFILE",
+            paragraphs: [
+              "Users are able to control the information shown on their own profile, as well as modify their interests and skills as they change. This area also leads to the Calendar where they can input their working hours, and also view the roles they are presently assigned to.",
+            ],
+          },
+          {
+            heading: "MANAGE SPRINT",
+            paragraphs: [
+              "Team leaders are able to get an immediate understanding of the project, an overview of its health and any key information that needs to be addressed. They can choose to select meetings, tasks, health, or project information to edit it or view more information. Leaders can also send announcements to sub-teams/general teams.",
+            ],
+          },
+          {
+            heading: "VIEW PERSONALITY TYPE",
+            paragraphs: [
+              "The 'Results' screen shows the user an overview of their individual results to the MBTI test, as well as the accompanying characteristics, and a small description. Members can chose to have these results displayed or hidden from their profile.",
+            ],
+          },
+          {
+            heading: "PROJECT OVERVIEW",
+            paragraphs: [
+              "All team members are able to get an overview of all deliverables in the project, the product backlog, what sprints are present and other information regarding the team. This helps keep everyone on the same page regarding any changes and allows for optimal collaboration.",
+            ],
+          },
+          {
+            heading: "CALENDAR",
+            paragraphs: [
+              "In order to allow members to use HOWL to work across various teams, the Calendar option allows them to specify working hours for each team as well as input any events they may have. These events can be recurring or one-time.",
+            ],
+          },
+          {
+            heading: "CHATS AND ANNOUNCEMENTS",
+            paragraphs: [
+              "Members are able to send messages to each others, view changes to their project through notifications, and receive announcements from their team lead.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What did I learn?",
+        subBlocks: [
+          {
+            heading: "IMPLEMENTING DESIGN PRINCIPLES",
+            paragraphs: [
+              "In this project, one of the first things I set out was the principles the platform would be following: teamwork, professionalism, and efficiency. To accomplish this I used a variety of product management and product lifecycle principles, based on which I created the features the application has. When creating the cohesive flow of the system and the associated branding, I found it incredibly important to relate everything back to the core principles I had set out. Some examples of this were the colours chosen (dark tones for professional strength), the setup of different workspaces (efficient navigation between various teams, both personal and professional), and navigation between projects (allows for moving team members around, matching their individual strengths).",
+            ],
+          },
+          {
+            heading: "DESKTOP FUNCTIONALITY",
+            paragraphs: [
+              "This was the first project through which I explored desktop functionality, while I only anticipated that designing for a larger screen would mean more prominent buttons and calls-to-actions required, I found that the correct use of white space was equally as important. While I felt the need have information displayed throughout the screen, I found that doing this would only confuse the user. However presenting grouped information under less frequently displayed subheadings, using proper information architecture, was a better use of the space.",
+            ],
+          },
+          {
+            heading: "MVP DESIGNATION",
+            paragraphs: [
+              "During this project management application, I also had to manage the project (haha) by determining which of the ideated features would be available in the minimum viable product, versus which could be saved for future iterations. After developing the entire spread of ideas using 'How Might We' mapping and 'Affinity Mapping', I then went back to what was determined as the initial user needs and associated requirements to determine what should be included at the forefront.",
+              "For example, as a product manager, the user needs to be able to know the status of each task in the project, while they would like to be able to communicate between project teams from one location. Differentiating between each primary users needs and wants helped determine what should be included during the first version of the application.",
+            ],
+          },
+          {
+            heading: "MARKET ANALYSIS",
+            paragraphs: [
+              "Since this application was similar to other project management applications such as Slack and Monday.com, an important aspect of the ideation process was understanding what features they had that worked extremely well, and some places for improvement that could possibly be explored. I found some core concepts to be the ability to message co-workers, and set assignees for tasks. One area that most applications lacked was the humanization of the team members, where people would be able to develop their weaknesses and lend their strengths to each project. Focusing on the area of the market that was missing, and merging it with what worked well avoided completely reinventing the wheel, while having innovative ideas for increased team efficiency.",
+            ],
+          },
         ],
       },
     ],
@@ -605,6 +2278,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "zynga",
+    accentColor: "#FFCFCF",
+    calloutBg: "#FFCFCF",
     pageTitle: "ZYNGA PRODUCT MANAGEMENT INTERNSHIP WINTER 2024",
     subtitle: "Diving into data-driven product management at Zynga",
     skills: [
@@ -635,58 +2310,37 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Overview",
         paragraphs: [
-          "At Zynga, I worked on the Words with Friends team — focused on user growth and acquisition through data-driven product management. My work fell into four areas:",
+          "During my term at Zynga, I was on the Words with Friends team where I had the opportunity to focus on creating experiments and features targeted at user growth and acquisition. I learnt about the ways that data is used to drive decisions on the team and track progress of features and experiments.",
+          "My work was largely split into the following umbrellas:",
         ],
+        listOrdered: true,
         listItems: [
-          "Hypothesis-Driven Experiments",
-          "Feature Requirements",
-          "Player Experience Understanding",
-          "Metric Investigations",
+          "Ideating and launching **hypothesis-driven experiments.**||I worked closely with our Analytics team to create custom datasets with rules and launch A/B tests directed at specific audiences in order to drive the player base of the Clubs Daily Puzzle feature within the game. Once each experiment was launched, I continuously monitored it and conducted readouts on the progress of specific metrics that were being targeted, as well as the impact on top line metrics.",
+          "Writing **feature requirements** for both features existing on the backlog and pain points that I identified.||During the term I wrote product specs for three new features; the first two were targeting localization and player retention respectively. I collaborated closely with design and engineering to determine optimal surfacing behaviours. The third product spec I wrote was for a problem I had identified in the user acquisition flow; for this product spec I integrated new taxonomy and collaborated with both our internal engineering team and a third-party integration teams to ensure feasibility of the improved feature.",
+          "Developing an **understanding of the player experience** to better identify areas of opportunity.||My understanding of the player experience was developed through secondary research of the player journey and primary research by conducting calls. The first project I worked on was to revamp the FAQ page of the game, which involved developing a very deep understanding of what the game mechanisms were as well as areas that players could get confused. I also had the opportunity to run a user interview with one of our top players to better understand their typical game play experience, what drives them, and some of their pain points.",
+          "Conducting **investigations** to identify causes of unusual changes to metrics and track progress of experiments.||Investigations are a very important part of the PM role on WWF. Whenever there was any unusual behaviour with regards to top line metrics or the monitored metrics in experiments, it was important that the root cause was found. During my term, I handled ad-hoc investigations, and in my final week, being on call allowed real-time investigations, gave me insight into operations, and helped identify potential release conflicts.",
         ],
       },
       {
-        heading: "Hypothesis-Driven Experiments",
-        paragraphs: [
-          "I collaborated with the Analytics team to create custom datasets and launch A/B tests targeting specific audiences for the Clubs Daily Puzzle feature — monitoring metrics and writing readouts throughout.",
-        ],
-      },
-      {
-        heading: "Feature Requirements",
-        paragraphs: [
-          "I wrote three product specification documents: two addressing localization and player retention, and one solving user acquisition flow issues with new taxonomy and third-party integration coordination.",
-        ],
-      },
-      {
-        heading: "Player Experience Understanding",
-        paragraphs: [
-          "Through secondary research and primary user interviews, I mapped the player journey and revamped the FAQ page based on a deeper understanding of player needs.",
-        ],
-      },
-      {
-        heading: "Metric Investigations",
-        paragraphs: [
-          "I identified root causes of unusual metric changes through ad-hoc and real-time investigations — including on-call duties during my final week.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
+        heading: "Learnings",
+        paragraphs: ["Here are some of my key learnings from the term:"],
         subBlocks: [
           {
-            heading: "A/B Testing Execution",
+            heading: "1. How to run successful A/B tests to drive impact",
             paragraphs: [
-              "Successful tests require clear structure, routine monitoring, and effective communication — with defined key metrics and impact tracking from day one.",
+              "When working in such a large ecosystem with a proven player base, A/B tests are a great tool in understanding the impacts of experience changes or feature additions. I found that successful A/B tests had a very clear structure, needed to be monitored routinely, and could be communicated effectively. It was important to determine what key metric was being tracked, what other metrics could be impacted, and which ones had to be monitored to mitigate adverse effects.",
             ],
           },
           {
-            heading: "Data Validation",
+            heading: "2. The numbers can be wrong – know how, why, and when",
             paragraphs: [
-              "The numbers can be wrong. Know how, why, and when — always validate data sources before drawing conclusions about user behaviour.",
+              "When conducting investigations, I found it to be a very useful first step to validate the data. Was the cause of a metric decline actually a system outage? Was there any changes in tracking behaviours? Understanding why the data was behaving a certain way was not just limited to changes in user behaviors but potentially also changes in data behaviours.",
             ],
           },
           {
-            heading: "Feature Prioritization",
+            heading: "3. Creating a framework for feature prioritization",
             paragraphs: [
-              "I used the RICE framework (Reach, Impact, Confidence, Effort) to balance business impact against implementation effort when prioritizing new features.",
+              "After my first time presenting my ideas for new features to my manager, she prompted me to think more critically about them from a framework oriented lens. I found that evaluating them across the RICE was very useful: this framework allowed for a consideration of impact on the business, while balancing the effort it would take to accomplish. By doing this, I was able to present the most beneficial and realistic ideas to the team.",
             ],
           },
         ],
@@ -694,58 +2348,87 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [],
     specialThanks:
-      "Thank you to Kayla, Deanna, Rebex, Maitry, Stuart, Rebecca, Ian, and Liam for making the Toronto office feel like home.",
+      "The winter term I had was filled with so much learning – every single day I learnt something new, and it was in large part due to the incredibly smart team I worked with. A huge shoutout to my WWF PM team – *Kayla*, *Deanna*, *Rébex*, *Maitry*, *Stuart*, *Rebecca*, *Ian*, and *Liam* – thank you for taking the time to teach me about the incredible world of data and everything that can be done when leveraging it. Lastly, my experience would not have been half as cool without the great people I met at the Toronto office!",
     relatedWork: ["deep-tech", "roblox"],
   },
   {
     slug: "deep-tech",
+    accentColor: "#F5AC7C",
+    calloutBg: "rgba(245, 172, 124, 0.22)",
     pageTitle: "BDC VENTURE CAPITAL INTERNSHIP FALL 2024",
     subtitle: "Defining an investment thesis for deep tech at BDC",
     skills: [
-      "Investment research",
-      "Thesis development",
-      "Market analysis",
-      "Venture capital",
+      "Data analysis",
+      "Comparative landscape analysis",
+      "Stakeholder management",
+      "Model refinement",
     ],
     results: [
-      "Defined a deep tech investment thesis for BDC's venture arm",
-      "Conducted landscape analysis across emerging deep tech sectors",
+      "Presented market performance analysis and future opportunities to fund partners, informing fund thesis decisions",
+      "Developed an MVP version of an NLP model for categorizing deep tech companies, establishing infrastructure for future initiatives",
     ],
     timeline: "September - December 2024",
-    team: [],
+    team: [
+      { name: "Charles Lesperance", role: "Manager", linkedIn: "https://ca.linkedin.com/in/charleslesperance" },
+      { name: "Jennifer Erskine", role: "Mentor", linkedIn: "https://ca.linkedin.com/in/jennifererskine" },
+    ],
     isNDA: true,
     sections: [
       {
         heading: "Overview",
         paragraphs: [
-          "At BDC Capital, I worked on developing an investment thesis for deep tech — spanning areas like advanced manufacturing, AI infrastructure, quantum computing, and climate tech.",
+          "At BDC, I was working under the Venture Capital umbrella on the Deep Tech team. The team focuses on investing in Canadian companies working in transformative technologies in deep tech verticals such as quantum information sciences, photonics, electronics, and foundational artificial intelligence.",
         ],
-      },
-      {
-        heading: "Process",
-        paragraphs: [
-          "I conducted landscape analyses across target sectors, synthesized market signals and founder conversations into a structured thesis, and presented findings to the investment team.",
-        ],
-      },
-      {
-        heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Conviction Requires Evidence",
+            callout: true,
+            heading: "THE PROBLEM SPACE I WORKED ON",
             paragraphs: [
-              "Good investment theses don't emerge from intuition alone — they require rigorous research, pattern recognition across many data points, and the willingness to update views when new evidence arrives.",
+              "With the upcoming launch of a new fund, the team is evaluating which deep tech verticals to prioritize for investment. My focus was on analyzing how various deep tech markets have evolved over the past five years globally, identifying the most promising areas of opportunity, and understanding how market shifts have created new avenues for future investments.",
             ],
           },
           {
-            heading: "Founders Build the Future",
             paragraphs: [
-              "Speaking with founders across deep tech sectors was the most valuable part of the role. Their clarity of vision — and the problems they chose to solve — consistently revealed more about market opportunities than any research report.",
+              "I took on a three-fold approach in conducting my analyses and generating a holistic view of the market opportunities and risks:",
+            ],
+            listOrdered: true,
+            listItems: [
+              "Categorized the portfolio companies of over 150 venture funds into different deep tech verticals by **building an NLP model**, allowing for segmentation of the markets being analyzed. Doing this helped the team understand the past performance of specific markets, and how their behaviours had changed in the last five years.",
+              "Consulted market reports and conducted a **literature review** to identify which geographic regions and deep tech markets had the highest financial returns, and how many years these returns typically took to be realized.",
+              "Attended **startup showcase events** across Montreal to meet with founders, learn about where they saw opportunities, and some of the challenges they faced in specific markets.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Learnings",
+        subBlocks: [
+          {
+            heading: "1. Evaluating a company from a business lens",
+            paragraphs: [
+              "Coming from an engineering background, I was always looking at products from a 'what problem does this solve' lens, with a focus on users. However after spending time on the team, I realized the importance of also considering how much money it has the potential to make. Considering factors such as revenue, market size, and EBITDA helps provide a more holistic view of both the company's current status, and its room to grow.",
+            ],
+          },
+          {
+            heading: "2. When to check-in with stakeholders",
+            paragraphs: [
+              "Working in a small team with high-level stakeholders meant that I needed to self-determine when I asked for input, and when I made decisions on my own. I found that having quick syncs often in the project to validate any assumptions I made were extremely useful and allowed for better alignment when presenting to the whole team.",
+            ],
+          },
+          {
+            heading: "3. Determining 'user needs' in everyday settings",
+            paragraphs: [
+              "When I first started this project, I was unsure what to use as my 'source of truth' for determining what needed to be completed. However, through conversations with stakeholders, the core 'user needs' quickly became apparent. Similar to developing large-scale products, I started with an MVP. I created a basic rule-based NLP model, which enabled me to extract insights and demonstrate its benefits to the team by addressing their specific needs. Focusing on these core user needs encouraged the team to adopt the model and leverage the data for generating ongoing valuable insights.",
             ],
           },
         ],
       },
     ],
     gallery: [],
+    galleryTitle: "Photo Library",
+    galleryDescription: "Check out my photo collection below to check out some of my adventures in Montreal, and the surrounding areas!",
+    specialThanks:
+      "I had an absolutely phenomenal time working with the Deep Tech team in Montreal! Thank you so much to the entire Deep Tech team – *Charles*, *Jenn*, *Duncan*, *Ines*, *Elisha*, *Anna*, and *Jackson* – for making me feel so welcome and always being available to chat. I learnt so much about the world of venture capital, had the opportunity to meet with extremely smart founders, and learn about the startup process from a business lens.",
     relatedWork: ["zynga", "roblox"],
   },
 ];

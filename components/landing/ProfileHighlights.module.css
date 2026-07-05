@@ -1,0 +1,79 @@
+.section {
+  width: 80%;
+  margin: 3.75rem auto 0;
+}
+
+.marker {
+  width: 14.5rem;
+  height: 1px;
+  margin: 0 auto 3.75rem;
+  background: rgba(6, 60, 92, 0.28);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4rem;
+}
+
+.heading {
+  margin: 0;
+  color: var(--color-navy);
+  font-family: var(--font-dm-sans-var), "DM Sans", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.copy {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  color: var(--color-navy);
+  font-family: var(--font-dm-sans-var), "DM Sans", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.75rem;
+}
+
+.currentCopy {
+  max-width: 34rem;
+}
+
+.copy p {
+  margin: 0;
+}
+
+.link {
+  color: var(--color-navy);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.rule {
+  width: 14.5rem;
+  height: 1px;
+  margin: 3.75rem auto 0;
+  background: rgba(6, 60, 92, 0.28);
+}
+
+@media (max-width: 64rem) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 42rem) {
+  .copy {
+    font-size: 1.05rem;
+    line-height: 1.6rem;
+  }
+
+  .marker,
+  .rule {
+    width: 9rem;
+  }
+}

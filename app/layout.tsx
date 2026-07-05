@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Montserrat, DM_Sans, Lora, DM_Serif_Display } from "next/font/google";
+import { Montserrat, DM_Sans, Lora, DM_Serif_Text } from "next/font/google";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -20,7 +20,7 @@ const lora = Lora({
   display: "swap",
 });
 
-const dmSerifDisplay = DM_Serif_Display({
+const dmSerifText = DM_Serif_Text({
   subsets: ["latin"],
   weight: "400",
   variable: "--font-dm-serif-var",
@@ -47,7 +47,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${montserrat.variable} ${dmSans.variable} ${lora.variable} ${dmSerifDisplay.variable} h-full antialiased`}
+      className={`${montserrat.variable} ${dmSans.variable} ${lora.variable} ${dmSerifText.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-offwhite text-navy">
         {children}

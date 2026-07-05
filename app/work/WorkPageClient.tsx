@@ -27,10 +27,6 @@ export default function WorkPageClient({ projects }: WorkPageClientProps) {
       <div className="stack-sm">
         <p className="eyebrow">A collection of</p>
         <h1 className="page-title">My work</h1>
-        <p className="lead-text max-w-3xl">
-          Product design, product management, venture capital, competitions, and
-          a handful of side projects that helped shape how I think.
-        </p>
       </div>
 
       <WorkFilter

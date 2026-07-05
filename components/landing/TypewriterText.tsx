@@ -6,5 +6,5 @@ import { typewriterFacts } from "@/data/typewriterFacts";
 export default function TypewriterText() {
   const text = useTypewriter(typewriterFacts);
 
-  return <span className="typewriter-line cursor-blink">{text}</span>;
+  return <span className="home-typewriter">{text}</span>;
 }

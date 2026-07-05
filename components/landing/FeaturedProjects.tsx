@@ -1,79 +1,68 @@
 import Image from "next/image";
-import { featuredProjects } from "@/data/projects";
-import { projectVisuals } from "@/data/projectVisuals";
-import ActionLink from "@/components/ui/ActionLink";
+import Link from "next/link";
+import { homepageArrowIcon, homepageFeaturedProjects } from "@/data/homepage";
 
 export default function FeaturedProjects() {
   return (
-    <section
-      id="featured-work"
-      className="site-shell section-space stack-lg"
-      aria-labelledby="featured-work-title"
-    >
-      <div className="stack-sm">
-        <p className="eyebrow">Featured work</p>
-        <h2 id="featured-work-title" className="section-title">
-          A few things I&apos;ve been building
-        </h2>
-      </div>
+    <section id="featured-work" className="home-shell home-featured">
+      <h2 className="home-section-title">Featured work</h2>
 
-      <div className="stack-lg">
-        {featuredProjects.map((project) => {
-          const visual = projectVisuals[project.slug];
-          const href =
-            project.ctaKind === "external"
-              ? project.externalUrl || "#"
-              : `/work/${project.slug}`;
+      <div className="home-featured-list">
+        {homepageFeaturedProjects.map((project, index) => (
+          <article
+            key={project.slug}
+            className={`home-project-row ${index === homepageFeaturedProjects.length - 1 ? "home-project-row--last" : ""}`}
+          >
+            <div className="home-project-media">
+              <Link href={project.href} className="home-project-image-link">
+                <Image
+                  src={project.imageSrc}
+                  alt={project.imageAlt}
+                  width={472}
+                  height={387}
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className={`home-project-image ${
+                    project.slug === "accuweather"
+                      ? "home-project-image home-project-image--accuweather"
+                      : project.slug === "tpc"
+                        ? "home-project-image home-project-image--tpc"
+                        : "home-project-image"
+                  }`}
+                />
+              </Link>
+            </div>
 
-          return (
-            <article key={project.slug} className="feature-row surface-card">
-              <div className="image-frame image-frame--bleed image-frame--feature">
-                {visual?.featuredImage || visual?.workImage ? (
-                  <Image
-                    src={visual.featuredImage || visual.workImage}
-                    alt={project.company}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                  />
-                ) : null}
-              </div>
-
-              <div className="surface-card__body stack-md">
-                <div className="stack-sm">
-                  <p className="eyebrow">
-                    {project.role} · {project.period}
-                  </p>
-                  <h3 className="section-title section-title--feature">
-                    {project.tagline}
-                  </h3>
-                  {project.featuredDescription ? (
-                    <p className="body-text">{project.featuredDescription}</p>
-                  ) : null}
-                </div>
-
-                {project.featuredSkills ? (
-                  <div className="flex flex-wrap gap-2">
-                    {project.featuredSkills.map((skill) => (
-                      <span key={skill} className="tag-chip">
-                        {skill}
-                      </span>
-                    ))}
+            <div className="home-project-copy">
+              <Link href={project.href} className="home-project-copy-link">
+                <div className="home-project-copy-stack">
+                  <h3 className="home-project-title">{project.title}</h3>
+                  <p className="home-project-role">{project.role}</p>
+                  <div className="home-project-details">
+                    <p className="home-project-description">{project.description}</p>
+                    <div className="home-project-tags">
+                      {project.tags.map((tag) => (
+                        <span key={tag} className="home-project-tag">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
                   </div>
-                ) : null}
-
-                <div>
-                  <ActionLink
-                    href={href}
-                    external={project.ctaKind === "external"}
-                  >
-                    {project.ctaLabel}
-                  </ActionLink>
+                  <div className="home-selection">
+                    <span className="home-selection-text">{project.cta}</span>
+                    <span className="home-selection-line" />
+                    <Image
+                      src={homepageArrowIcon}
+                      alt=""
+                      width={50}
+                      height={50}
+                      className="home-selection-icon"
+                    />
+                  </div>
                 </div>
-              </div>
-            </article>
-          );
-        })}
+              </Link>
+            </div>
+          </article>
+        ))}
       </div>
     </section>
   );

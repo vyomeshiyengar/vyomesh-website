@@ -1,41 +1,44 @@
+import { homepageHighlights } from "@/data/homepage";
+import styles from "./ProfileHighlights.module.css";
+
 export default function ProfileHighlights() {
   return (
-    <section className="site-shell section-space section-rule">
-      <div className="split-grid">
-        <div className="surface-card">
-          <div className="surface-card__body stack-sm">
-            <p className="eyebrow">Currently</p>
-            <p className="body-text">
-              Doing my Masters in Public Policy with a focus on AI and
-              Technology at Carnegie Mellon. Open to a Summer 2027 internship
-              and a 2027-28 fellowship at the intersection of policy and
-              technology.
+    <section className={styles.section}>
+      <div className={styles.marker} />
+      <div className={styles.grid}>
+        <div>
+          <p className={styles.heading}>CURRENTLY</p>
+          <div className={`${styles.copy} ${styles.currentCopy}`}>
+            <p>
+              Looking for a <em>Summer 2027 internship</em> and a{" "}
+              <em>2027-28 fellowship</em> at the intersection of tech and policy.
             </p>
+            <p>{homepageHighlights.current[1]}</p>
           </div>
         </div>
 
-        <div className="surface-card">
-          <div className="surface-card__body stack-sm">
-            <p className="eyebrow">Previously</p>
-            <p className="body-text">
+        <div>
+          <p className={styles.heading}>PREVIOUSLY</p>
+          <div className={styles.copy}>
+            <p>
               Graduated from{" "}
               <a
                 href="https://uwaterloo.ca/future-students/programs/management-engineering"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 Management Engineering
               </a>{" "}
               at the University of Waterloo.
             </p>
-            <p className="body-text">
+            <p>
               Worked at{" "}
               <a
                 href="https://scale.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 Scale AI
               </a>
@@ -44,7 +47,7 @@ export default function ProfileHighlights() {
                 href="https://www.bdc.ca/en/bdc-capital/venture-capital/funds/deep-tech-venture-fund"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 BDC
               </a>
@@ -53,7 +56,7 @@ export default function ProfileHighlights() {
                 href="https://www.zynga.com/games/words-with-friends-2/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 Zynga
               </a>
@@ -62,7 +65,7 @@ export default function ProfileHighlights() {
                 href="https://www.roblox.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 Roblox
               </a>
@@ -71,7 +74,7 @@ export default function ProfileHighlights() {
                 href="https://kpmg.com/us/en/capabilities-services/tax-services/tax-function-transformation-technology-and-innovation/tax-reimagined/ignition-tax.html"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 KPMG
               </a>
@@ -80,7 +83,7 @@ export default function ProfileHighlights() {
                 href="https://www.tribalscale.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 TribalScale
               </a>
@@ -89,19 +92,17 @@ export default function ProfileHighlights() {
                 href="https://www.ontario.ca/page/ontario-digital-service"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-link"
+                className={styles.link}
               >
                 Ontario Digital Service
               </a>
               .
             </p>
-            <p className="body-text">
-              Designed products for The Pregnancy Center, Jump Math, and
-              Kitchener Waterloo Community Fridge.
-            </p>
+            <p>{homepageHighlights.previous[2]}</p>
           </div>
         </div>
       </div>
+      <div className={styles.rule} />
     </section>
   );
 }

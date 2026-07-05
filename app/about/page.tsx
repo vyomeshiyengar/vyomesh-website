@@ -30,15 +30,15 @@ export default function AboutPage() {
             <div className="stack-md">
               <p className="body-text">
                 Hey there! Thanks for stopping by my corner of the internet. My
-                name is Vyomesh (<em>vyo-may-sh</em>) Iyengar, and I&apos;m a
+                name is Vyomesh (<em>vyo-may-sh</em>) Iyengar, and I&apos;m
                 currently doing my Masters in Public Policy and Management with
                 a focus on AI and Technology, living in Pittsburgh.
               </p>
 
               <div className="muted-callout">
-                I&apos;d love to chat about opportunities that let me learn
-                about applications of new technologies, dig deep on complex
-                problems, or build solutions for traditionally overlooked
+                I&apos;d love to chat about opportunities which allow me to
+                learn about applications of new technologies, dig deep on
+                complex problems, or build solutions for traditionally overlooked
                 populations to improve their quality of life.
               </div>
 
@@ -53,17 +53,26 @@ export default function AboutPage() {
                   books
                 </a>
                 , movies, shows, photos, theater, a good old conversation, or
-                any combination of the above. My flair for the dramatic was
-                probably shaped by years of Bollywood and Kollywood films. I
-                recently started long-distance running and ran my first full
-                marathon in May 2024.
+                any combination of the above. My flair for the dramatic has
+                undoubtedly been as a result of my years of watching Bollywood
+                and Kollywood movies. I recently started long-distance running,
+                and ran my first full marathon in May 2024!
               </p>
 
               <div className="button-row">
-                <ActionLink href="#product-philosophy" variant="secondary">
+                <ActionLink
+                  href="#product-philosophy"
+                  className="home-button home-button--primary"
+                >
                   My product philosophy
                 </ActionLink>
-                <ActionLink href="#side-quests">Some side quests</ActionLink>
+                <ActionLink
+                  href="#side-quests"
+                  variant="secondary"
+                  className="home-button home-button--secondary"
+                >
+                  Some side quests!
+                </ActionLink>
               </div>
             </div>
 
@@ -89,40 +98,50 @@ export default function AboutPage() {
           </div>
 
           <div className="triptych-grid">
-            <article className="surface-card">
-              <div className="surface-card__body stack-sm">
-                <p className="eyebrow">Humans are the centerpiece</p>
-                <p className="body-text">
-                  I want the products I create to feel like you&apos;re sitting
-                  at your favorite restaurant on a weekday night: familiar,
-                  soulful, and reliable. I spend a lot of time talking to
-                  people to understand the why before deciding on the what.
-                </p>
-              </div>
+            <article className="stack-sm">
+              <p className="eyebrow eyebrow--strong">Humans are the centerpiece</p>
+              <p className="body-text">
+                I want the products I create to feel like you&apos;re sitting
+                at your favourite restaurant on a weekday night; familiar,
+                soulful, and reliable. I spend a lot of time talking to
+                people: stakeholders, users, my team, and everyone in between.
+              </p>
+              <p className="body-text">
+                The reason for this is to understand the &apos;why&apos;, what is the
+                core problem and how do I create a product that is the perfect
+                solution.
+              </p>
             </article>
 
-            <article className="surface-card">
-              <div className="surface-card__body stack-sm">
-                <p className="eyebrow">Understand the numbers</p>
-                <p className="body-text">
-                  Building products taught me that metrics only matter when
-                  they&apos;re grounded in the context of the people we&apos;re
-                  building for. I care about the numbers, but I care even more
-                  about what they mean.
-                </p>
-              </div>
+            <article className="stack-sm">
+              <p className="eyebrow eyebrow--strong">Understand the numbers</p>
+              <p className="body-text">
+                In school, I did not understand math. What did all these
+                abstract concepts have to do with me, and why did I need to
+                know how to calculate the triple integral of a function?
+              </p>
+              <p className="body-text">
+                Building products, I&apos;ve realized how important it is to
+                contextualize the numbers that we&apos;re measuring. Combining
+                metrics with an understanding of the people we are building
+                for, allows us to understand how well we are providing value.
+              </p>
             </article>
 
-            <article className="surface-card">
-              <div className="surface-card__body stack-sm">
-                <p className="eyebrow">Be a tourist</p>
-                <p className="body-text">
-                  I like having a North Star while still leaving room for side
-                  roads, hidden waterfalls, and collaborative detours. A clear
-                  vision paired with curiosity is usually where the best work
-                  happens.
-                </p>
-              </div>
+            <article className="stack-sm">
+              <p className="eyebrow eyebrow--strong">Be a tourist</p>
+              <p className="body-text">
+                The way I work is similar to the way I travel: each day I
+                have a North Star vision of The One Thing&trade; that I have
+                to see, but beyond that I let the world guide me.
+              </p>
+              <p className="body-text">
+                It&apos;s important to me that I have a vision of the product I&apos;m
+                creating. The intricacies of what it does and how it works is
+                a collaborative process, and is truly what excites me &mdash;
+                exploring a side road, finding a hidden waterfall, and
+                bringing it all together to form a cohesive experience.
+              </p>
             </article>
           </div>
         </section>
@@ -138,8 +157,8 @@ export default function AboutPage() {
 
           <div className="split-grid">
             {aboutSideQuests.map((quest) => (
-              <article key={quest.title} className="surface-card">
-                <div className="image-frame image-frame--landscape image-frame--bleed">
+              <article key={quest.title}>
+                <div className="image-frame image-frame--landscape">
                   <Image
                     src={quest.imageSrc}
                     alt={quest.title}
@@ -148,10 +167,9 @@ export default function AboutPage() {
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
                 </div>
-                <div className="surface-card__body stack-sm">
-                  <h3 className="section-title section-title--card">{quest.title}</h3>
-                  <p className="body-text--small">{quest.description}</p>
-                </div>
+                <p className="caption-text" style={{ marginTop: "0.75rem" }}>
+                  {quest.description}
+                </p>
               </article>
             ))}
           </div>
@@ -165,23 +183,26 @@ export default function AboutPage() {
 
           <div className="masonry-grid">
             {aboutGallery.map((photo, index) => (
-              <figure key={`${photo.src}-${index}`} className="surface-card">
-                <div className="image-frame">
-                  <Image
-                    src={photo.src}
-                    alt={photo.alt}
-                    width={900}
-                    height={1200}
-                    className="h-auto w-full"
-                  />
-                </div>
+              <figure key={`${photo.src}-${index}`} className="masonry-item">
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={900}
+                  height={1200}
+                  className="h-auto w-full"
+                  style={{ borderRadius: "var(--radius-image)", display: "block" }}
+                />
+                {photo.caption ? (
+                  <figcaption className="masonry-item__caption">
+                    {photo.caption}
+                  </figcaption>
+                ) : null}
               </figure>
             ))}
           </div>
 
           <p className="caption-text">
-            If you&apos;ve made it this far down, you probably want to chat.
-            Feel free to{" "}
+            Wow if you&apos;ve made it this far down, you must wanna chat -{" "}
             <a
               href="https://www.linkedin.com/in/vyomeshiyengar/"
               target="_blank"
@@ -190,7 +211,7 @@ export default function AboutPage() {
             >
               hit me up
             </a>
-            .
+            !
           </p>
         </section>
       </main>

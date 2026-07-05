@@ -1,33 +1,50 @@
 import Image from "next/image";
-import ActionLink from "@/components/ui/ActionLink";
-import { homeAdventureCards } from "@/data/siteContent";
+import Link from "next/link";
+import { homepageAdventureCards, homepageArrowIcon } from "@/data/homepage";
 
 export default function AdventureLinks() {
   return (
-    <section className="site-shell section-space stack-lg">
-      <div className="stack-sm">
-        <p className="eyebrow">Choose your own adventure</p>
-        <h2 className="section-title">Where do you want to go next?</h2>
-      </div>
+    <section className="home-shell home-adventure">
+      <h2 className="home-section-title">Choose your own adventure</h2>
 
-      <div className="split-grid">
-        {homeAdventureCards.map((card) => (
-          <article key={card.href} className="surface-card feature-row">
-            <div className="image-frame image-frame--bleed image-frame--callout">
-              <Image
-                src={card.imageSrc}
-                alt=""
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-            </div>
-            <div className="surface-card__body stack-md">
-              <p className="body-text">{card.title}</p>
-              <div>
-                <ActionLink href={card.href}>{card.cta}</ActionLink>
+      <div className="home-adventure-grid">
+        {homepageAdventureCards.map((card, index) => (
+          <article
+            key={card.href}
+            className={index === 0 ? "home-adventure-card home-adventure-card--first" : "home-adventure-card"}
+          >
+            <Link href={card.href} className="home-adventure-link">
+              <div className="home-adventure-image-wrap">
+                <Image
+                  src={card.imageSrc}
+                  alt={card.imageAlt}
+                  width={171}
+                  height={171}
+                  className="home-adventure-image home-adventure-image--default"
+                />
+                <Image
+                  src={card.hoverImageSrc}
+                  alt=""
+                  width={171}
+                  height={171}
+                  className="home-adventure-image home-adventure-image--hover"
+                />
               </div>
-            </div>
+
+              <p className="home-adventure-description">{card.description}</p>
+
+              <div className="home-selection">
+                <span className="home-selection-text">{card.cta}</span>
+                <span className="home-selection-line" />
+                <Image
+                  src={homepageArrowIcon}
+                  alt=""
+                  width={50}
+                  height={50}
+                  className="home-selection-icon"
+                />
+              </div>
+            </Link>
           </article>
         ))}
       </div>

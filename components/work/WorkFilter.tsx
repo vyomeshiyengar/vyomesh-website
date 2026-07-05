@@ -27,7 +27,7 @@ export default function WorkFilter({
           key={category}
           type="button"
           onClick={() => onCategoryChange(category)}
-          className={`button-base ${
+          className={`button-base filter-tab ${
             activeCategory === category ? "button-primary" : "button-secondary"
           }`}
         >

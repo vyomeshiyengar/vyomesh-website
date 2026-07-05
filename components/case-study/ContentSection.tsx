@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { ContentBlock } from "@/types";
+import { webflowAsset } from "@/data/webflow";
 
 interface ContentSectionProps {
   block: ContentBlock;
@@ -12,42 +14,203 @@ function slugify(value: string) {
     .replace(/^-+|-+$/g, "");
 }
 
+function isAllCaps(str: string) {
+  return str === str.toUpperCase() && /[A-Z]/.test(str);
+}
+
+function parseInlineBold(text: string): React.ReactNode {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <strong key={i}>{part.slice(2, -2)}</strong>
+    ) : (
+      part
+    )
+  );
+}
+
 export default function ContentSection({
   block,
   depth = 0,
 }: ContentSectionProps) {
-  const HeadingTag = depth === 0 ? "h2" : "h3";
-  const headingClass =
-    depth === 0 ? "section-title toc-target" : "eyebrow eyebrow--strong";
+  let headingTag: "h2" | "h3" = depth === 0 ? "h2" : "h3";
+  let headingClass: string;
+
+  if (depth === 0) {
+    headingClass = "section-title toc-target";
+  } else if (block.heading && isAllCaps(block.heading)) {
+    headingClass = "eyebrow eyebrow--strong toc-target";
+  } else {
+    headingClass = "subsection-title toc-target";
+  }
+
+  const HeadingTag = headingTag;
+  const hasFloatImage = block.imageFloat && block.images?.length;
+  const stackClass = depth === 0 ? "stack-md" : "stack-sm";
+
+  const paragraphsEl = block.paragraphs?.map((paragraph, index) => (
+    <p key={index} className="body-text">
+      {parseInlineBold(paragraph)}
+    </p>
+  ));
+
+  const listEl = block.listItems?.length ? (
+    block.listOrdered ? (
+      <ol className="list-ordered">
+        {block.listItems.map((item, index) => {
+          const paras = item.split("||");
+          return (
+            <li key={index} className="body-text list-ordered__item">
+              {paras.map((p, i) => (
+                <p key={i}>{parseInlineBold(p.trim())}</p>
+              ))}
+            </li>
+          );
+        })}
+      </ol>
+    ) : (
+      <ul className="list-clean">
+        {block.listItems.map((item, index) => (
+          <li key={index} className="body-text flex gap-3">
+            <span aria-hidden="true">•</span>
+            <span>{parseInlineBold(item)}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  ) : null;
+
+  const imagesEl = block.images?.length ? (
+    <div
+      className={`inline-images${
+        hasFloatImage
+          ? " inline-images--side"
+          : block.images.length > 1
+          ? " inline-images--multi"
+          : ""
+      }`}
+    >
+      {block.images.map((img, i) => {
+        const src = webflowAsset(img.src);
+        const isGif = img.src.toLowerCase().endsWith(".gif");
+        return (
+          <figure key={i} className="inline-image-figure">
+            {img.width && img.height ? (
+              <Image
+                src={src}
+                alt={img.alt}
+                width={img.width}
+                height={img.height}
+                unoptimized={isGif}
+                className="inline-image-natural"
+                style={{ maxWidth: img.width }}
+              />
+            ) : (
+              <div className="inline-image-frame">
+                <Image
+                  src={src}
+                  alt={img.alt}
+                  fill
+                  unoptimized={isGif}
+                  className={img.caption ? "object-cover" : "object-contain"}
+                  sizes="(max-width: 640px) 100vw, 260px"
+                />
+              </div>
+            )}
+            {img.caption ? (
+              <figcaption className="caption-text mt-2">{img.caption}</figcaption>
+            ) : null}
+          </figure>
+        );
+      })}
+    </div>
+  ) : null;
+
+  if (block.callout) {
+    return (
+      <div className={`content-callout ${stackClass}`}>
+        {block.heading ? (
+          <p className="eyebrow eyebrow--strong">{block.heading}</p>
+        ) : null}
+        {paragraphsEl}
+        {listEl}
+        {imagesEl}
+        {block.subBlocks?.map((subBlock, index) => (
+          <ContentSection key={index} block={subBlock} depth={depth + 1} />
+        ))}
+      </div>
+    );
+  }
+
+  if (block.findingNumber != null) {
+    return (
+      <section className={stackClass}>
+        <div className="finding-header">
+          <span className="finding-number" aria-hidden="true">{block.findingNumber}</span>
+          <div className={stackClass}>
+            {block.heading ? (
+              <HeadingTag id={slugify(block.heading)} className={headingClass}>
+                {block.heading}
+              </HeadingTag>
+            ) : null}
+            {paragraphsEl}
+          </div>
+        </div>
+        {block.quote ? (
+          <div className="finding-quote">
+            {block.quoteIcon ? (
+              <div className="finding-icon">
+                <Image src={block.quoteIcon} alt="Participant quote" fill className="object-cover" />
+              </div>
+            ) : (
+              <div className="finding-icon finding-icon--placeholder" aria-hidden="true" />
+            )}
+            <p className="body-text finding-quote-text"><strong>{block.quote}</strong></p>
+          </div>
+        ) : null}
+      </section>
+    );
+  }
 
   return (
-    <section className={depth === 0 ? "stack-md" : "stack-sm"}>
+    <section className={stackClass}>
       {block.heading ? (
         <HeadingTag id={slugify(block.heading)} className={headingClass}>
           {block.heading}
         </HeadingTag>
       ) : null}
 
-      {block.paragraphs?.map((paragraph, index) => (
-        <p key={index} className="body-text">
-          {paragraph}
-        </p>
-      ))}
+      {hasFloatImage ? (
+        <div className={`section-with-side-image${block.imageCentered ? " section-with-side-image--centered" : ""}`}>
+          <div className={stackClass}>
+            {paragraphsEl}
+            {listEl}
+          </div>
+          {imagesEl}
+        </div>
+      ) : (
+        <>
+          {paragraphsEl}
+          {listEl}
+        </>
+      )}
 
-      {block.listItems?.length ? (
-        <ul className="list-clean">
-          {block.listItems.map((item, index) => (
-            <li key={index} className="body-text flex gap-3">
-              <span aria-hidden="true">•</span>
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
+      {block.subBlocks?.length ? (
+        block.columns ? (
+          <div className="subblocks-columns">
+            {block.subBlocks.map((subBlock, index) => (
+              <ContentSection key={index} block={subBlock} depth={depth + 1} />
+            ))}
+          </div>
+        ) : (
+          block.subBlocks.map((subBlock, index) => (
+            <ContentSection key={index} block={subBlock} depth={depth + 1} />
+          ))
+        )
       ) : null}
 
-      {block.subBlocks?.map((subBlock, index) => (
-        <ContentSection key={index} block={subBlock} depth={depth + 1} />
-      ))}
+      {!hasFloatImage ? imagesEl : null}
     </section>
   );
 }

@@ -3,27 +3,24 @@ import { siteAssets } from "@/data/siteContent";
 
 export default function Footer() {
   return (
-    <footer className="footer-frame section-space">
-      <div className="site-shell--narrow stack-md text-center">
-        <div className="mx-auto">
+    <footer className="home-footer">
+      <div className="home-footer-inner">
+        <div className="home-footer-portrait-wrap">
           <Image
             src={siteAssets.footerPortrait}
             alt="Portrait of Vyomesh Iyengar"
-            width={72}
-            height={72}
-            className="footer-avatar"
+            width={63}
+            height={63}
+            className="home-footer-portrait"
           />
         </div>
 
-        <p className="section-title section-title--footer">
-          Wanna chat? Reach out!
+        <p className="home-footer-copy">
+          Wanna chat? Reach out! I love a good cup of chai, and I love to
+          learn.
         </p>
 
-        <p className="footer-copy text-base leading-8">
-          I love a good cup of chai, and I love to learn.
-        </p>
-
-        <div className="flex items-center justify-center gap-5">
+        <div className="home-footer-icons">
           <a
             href="https://www.linkedin.com/in/vyomeshiyengar/"
             target="_blank"
@@ -33,19 +30,19 @@ export default function Footer() {
             <Image
               src={siteAssets.linkedInIcon}
               alt=""
-              width={34}
-              height={34}
+              width={32}
+              height={32}
             />
           </a>
           <a
             href="mailto:v2iyenga@uwaterloo.ca?subject=Hey%2C%20let%27s%20chat!"
             aria-label="Email Vyomesh Iyengar"
           >
-            <Image src={siteAssets.mailIcon} alt="" width={34} height={34} />
+            <Image src={siteAssets.mailIcon} alt="" width={32} height={32} />
           </a>
         </div>
 
-        <p className="eyebrow footer-kicker">Iyengar 2025</p>
+        <p className="home-footer-kicker">Iyengar 2026</p>
       </div>
     </footer>
   );

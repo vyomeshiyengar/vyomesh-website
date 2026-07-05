@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { TeamMember } from "@/types";
-import NDABadge from "./NDABadge";
-import ActionLink from "@/components/ui/ActionLink";
 
 interface CaseStudyHeaderProps {
   pageTitle: string;
   subtitle: string;
+  accentColor?: string;
+  headerDark?: boolean;
   skills: string[];
   results: string[];
   timeline: string;
@@ -22,6 +22,8 @@ interface CaseStudyHeaderProps {
 export default function CaseStudyHeader({
   pageTitle,
   subtitle,
+  accentColor = "#f9f9f9",
+  headerDark = false,
   skills,
   results,
   timeline,
@@ -32,106 +34,94 @@ export default function CaseStudyHeader({
   externalLink,
 }: CaseStudyHeaderProps) {
   return (
-    <header className="site-shell section-space stack-lg">
-      <div className="case-cover-grid surface-card surface-card--soft">
-        <div className="surface-card__body stack-md">
-          <p className="eyebrow">{pageTitle}</p>
-          <h1 className="page-title page-title--case">{subtitle}</h1>
-
-          {isNDA ? <NDABadge /> : null}
-
-          {externalLink ? (
-            <div>
-              <ActionLink href={externalLink.url} external>
-                {externalLink.label}
-              </ActionLink>
-            </div>
-          ) : null}
-        </div>
-
-        <div className="min-h-[20rem] p-6 md:p-8">
+    <div
+      className={`case-hero${headerDark ? " case-hero--dark" : ""}`}
+      style={{ backgroundColor: accentColor }}
+    >
+      <div className="site-shell">
+        <div className={`case-hero-top${heroImageSrc ? "" : " case-hero-top--full"}`}>
+          <div className="case-hero-text">
+            <p className="case-hero-eyebrow">{pageTitle}</p>
+            <h1 className="case-hero-title">{subtitle}</h1>
+            {externalLink ? (
+              <a
+                href={externalLink.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="case-hero-external-link"
+              >
+                <span className="case-hero-external-label">{externalLink.label}</span>
+                <span className="case-hero-external-line" aria-hidden="true" />
+                <span className="case-hero-external-btn" aria-hidden="true">↗</span>
+              </a>
+            ) : null}
+          </div>
           {heroImageSrc ? (
-            <div className="image-frame image-frame--hero">
+            <div className="case-hero-image">
               <Image
                 src={heroImageSrc}
                 alt={heroImageAlt}
                 fill
-                className="object-cover"
+                className="object-contain object-bottom"
                 sizes="(max-width: 1024px) 100vw, 30vw"
               />
             </div>
           ) : null}
         </div>
-      </div>
 
-      <div className="split-grid">
-        <article className="surface-card">
-          <div className="surface-card__body stack-sm">
-            <p className="eyebrow">Skills</p>
-            <div className="flex flex-wrap gap-2">
+        <div className="case-hero-meta">
+          <div>
+            <p className="case-hero-label">Skills</p>
+            <ul className="list-clean case-hero-list">
               {skills.map((skill) => (
-                <span key={skill} className="tag-chip">
+                <li key={skill} className="case-hero-meta-text">
                   {skill}
-                </span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
-        </article>
-
-        <article className="surface-card">
-          <div className="surface-card__body stack-sm">
-            <p className="eyebrow">Results</p>
-            <ul className="list-clean">
-              {results.map((result, index) => (
-                <li key={index} className="body-text">
+          <div>
+            <p className="case-hero-label">Results</p>
+            <ul className="list-clean case-hero-list">
+              {results.map((result, i) => (
+                <li key={i} className="case-hero-meta-text">
                   {result}
                 </li>
               ))}
             </ul>
           </div>
-        </article>
-      </div>
-
-      <div className="split-grid">
-        <article className="surface-card">
-          <div className="surface-card__body stack-sm">
-            <p className="eyebrow">Timeline</p>
-            <p className="body-text">{timeline}</p>
+          <div>
+            <p className="case-hero-label">Timeline</p>
+            <p className="case-hero-meta-text">{timeline}</p>
           </div>
-        </article>
-
-        <article className="surface-card">
-          <div className="surface-card__body stack-sm">
-            <p className="eyebrow">Team</p>
+          <div>
+            <p className="case-hero-label">Team</p>
             {team.length ? (
-              <ul className="list-clean">
-                {team.map((member) => (
-                  <li key={member.name} className="body-text">
+              <p className="case-hero-meta-text">
+                {team.map((member, i) => (
+                  <span key={member.name}>
+                    {i > 0 && ", "}
                     {member.linkedIn ? (
                       <a
                         href={member.linkedIn}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-link"
+                        className="case-hero-link"
                       >
                         {member.name}
                       </a>
                     ) : (
                       member.name
-                    )}{" "}
-                    · {member.role}
-                  </li>
+                    )}{member.role ? ` · ${member.role}` : ""}
+                  </span>
                 ))}
-              </ul>
-            ) : (
-              <p className="body-text">
-                Cross-functional collaboration across design, product, and
-                engineering.
               </p>
+            ) : (
+              <p className="case-hero-meta-text">Me!</p>
             )}
           </div>
-        </article>
+        </div>
       </div>
-    </header>
+    </div>
   );
 }

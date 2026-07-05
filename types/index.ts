@@ -22,17 +22,37 @@ export interface Project {
   featuredSkills?: string[];
 }
 
+export interface ContentImage {
+  src: string;
+  alt: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+}
+
 export interface ContentBlock {
   heading?: string;
+  hideToc?: boolean;
   paragraphs?: string[];
   listItems?: string[];
+  listOrdered?: boolean;
+  images?: ContentImage[];
+  imageFloat?: boolean;
+  imageCentered?: boolean;
+  callout?: boolean;
+  columns?: boolean;
   subBlocks?: ContentBlock[];
+  findingNumber?: number;
+  quote?: string;
+  quoteIcon?: string;
 }
 
 export interface GalleryPhoto {
   src: string;
   alt: string;
   caption?: string;
+  width?: number;
+  height?: number;
 }
 
 export interface TeamMember {
@@ -45,6 +65,8 @@ export interface CaseStudy {
   slug: string;
   pageTitle: string;
   subtitle: string;
+  accentColor?: string;
+  headerDark?: boolean;
   skills: string[];
   results: string[];
   timeline: string;
@@ -55,6 +77,9 @@ export interface CaseStudy {
   relatedWork: string[]; // 2 slugs
   specialThanks?: string;
   externalLink?: { label: string; url: string };
+  calloutBg?: string;
+  galleryTitle?: string;
+  galleryDescription?: string;
 }
 
 export interface Employer {

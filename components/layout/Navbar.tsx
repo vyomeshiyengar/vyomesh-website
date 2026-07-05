@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteAssets } from "@/data/siteContent";
+import styles from "./Navbar.module.css";
 
 const navLinks = [
   { href: "/work", label: "Work" },
@@ -13,44 +14,61 @@ const navLinks = [
 
 export default function Navbar() {
   const pathname = usePathname();
+  const isWorkActive = pathname === "/work";
+  const isAboutActive = pathname.startsWith("/about");
 
   return (
-    <header className="nav-frame">
-      <div className="site-shell nav-inner">
-        <Link href="/landing" aria-label="Vyomesh Iyengar home">
-          <Image
-            src={siteAssets.logo}
-            alt="Vyomesh Iyengar logo"
-            width={42}
-            height={42}
-            priority
-          />
-        </Link>
+    <header className={styles.wrap}>
+      <div className={styles.shell}>
+        <div className={styles.bar}>
+          <Link href="/landing" aria-label="Vyomesh Iyengar home" className={styles.badge}>
+            <div>
+              <Image
+                src={siteAssets.heroIllustration}
+                alt="Illustrated portrait of Vyomesh Iyengar"
+                width={92}
+                height={126}
+                className={styles.badgeArt}
+                priority
+              />
+            </div>
+          </Link>
 
-        <nav className="nav-links" aria-label="Primary navigation">
-          {navLinks.map((link) =>
-            link.external ? (
-              <a
-                key={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="nav-link"
-              >
-                {link.label}
-              </a>
-            ) : (
-              <Link
-                key={link.label}
-                href={link.href}
-                className="nav-link"
-                aria-current={pathname === link.href ? "page" : undefined}
-              >
-                {link.label}
-              </Link>
-            )
-          )}
-        </nav>
+          <nav className={styles.links} aria-label="Primary navigation">
+            {navLinks.map((link) =>
+              link.external ? (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.link}
+                >
+                  {link.label.toUpperCase()}
+                </a>
+              ) : (
+                <Link
+                  key={link.label}
+                  href={link.href}
+                  className={`${styles.link} ${
+                    (link.href === "/work" && isWorkActive) ||
+                    (link.href === "/about" && isAboutActive)
+                      ? styles.active
+                      : ""
+                  }`}
+                  aria-current={
+                    (link.href === "/work" && isWorkActive) ||
+                    (link.href === "/about" && isAboutActive)
+                      ? "page"
+                      : undefined
+                  }
+                >
+                  {link.label.toUpperCase()}
+                </Link>
+              )
+            )}
+          </nav>
+        </div>
       </div>
     </header>
   );
