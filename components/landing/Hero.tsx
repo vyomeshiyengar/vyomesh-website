@@ -3,6 +3,7 @@ import ActionLink from "@/components/ui/ActionLink";
 import { homepageHero } from "@/data/homepage";
 import { siteAssets } from "@/data/siteContent";
 import styles from "./Hero.module.css";
+import Typewriter from "./Typewriter";
 
 export default function Hero() {
   return (
@@ -17,7 +18,7 @@ export default function Hero() {
           </div>
 
           <p className={styles.description}>{homepageHero.description}</p>
-          <p className={styles.typewriterWrap}>I’m probably dancing in the kitchen</p>
+          <p className={styles.typewriterWrap}><Typewriter /></p>
 
           <div className={styles.actions}>
             <ActionLink

@@ -52,7 +52,16 @@ export default function AboutPage() {
                 >
                   books
                 </a>
-                , movies, shows, photos, theater, a good old conversation, or
+                ,{" "}
+                <a
+                  href="https://letterboxd.com/vyomeshiyengar/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-link"
+                >
+                  movies
+                </a>
+                , shows, photos, theater, a good old conversation, or
                 any combination of the above. My flair for the dramatic has
                 undoubtedly been as a result of my years of watching Bollywood
                 and Kollywood movies. I recently started long-distance running,
@@ -90,7 +99,7 @@ export default function AboutPage() {
 
         <section
           id="product-philosophy"
-          className="site-shell section-space stack-lg section-rule toc-target"
+          className="site-shell section-space stack-lg toc-target"
         >
           <div className="stack-sm">
             <p className="eyebrow">My product philosophy</p>
@@ -148,7 +157,7 @@ export default function AboutPage() {
 
         <section
           id="side-quests"
-          className="site-shell section-space stack-lg section-rule toc-target"
+          className="site-shell section-space stack-lg toc-target"
         >
           <div className="stack-sm">
             <p className="eyebrow">Some of my side quests</p>
@@ -175,7 +184,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="site-shell section-space stack-lg section-rule">
+        <section className="site-shell section-space stack-lg">
           <div className="stack-sm">
             <p className="eyebrow">Pictures of cool things</p>
             <h2 className="section-title">A few photos I love</h2>

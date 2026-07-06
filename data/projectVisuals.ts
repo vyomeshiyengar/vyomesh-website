@@ -4,6 +4,8 @@ import { webflowAsset } from "./webflow";
 
 export interface ProjectVisual {
   workImage: string;
+  workImageNatural?: boolean;
+  workImageCentered?: boolean;
   featuredImage?: string;
   caseStudyHero?: string;
   caseStudyGallery?: GalleryPhoto[];

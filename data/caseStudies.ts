@@ -84,7 +84,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     gallery: [],
-    galleryTitle: "Photo Library",
+    galleryTitle: "Photo library",
     galleryDescription: "Check out my photo collection below to see the incredibly cool people I met, and activities I did over the summer!",
     specialThanks:
       "The past summer was a phenomenal experience, due in large part to the extremely welcoming Roblox community; I had the chance to sit down and chat with so many different people from the organization to learn about so many different topics. I want to give a specifically huge thank you to my Safety Design team - *Tricia*, *Minseung*, *Alex*, *Sonali*, *Kelly*, and *Yumo* - for being incredibly supportive, taking the time to teach me how to become a better designer and communicator, and allowing me the chance to explore different aspects of being a product designer. It was a great experience, and I took so much learning away from my time there.",
@@ -263,17 +263,17 @@ export const caseStudies: CaseStudy[] = [
               "**Short timeline:** Working in an agency setting also meant that we were on a short timeline of six weeks, after working with the clients to decide the MVP features we had to regularly make sure that we did not encounter scope-creep in the designs which we were creating.",
             ],
           },
-          {
-            heading: "What do we need to include?",
-            paragraphs: [
-              "The first step in this process was understanding what information needed to be displayed at what point of the interaction, and the different states we would be designing for. For each of these there would have to be a different variation of the information displayed. The different states we landed on were: drive state, parked state, and error state.",
-              "We laid out the core information and optional information required in each screen. Doing this early on allowed us to design with the content in mind instead of thinking about the content afterwards. This was particularly useful later on when exploring the different templates we could use as we slot in the information into different parts of the template to explore how it would change the user experience.",
-            ],
-            images: [
-              { src: "/assets/65adecc7c404c76595d96f83_aw-ia-p-1600.png", alt: "Information architecture for drive, parked, and error states", caption: "Information architecture for drive, parked, and error states." },
-              { src: "/assets/65aded196f2c57641a8df7f6_aw-info.png", alt: "Content model for AAOS weather app", caption: "Designing with the content model first made later template work easier." },
-            ],
-          },
+        ],
+      },
+      {
+        heading: "What do we need to include?",
+        paragraphs: [
+          "The first step in this process was understanding what information needed to be displayed at what point of the interaction, and the different states we would be designing for. For each of these there would have to be a different variation of the information displayed. The different states we landed on were: drive state, parked state, and error state.",
+          "We laid out the core information and optional information required in each screen. Doing this early on allowed us to design with the content in mind instead of thinking about the content afterwards. This was particularly useful later on when exploring the different templates we could use as we slot in the information into different parts of the template to explore how it would change the user experience.",
+        ],
+        images: [
+          { src: "/assets/65adecc7c404c76595d96f83_aw-ia-p-1600.png", alt: "Information architecture for drive, parked, and error states", caption: "Information architecture for drive, parked, and error states." },
+          { src: "/assets/65aded196f2c57641a8df7f6_aw-info.png", alt: "Content model for AAOS weather app", caption: "Designing with the content model first made later template work easier." },
         ],
       },
       {
@@ -307,11 +307,6 @@ export const caseStudies: CaseStudy[] = [
               { src: "/assets/65adeed202af1193aeda95d3_IMG_9007.png", alt: "The maps AAOS application in a Polestar vehicle", caption: "The maps AAOS application" },
             ],
           },
-          {
-            images: [
-              { src: "/assets/65adeef1e2f794d0e9b07553_status%20bar%20AAOS.png", alt: "Status bar and screen area measurements for AAOS" },
-            ],
-          },
         ],
       },
       {
@@ -329,7 +324,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             images: [
-              { src: "/assets/65adf0425912b424138b9551_Frame%2033964.png", alt: "Competitive analysis of in-car weather displays on Android Auto", caption: "A scan of how existing car systems display weather information." },
+              { src: "/assets/65adf0425912b424138b9551_Frame%2033964.png", alt: "Competitive analysis of in-car weather displays on Android Auto", caption: "Existing car systems with weather information" },
             ],
           },
         ],
@@ -365,19 +360,8 @@ export const caseStudies: CaseStudy[] = [
               "We were limited to having only two options in our sticky navigation bar at the top of the screen. The options we could show in the navigation were: alerts, settings, search, hourly weather, home shortcut.",
               "In order to determine which two options to choose, we made mockups of each version and created a path showing how the user would interact with the screen given each situation. Based on this, we realized that having the settings on the navigation bar would not be useful since this is not a commonly used path. Having the shortcut to the home screen was also redundant since there was already a back button on the left side of the navigation bar which we could leverage.",
               "After talking to our engineers, we found that we could have a dynamic alert button which went from outline to filled when there was a live alert in the location that the user had selected. Due to this we were left with two options for the second icon, search or hourly weather.",
-            ],
-            images: [
-              { src: "/assets/65adf4a5b9187368a0d0c1f5_Frame%2033965.png", alt: "Navigation bar option explorations" },
-              { src: "/assets/65adf6c0d6e8611d021444b7_Frame%2033966.png", alt: "Navigation bar user path analysis" },
-            ],
-          },
-          {
-            callout: true,
-            paragraphs: [
               "Based on our understanding of the industry standard in other AAOS applications and the constraints we had, we chose to include the search and dynamic alert buttons in the navigation bar.",
             ],
-          },
-          {
             images: [
               { src: "/assets/65adf385be4d854a16b58a8a_navbarfinal-aw.png", alt: "Final navigation bar design with search and dynamic alert button", caption: "We landed on search plus a dynamic alert button in the navigation bar." },
             ],
@@ -393,27 +377,31 @@ export const caseStudies: CaseStudy[] = [
               "For the first iteration of the design, we explored using the background image to help indicate the temperature. We put both the hourly and daily temperatures on the same screen using font sizes to separate the information.",
               "While there was some level of hierarchy in the information displayed, there was still too much information presented on the screen. We found that at a quick glance it was not possible to immediately find the required information. After talking to the engineers, we also realized that it was not possible to have a dynamic background page.",
             ],
+            images: [
+              { src: "/assets/65adf4a5b9187368a0d0c1f5_Frame%2033965.png", alt: "First iteration of the current weather screen with dynamic background and combined hourly and daily view" },
+            ],
           },
           {
             paragraphs: [
               "**In the second iteration we focused on only including the necessary information.** After exploring different versions of how the current weather should be placed in relation to the navigation bar, we found that having a top navigation bar with the current weather centered worked best.",
             ],
             images: [
-              { src: "/assets/65adf6b3ca4e4a4adea35a13_Frame%2033967.png", alt: "Current weather screen explorations and alert state variations", caption: "Visual exploration of alternative current-weather states and alert states." },
+              { src: "/assets/65adf6c0d6e8611d021444b7_Frame%2033966.png", alt: "Second iteration explorations of the current weather screen showing different navigation and layout options" },
             ],
           },
           {
             paragraphs: [
               "In the third iteration, we explored alternative visual representations of the information, as well as the different states that would have to be present. We found that having visual representation was very important, but one clear icon helped convey the message best. A very important state in weather applications is the alert state which should both be visible and clear. In all of the designs, it was important that there was space for this state without making any of the other information too small.",
             ],
+            images: [
+              { src: "/assets/65adf6b3ca4e4a4adea35a13_Frame%2033967.png", alt: "Third iteration explorations showing alternative visual representations and alert states" },
+            ],
           },
           {
             heading: "Design templates",
+            callout: true,
             paragraphs: [
               "After going through this process, we realized that many of these were not possible due to the templates we had found. As a result we decided to choose the panel, search, list, and long message templates, and leveraged our earlier visual explorations to decide on the final versions.",
-            ],
-            images: [
-              { src: "/assets/65bc22ed02c1e232d49d9a46_templates.png", alt: "The four AAOS templates selected: panel, search, list, and long message" },
             ],
           },
         ],
@@ -600,7 +588,7 @@ export const caseStudies: CaseStudy[] = [
         ],
       },
       {
-        heading: "Version One",
+        heading: "Version one",
         subBlocks: [
           {
             callout: true,
@@ -691,7 +679,7 @@ export const caseStudies: CaseStudy[] = [
         ],
       },
       {
-        heading: "Version Two",
+        heading: "Version two",
         subBlocks: [
           {
             callout: true,
@@ -717,7 +705,7 @@ export const caseStudies: CaseStudy[] = [
         ],
       },
       {
-        heading: "Final Version",
+        heading: "Final version",
         subBlocks: [
           {
             callout: true,
@@ -798,7 +786,9 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "tpc",
     accentColor: "#1A4C56",
+    calloutBg: "#EEF4F5",
     headerDark: true,
+    externalLink: { label: "CHECK OUT THE LIVE WEBSITE", url: "https://carehub.pregnancycentre.ca/" },
     pageTitle: "UW BLUEPRINT PRODUCT DESIGN NON PROFIT WORK SUMMER 2021",
     subtitle: "Designing an admin matching portal for the KW Pregnancy Center",
     skills: [
@@ -827,97 +817,306 @@ export const caseStudies: CaseStudy[] = [
     isNDA: false,
     sections: [
       {
+        callout: true,
+        hideToc: true,
+        heading: "THE KITCHENER WATERLOO PREGNANCY CENTRE (TPC)",
+        paragraphs: [
+          "A Kitchener-Waterloo based non-profit organization helping local families make healthy and informed pregnancy decisions. One program they offer is their Care Closet where donors are able to fulfill donation requests (items needed) for clients (families) that need it.",
+        ],
+      },
+      {
         heading: "Overview",
-        paragraphs: [
-          "The KW Pregnancy Centre (TPC) is a Kitchener-Waterloo based non-profit helping local families make healthy and informed pregnancy decisions. One program — the Care Closet — allows donors to fulfill donation requests for clients (families) in need.",
-          "With a growing number of donations and a small team, TPC struggled to evaluate incoming donations, determine a corresponding client need, and make matches in a timely manner — relying on a manual process of checking every client request against each donation.",
+        subBlocks: [
+          {
+            columns: true,
+            subBlocks: [
+              {
+                heading: "Problem",
+                paragraphs: [
+                  "With the growing number of donations and TPC's small team, it is difficult for them to **evaluate incoming donations, determine a corresponding client need, and match the donation** in a timely manner.",
+                  "Currently the team is relying on a very inefficient and labour intensive process of manually checking the list of every client request to see if there is a donation match.",
+                ],
+              },
+              {
+                heading: "Outcome",
+                paragraphs: [
+                  "A feature in the Donation Portal where TPC Admins are able to approve items for donation, match, and unmatch them. This removes the necessity for offline tracking, and reduces the amount of time taken to match an incoming donation to a client request.",
+                  "My focus this term was to create the Admin side of the portal.",
+                ],
+              },
+            ],
+          },
+          {
+            callout: true,
+            heading: "OUR OVERALL DESIGN STATEMENT WAS",
+            paragraphs: [
+              "How might we ensure that incoming donations are matched with the correct client request in a timely manner?",
+            ],
+          },
         ],
       },
       {
-        heading: "Design Statement",
-        paragraphs: [
-          "How might we ensure that incoming donations are matched with the correct client request in a timely manner?",
-          "The outcome: a feature in the Donation Portal where TPC Admins can approve items for donation, match, and unmatch them — removing the necessity for offline tracking and reducing time-to-match.",
+        heading: "Determining the requirements",
+        subBlocks: [
+          {
+            heading: "User stories",
+            paragraphs: [
+              "Since this feature was identified as one of the MVP features during project scoping, we determined the key functionalities needed based on the following user stories:",
+            ],
+            subBlocks: [
+              {
+                findingNumber: 1,
+                columns: true,
+                subBlocks: [
+                  { paragraphs: ["*As a TPC Admin, I want to...*", "Be able to match and unmatch approved donations with active client needs"] },
+                  { paragraphs: ["*So that I can...*", "Provide clients with the correct item and reduce the manual effort required"] },
+                ],
+              },
+              {
+                findingNumber: 2,
+                columns: true,
+                subBlocks: [
+                  { paragraphs: ["*As a TPC Admin, I want to...*", "View a list of incoming donation forms"] },
+                  { paragraphs: ["*So that I can...*", "Understand the item's specifications and quality"] },
+                ],
+              },
+              {
+                findingNumber: 3,
+                columns: true,
+                subBlocks: [
+                  { paragraphs: ["*As a TPC Admin, I want to...*", "Change status of a donation form automatically when an approval is made"] },
+                  { paragraphs: ["*So that I can...*", "Have a record of where each item is, and which ones are ready for donation"] },
+                ],
+              },
+              {
+                findingNumber: 4,
+                columns: true,
+                subBlocks: [
+                  { paragraphs: ["*As a TPC Admin, I want to...*", "View a list of approved donation forms"] },
+                  { paragraphs: ["*So that I can...*", "Match only unapproved donations to clients"] },
+                ],
+              },
+            ],
+          },
+          {
+            paragraphs: [
+              "Throughout the design process, we used these user stories as the rationale for design decisions we made and how to prioritize the release of features.",
+            ],
+          },
+          {
+            heading: "Journey mapping",
+            paragraphs: [
+              "In order to understood how this feature would best fit in with the rest of the product, we created a journey map outlining the various entry points TPC Admin would have into the matching feature. We outlined the outcomes of where the matching feature would lead to after an item was matched.",
+              "Doing this made sure that we were thinking holistically about the entire user journey instead of focusing on the individual feature, providing the best solution to the problem space.",
+            ],
+            images: [
+              { src: "/assets/tpc-journey-map.png", alt: "TPC item journey and status flow diagram showing item states from approval through matching", width: 1080, height: 367 },
+            ],
+          },
         ],
       },
       {
-        heading: "Determining Requirements",
+        heading: "Design iterations",
         paragraphs: [
-          "Since this feature was an MVP item, key functionalities were determined through user stories. Four user stories defined the core: viewing incoming donation forms, approving and matching donations to clients, auto-updating donation status, and viewing a filtered list of approved-only donations.",
-          "A journey map outlined all entry points into the matching feature and the outcomes that followed — ensuring holistic thinking about the entire user journey, not just the individual feature.",
+          "Based on our user stories and journey map, I began ideating different ways this information could be displayed and drew inspiration from various shopping sites and cart formats. The following three designs are some key iterations I explored.",
         ],
-      },
-      {
-        heading: "Design Iterations",
         subBlocks: [
           {
             heading: "Version One",
             paragraphs: [
-              "Card display for item selection with simple client assignment. Issue: no way to track which specific donor provided which item when multiple donors contributed the same product.",
+              "The first version of the matching process allowed for TPC Admin to select an item to match and then simply assign it to a client. During this, I used a card display which is present in many online restaurant platforms.",
             ],
-            images: [
-              { src: "/assets/65dc1ae99f6b400b3881df58_Frame%2033984-p-2600.png", alt: "TPC donation matching portal version one design" },
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65dc1ae99f6b400b3881df58_Frame%2033984-p-2600.png", alt: "TPC donation matching portal version one design" },
+                ],
+              },
+              {
+                paragraphs: [
+                  "However I realized that it was important to identify which donor provided what donation to the client in order to modify only their respective donation.",
+                  "*For example, if three different donors each provided one bassinet to a client and one was matched, the system needed to indicate to TPC which bassinet was removed.*",
+                ],
+              },
             ],
           },
           {
             heading: "Version Two",
             paragraphs: [
-              "Color-coded system (green = available, light grey = satisfied by current donor, dark grey = satisfied by a different donor). Split screen for multi-item assignment. Added original donation form view. Issue: the graphical card pattern was not widely understood.",
+              "The first version of the matching process allowed for TPC Admin to select an item to match and then simply assign it to a client. During this, I used a card display which is present in many online restaurant platforms.",
+              "I set out three different colours: green for available, light grey for satisfied by current donor, and dark grey for satisfied by a different donor.",
             ],
-            images: [
-              { src: "/assets/65dc1e3a459b80db8ac5376e_Frame%2033985.png", alt: "TPC donation matching portal version two with color-coded system" },
+            listItems: [
+              "From the previous designs, I changed the cards to be more visually indicative to make client capacity more clear. Allowing Admin to **add/remove items in the card itself** decreased the mental effort in connecting a donation to a client.",
+              "Splitting the screen into two allowed for Admin to switch between various items. This would simplify the interaction of **assigning multiple items** and would reduce the number of clicks needed.",
+              "An option to view the original donation form was also added to provide Admin with **maximal information in the one page view** without navigating back and forth.",
+            ],
+            subBlocks: [
+              {
+                paragraphs: [
+                  "While this was visually interesting, and a lot of fun for me to come up with, it didn't necessarily provide the easy-to-understand solution that TPC wanted.",
+                  "After doing some initial guerilla testing with those around me I realized that the graphical view in the cards was not a **widely understood design pattern** and would likely take time for TPC to understand.",
+                ],
+              },
             ],
           },
           {
             heading: "Version Three",
             paragraphs: [
-              "Inspired by traditional cart displays — row format with clear table structure. Added/removed items near the client name for visual association. Split screen retained. Issue: content overflow in item description; resolved by moving the detail panel to the right side.",
+              "For the third version, I drew inspiration from the traditional 'Cart' (🛒) display used on various retailors' sites",
             ],
-            images: [
-              { src: "/assets/65e37c68ceae6d35155f59f2_tpc-1-p-1600.png", alt: "TPC donation matching portal version three screen one" },
-              { src: "/assets/65e37c66d436149bffbe406a_tpc-2-p-1600.png", alt: "TPC donation matching portal version three screen two" },
-              { src: "/assets/65e37c6440c1d7ac69b8f018_tpc-3-p-1600.png", alt: "TPC donation matching portal version three screen three" },
+            listItems: [
+              "In order to display more items and focus on the matching itself, instead of focusing on the possibility of TPC Admin assigning too many items, I displayed the client needs using a **row format**. This was a **more intuitive design** as a table was used with clear information.",
+              "Keeping with the previous design to reduce user mental effort, I kept the adding/removing feature near the client name to create **visual association**.",
+              "I removed the client view on the side to create more white space but noticed that removing it created a lot of friction in the user flow, and decided to continue with having a split screen.",
+            ],
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65e37c68ceae6d35155f59f2_tpc-1-p-1600.png", alt: "TPC Cart screen version one" },
+                  { src: "/assets/65e37c66d436149bffbe406a_tpc-2-p-1600.png", alt: "TPC Cart screen version two" },
+                  { src: "/assets/65e37c6440c1d7ac69b8f018_tpc-3-p-1600.png", alt: "TPC Cart screen version three" },
+                ],
+                blockCaption: "Three versions of the Cart screen",
+              },
+              {
+                paragraphs: [
+                  "However, I did note that there was **no character limit** in the item description that could be entered, which meant that the likelihood of the content not fitting in the bottom banner was very high. Due to this, I decided to change it to a **banner on the right side**.",
+                ],
+              },
             ],
           },
         ],
       },
       {
-        heading: "Developer Collaboration",
+        heading: "Chatting with our devs",
         paragraphs: [
-          "After presenting to the PM and technical lead, technical feasibility constraints required revisiting designs. Three process options were evaluated; the team selected option three — individual donation items linked to both a donation and client request, with manual incrementation and status changes — providing the most in-depth tracking while remaining buildable.",
+          "After presenting some of these ideas to our project manager and technical project lead we found that the **technical feasibility of some of our features was very low**, given the short timeframes the product had to be launched in. Due to this, we went back to the drawing board to determine the functionality that could be developed to meet the requirements and decided to modify our designs based on what was technically feasible. We came up with the following options for the process which the Admin could use when navigating our platform:",
         ],
-      },
-      {
-        heading: "Usability Testing",
-        paragraphs: [
-          "Walk-through usability testing with TPC revealed needed changes: an additional exit point through the 'Forms' header, a 'TPC Client' addition for offline matching, and video walkthroughs explaining the difference between 'Quantity' and 'Total Required.'",
-        ],
-      },
-      {
-        heading: "Key Learnings",
         subBlocks: [
           {
-            heading: "Dev-Design Collaboration",
+            findingNumber: 1,
             paragraphs: [
-              "Starting from the logic of a feature, creating holistic design specifications, and clearly communicating the importance of design decisions while understanding technical feasibility — all of this was learned through direct collaboration from day one.",
+              "Individual donation items not associated with a donation request but are linked to a client request. Decrementing would be manually done.",
+            ],
+            imageCentered: true,
+            images: [
+              { src: "/assets/tpc-o1.png", alt: "Option 1 diagram: donated items linked to client request with manual decrementing", width: 500, height: 344 },
             ],
           },
           {
-            heading: "Starting Midway",
+            findingNumber: 2,
             paragraphs: [
-              "Picking up a project midway required two weeks of deep immersion before starting new work. Understanding the holistic picture first enabled better decisions about how new work fit in.",
+              "Individual donation items are not linked to a donation request or client request, but will automatically be decremented upon being matched.",
+            ],
+            imageCentered: true,
+            images: [
+              { src: "/assets/tpc-o2.png", alt: "Option 2 diagram: donation items auto-decremented upon matching", width: 500, height: 344 },
             ],
           },
           {
-            heading: "MVP versus MVP + 1",
+            findingNumber: 3,
             paragraphs: [
-              "With significant autonomy, critically analyzing user needs to determine which features went into development first — versus those pushed to future iterations — was a skill actively developed throughout this project.",
+              "Individual donation items get linked to a donation and client request, but the incrementation and status change is manual.",
+            ],
+            imageCentered: true,
+            images: [
+              { src: "/assets/tpc-o3.png", alt: "Option 3 diagram: donation items linked to donation and client request with manual status change", width: 500, height: 344 },
+            ],
+          },
+          {
+            paragraphs: [
+              "After discussing the options, we went with option three which allowed the most in-depth view of where the item was going, but resulted in an additional click for the user. I also decided to add another column which would automatically keep track of the total items still required for the client, while the editable column would be for the specific donor being changed.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Usability testing",
+        paragraphs: [
+          "In order to determine if the feature met the requirements of TPC Admin, we conducted a walk-through usability test with TPC. We also provided the team with access to the system for several weeks to get more feedback as the team began to integrate the platform within their workflow. Based on the usability tests we made the following changes:",
+        ],
+        listItems: [
+          "Implemented an additional exit point through the 'Forms' in the header, to reduce the interactions needed to exit the system.",
+          "Added a 'TPC client' to facilitate the record-keeping of offline matching while reducing the manual effort in creating a new client profile.",
+          "Created video walkthroughs to explain the matching process as an introduction to the platform to ensure that TPC Admin understood the difference between 'Quantity' and 'Total Required'.",
+        ],
+        subBlocks: [
+          {
+            paragraphs: [
+              "While there is still a certain level of complexity in the system, it is important to acknowledge that for any system there is a certain amount of complexity that cannot be reduced and must be absorbed by either the system or the user, which in this case is done through the separation of the 'Quantity' and 'Total Required'.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Final screens and rationales",
+        subBlocks: [
+          {
+            callout: true,
+            heading: "Matching an item",
+            imageFloat: true,
+            images: [{ src: "/assets/kwcf-1.png", alt: "Matching an item screen showing quantity selection and donor details panel", width: 800, height: 463 }],
+            paragraphs: [
+              "TPC Admin are able to select the quantity they would like to assign each client based on the donation form selected in the dropdown.",
+              "In the Total Required column, the Admin are able to see the overall status of the client request.",
+            ],
+          },
+          {
+            callout: true,
+            heading: "Default view",
+            imageFloat: true,
+            images: [{ src: "/assets/kwcf-2.png", alt: "Default view screen showing available donations panel with match options", width: 800, height: 463 }],
+            paragraphs: [
+              "In order to offer easy navigability, I added an option for TPC Admin to match any available donation from the particular request group. For example, if the Admin is matching an antique robe, they would be able to match any antique robe donation to a client without going back to the home screen.",
+            ],
+          },
+          {
+            callout: true,
+            heading: "Error messaging",
+            imageFloat: true,
+            images: [{ src: "/assets/kwcf-3.png", alt: "Error messaging screen showing validation when quantity exceeds available items", width: 800, height: 463 }],
+            paragraphs: [
+              "Since this feature is an inventory management system, it is important to make sure the assigned quantities do not exceed the amount present. For this reason, I added comprehensive error messaging based on how many items can be assigned to each client.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Key takeaways",
+        paragraphs: [
+          "As of August 2021, the system has officially launched and is being used by TPC Admin to facilitate donations from over 700 donors yearly.",
+        ],
+        subBlocks: [
+          {
+            heading: "1. Dev-design collaboration",
+            paragraphs: [
+              "Throughout this project, I really learnt what it meant to collaborate with developers and project managers. Starting from the beginning when we worked together to understand the logic behind the feature, to creating a holistic design specification to ensure that the behaviors were clearly defined. I developed my ability to clearly communicate the importance of certain design decisions, while understanding how technical feasibility impacted design functionality.",
+            ],
+          },
+          {
+            heading: "2. Starting midway",
+            paragraphs: [
+              "Though the duration that I was on the team was for four months, the project had started 4 months before. To ensure that I was fully caught up with project details, I spent the first two weeks familiarizing myself with the problem space and understanding how my work was going to fit in. Picking up a project from the middle was something I had not done before, and really allowed me to understand the holistic picture before starting my work.",
+            ],
+          },
+          {
+            heading: "3. MVP versus MVP + 1",
+            paragraphs: [
+              "Working in a student team, we had lots of autonomy in deciding which features were set for the initial launch, and which were considered MVP enhancements. Along with our project manager, I determined which of my features were the most essential, and which could be pushed for future iterations. Though there were some aspects of the system I found extremely interesting to create, I learnt the importance of critically analyzing the user needs to determine which features would get pushed into development first.",
             ],
           },
         ],
       },
     ],
-    gallery: [],
+    gallery: [
+      {
+        src: "/assets/tpc-team-1.png",
+        alt: "TPC Blueprint team photos",
+        width: 1708,
+        height: 1335,
+      },
+    ],
     specialThanks:
       "A huge thank you to my design mentors at UW Blueprint - *Judy*, *Joslyn*, *Carmen*, *Shaahana*, and *Amanda* - for taking me under your wing and teaching me about what it means to work on a team with so many people, how to navigate challenges as a junior designer, and pushing me to do more iterations to see what ideas I can come up with. Appreciate you guys!",
     relatedWork: ["community-fridge", "jump-math"],
@@ -925,6 +1124,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "community-fridge",
     accentColor: "#852868",
+    calloutBg: "#FDF0FA",
     headerDark: true,
     pageTitle: "UW BLUEPRINT PRODUCT DESIGN NON PROFIT WORK FALL 2021",
     subtitle: "Defining and designing a donation scheduling process for the KW Community Fridge",
@@ -940,10 +1140,10 @@ export const caseStudies: CaseStudy[] = [
     ],
     timeline: "September - December 2021",
     team: [
-      { name: "Stacy Kwok", role: "Designer" },
-      { name: "Binalpreet Kalra", role: "Designer" },
-      { name: "Ainley Peña", role: "Product" },
-      { name: "Molly Xu", role: "Product" },
+      { name: "Stacy Kwok", role: "Designer", linkedIn: "https://www.linkedin.com/in/stacykwok-01" },
+      { name: "Binalpreet Kalra", role: "Designer", linkedIn: "https://www.linkedin.com/in/binalpreetkalra" },
+      { name: "Ainley Peña", role: "Product", linkedIn: "https://ca.linkedin.com/in/ainleypena" },
+      { name: "Molly Xu", role: "Product", linkedIn: "https://ca.linkedin.com/in/mollyxu4" },
       { name: "Hanlin Chen", role: "Developer" },
       { name: "Sheryar Suleyman", role: "Developer" },
     ],
@@ -951,21 +1151,66 @@ export const caseStudies: CaseStudy[] = [
     sections: [
       {
         heading: "Overview",
-        paragraphs: [
-          "The KWCF admin team consists of less than 10 individuals who manage a variety of operations activities, which primarily include scheduling donor drop offs and coordinating volunteer shifts. Currently, all donor drop-offs are managed by one admin who keeps track of everything in their email. This causes issues when the admin is absent, or when others need access to information.",
-          "Our team built a donation and volunteer scheduling platform for the KWCF, so that they have a centralized database of the following information: Which donors will be arriving, what they are bringing, and their donation times; Immediate understanding of times the Fridge is low on stock; When volunteers are required, and when volunteered have signed up for shifts. The duration of the project was scheduled to be 8 months, and I was assigned to this team for the first 4 months of the project. Due to this, most of my work focused on laying the groundwork for the project by scoping it, and creating the design system. I also created the first feature to be deployed on the product - the donor scheduling flow for food drop offs.",
+        subBlocks: [
+          {
+            callout: true,
+            heading: "THE KITCHENER WATERLOO COMMUNITY FRIDGE (KWCF)",
+            paragraphs: [
+              "A Kitchener-Waterloo based community fridge consisting of fresh, donated foods that anyone can take from for free. Designed to facilitate access to food and reduce food waste, Community Fridge KW is the first of its kind in this Region.",
+            ],
+          },
+          {
+            columns: true,
+            subBlocks: [
+              {
+                heading: "PROBLEM",
+                paragraphs: [
+                  "The KWCF admin team consists of less than 10 individuals who manage a variety of operations activities, which primarily include scheduling donor drop offs and coordinating volunteer shifts. Currently, all donor drop-offs are managed by one admin who keeps track of everything in their email. This causes issues when the admin is absent, or when others need access to information.",
+                ],
+              },
+              {
+                heading: "OUTCOME",
+                paragraphs: [
+                  "Our team built a donation and volunteer scheduling platform for the KWCF, so that they have a centralized database of the following information: Which donors will be arriving, what they are bringing, and their donation times; Immediate understanding of times the Fridge is low on stock; When volunteers are required, and when volunteered have signed up for shifts.",
+                ],
+              },
+            ],
+          },
+          {
+            callout: true,
+            paragraphs: [
+              "The duration of the project was scheduled to be 8 months, and I was assigned to this team for the first 4 months of the project. Due to this, most of my work focused on laying the groundwork for the project by scoping it, and creating the design system. I also created the first feature to be deployed on the product - the donor scheduling flow for food drop offs.",
+            ],
+          },
         ],
       },
       {
         heading: "Project scoping",
         paragraphs: [
-          "This section covers our discovery from conversations with the KWCF team, and volunteers. We were able to identify the key pain points and opportunities for each of our user groups, and create a user flow outlining how our solution would solve their problems. Since we were starting this project from scratch, we had to understand what the problem area was, who it was affecting, and how much of it we would be tackling. The goals of scoping were the following: Building a shared understanding of the problem. Drawing on any different viewpoints. Identifying & prioritizing challenges (with a focus on MVP). Expanding on the current vision.",
+          "Since we were starting this project from scratch, we had to understand what the problem area was, who it was affecting, and how much of it we would be tackling. The goals of scoping were the following:",
+        ],
+        listItems: [
+          "Building a shared understanding of the problem.",
+          "Drawing on any different viewpoints.",
+          "Identifying & prioritizing challenges (with a focus on MVP).",
+          "Expanding on the current vision.",
         ],
         subBlocks: [
           {
+            heading: "How do we figure out what to do?!",
+            paragraphs: [
+              "In our initial conversations with the KWCF team, we determined that there would be three main user groups we would be targeting to create a solution for: donors, volunteers, and the admin team.",
+            ],
+          },
+          {
             heading: "Admin",
             paragraphs: [
-              "We sat down with the KWCF team to gauge an understanding of their key problem areas in their everyday processes. After several conversations, this was narrowed down to the following: Non-centralized space for information management. Inability to identify gaps in donation schedule. No way to contact all the volunteers at once to notify them of changes quickly.",
+              "We sat down with the KWCF team to gauge an understanding of their key problem areas in their everyday processes. After several conversations, this was narrowed down to the following:",
+            ],
+            listItems: [
+              "Non-centralized space for information management.",
+              "Inability to identify gaps in donation schedule.",
+              "No way to contact all the volunteers at once to notify them of changes quickly.",
             ],
           },
           {
@@ -977,9 +1222,60 @@ export const caseStudies: CaseStudy[] = [
           {
             heading: "Donors",
             paragraphs: [
-              "While we were not able to directly speak with any donors at this part of the research due to a lack of comfort from the KWCF team, we gathered some insight from conversations with the Admin team instead and our personal research with family and friends who have donated in the past. Based on this, the assumed pain points for the donors were: Lack of ease for rescheduling and recurring donations. Multi-platform communication. Lead time in confirmation. We recognized that these challenges were assumptions that we had made based on secondary research, which needed to be validated upon testing of a MVP version of the product.",
+              "While we were not able to directly speak with any donors at this part of the research due to a lack of comfort from the KWCF team, we gathered some insight from conversations with the Admin team instead and our personal research with family and friends who have donated in the past. Based on this, the assumed pain points for the donors were:",
+            ],
+            listItems: [
+              "Lack of ease for rescheduling and recurring donations.",
+              "Multi-platform communication.",
+              "Lead time in confirmation.",
+            ],
+            subBlocks: [
+              {
+                paragraphs: [
+                  "We recognized that these challenges were assumptions that we had made based on secondary research, which needed to be validated upon testing of a MVP version of the product.",
+                ],
+              },
+            ],
+            images: [
+              { src: "/assets/65e3f3dff75f133236b89c1a_kf1-p-2600.png", alt: "Discovery board showing pain points, opportunities, and problem statements for donors, volunteers, and admin", caption: "Core pain points, areas of opportunity, and problem statement for each user group", width: 2600, height: 2610 },
             ],
           },
+          {
+            heading: "Understanding our users",
+            paragraphs: [
+              "To align our priorities for the MVP solution, we mapped out each user's current journey and identified where in this process a technology-based solution can be added. With this being an online and offline process, it was important for us to identify where problems could be solved with our software, versus where problems could be solved with solutions in the physical pipeline.",
+              "Based on this, we were able to create 'How Might We' statements to address the specific problem points. Instead of focusing on one issue right off the bat, we chose to dive into the problem space. This allowed us to create the following problem statements for each user group, encompassing their key concerns.",
+            ],
+            subBlocks: [
+              {
+                callout: true,
+                subBlocks: [
+                  {
+                    heading: "DONOR PROBLEM STATEMENT",
+                    paragraphs: ["How can I schedule and update donation times without waiting for confirmation from the admin team?"],
+                  },
+                  {
+                    heading: "VOLUNTEER PROBLEM STATEMENT",
+                    paragraphs: ["How can I communicate with both the donors and the admin team so I know when to arrive to the KWCF?"],
+                  },
+                  {
+                    heading: "ADMIN PROBLEM STATEMENT",
+                    paragraphs: ["How can I get an overview of all donors and volunteers to identify any gaps?"],
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What do we want to do?",
+        paragraphs: [
+          "In order to come to a path to take on how were going to approach the solution, we conducted a “Crazy 8’s” activity where we drew out the eight features we felt would be most useful, or most impactful. After doing this, we found that while the functionality of some of our features differed, they were foundationally rooted in the same concepts of: providing transparency, bridging the gap between physical problems and digital solutions, and allowing for quick communication between all parties involved.",
+          "We then created a new flow for our system for each user group and outlined how the various features we had would interact together.",
+        ],
+        images: [
+          { src: "/assets/65e3f467342fae21f3e2bc8e_kf2-p-2600.png", alt: "User flow diagrams for donors, volunteers, and admin", caption: "User flow of each group and how the different features needed to interact together", width: 2600, height: 604 },
         ],
       },
       {
@@ -994,7 +1290,15 @@ export const caseStudies: CaseStudy[] = [
           {
             heading: "Version One",
             paragraphs: [
-              "Since the KWCF already had some typography, colors, and branding elements, we used that as a starting point for our system. We drew inspiration from their colourful personality and brand of being welcoming to everyone. After implementing the colours into some of our low fidelity mocks, we realized that there was a large accessibility issue present since there were three different primary colours which when used together did not pass WCAG standards, and gave the product a very messy look. Since these colours were not related to each other, it was difficult for connections to be made between colours and to establish a sense of hierarchy in the actions and buttons.",
+              "Since the KWCF already had some typography, colors, and branding elements, we used that as a starting point for our system. We drew inspiration from their colourful personality and brand of being welcoming to everyone.",
+            ],
+            images: [
+              { src: "/assets/65e3f467200e9c39f9a56daf_kf3-p-2600.png", alt: "Version one KWCF mobile app screens showing the donation scheduling flow", caption: "Version one of our design system implemented in our designs", width: 2600, height: 1089 },
+            ],
+          },
+          {
+            paragraphs: [
+              "After implementing the colours into some of our low fidelity mocks, we realized that there was a large accessibility issue present since there were three different primary colours which when used together did not pass WCAG standards, and gave the product a very messy look. Since these colours were not related to each other, it was difficult for connections to be made between colours and to establish a sense of hierarchy in the actions and buttons.",
             ],
           },
           {
@@ -1002,55 +1306,91 @@ export const caseStudies: CaseStudy[] = [
             paragraphs: [
               "To fix this we chose to use pink as the primary theme in the system, with dark and light tones as well as grey, black, and white. This presented a more cohesive look, and allowed us to leverage darker colours as to denote important functions and lighter colours to show less urgent functions. By putting our design system into practice and iterating on it, we were able to identify faults which did not stand out to us when theoretically constructing the system.",
             ],
+            images: [
+              { src: "/assets/65e3f466c7732269dfa3dec2_kf4-p-2600.png", alt: "Version two KWCF mobile app screens with updated pink design system", caption: "Version two of our design system implemented in our designs", width: 2600, height: 1089 },
+            ],
           },
         ],
       },
       {
         heading: "Facilitating donations",
-        paragraphs: [
-          "This section covers my process in creating the donation scheduling feature. I discuss my process of creating a better understanding of the donor user group, and designing the navigation bar. The key feature that I focused on designing this term was the donor experience for scheduling. This was the first feature in our product roadmap, and so it was important that the preliminary designs were able to be completed within the first half of the term.",
-        ],
         subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "The key feature that I focused on designing this term was the donor experience for scheduling. This was the first feature in our product roadmap, and so it was important that the preliminary designs were able to be completed within the first half of the term.",
+            ],
+          },
           {
             heading: "Setting the ground work",
             paragraphs: [
-              "Before starting, I wanted a more holistic overview of the donor user base since they were the primary users of this feature. Since we were not able to conduct user interviews with the users, it was even more important that all the assumptions I was making when creating the scheduling feature for donors were clearly recorded and that each part of the feature related back to a specific need of the donors. I created a persona which went over the key needs of the user as well as their current solutions to identify what currently worked, and what didn't.",
+              "Before starting, I wanted a more holistic overview of the donor user base since they were the primary users of this feature. Since we were not able to conduct user interviews with the users, it was even more important that all the assumptions I was making when creating the scheduling feature for donors were clearly recorded and that each part of the feature related back to a specific need of the donors.",
+              "I created a persona which went over the key needs of the user as well as their current solutions to identify what currently worked, and what didn't.",
+            ],
+            images: [
+              { src: "/assets/65e3f464140209a7c216b109_kf5-p-2600.png", alt: "User persona for Donor Debbie showing demographics, platform, tasks, motivations, needs, and frustrations", caption: "User persona of a typical volunteer to inform the target pain points being addressed", width: 2600, height: 2714 },
             ],
           },
           {
             heading: "Understanding the market",
             paragraphs: [
-              "We looked at four competitor scheduling websites to determine their strengths, weaknesses, areas for inspiration, and features which we knew didn't work. Conducting a competitive analysis of the current market allowed us to better gauge what was currently being done well and what needed to be improved on. We found that most websites currently had good automation, view availability for a large group of people, and allowed for communication within the platform itself. Some of the key pain points we found were that some platforms did not allow you to edit your timeslot, while other platforms allowed you to edit everyone's time slot- both of which were not features we wanted to include. After doing this, I set the following as the flow of information to be collected: Date and time information, including frequency; Donation information; Summary. By having the information laid out in a more systematic way, it decreased the chance of donors feeling overwhelmed, and allowed for admin to view the information in a more approachable way. Breaking the complex tasks into smaller steps allows for the cognitive load to be decreased, and gave us the opportunity to gradually introduce the difference choices which needed to be made.",
+              "We looked at four competitor scheduling websites to determine their strengths, weaknesses, areas for inspiration, and features which we knew didn't work. Conducting a competitive analysis of the current market allowed us to better gauge what was currently being done well and what needed to be improved on.",
+              "We found that most websites currently had good automation, view availability for a large group of people, and allowed for communication within the platform itself. Some of the key pain points we found were that some platforms did not allow you to edit your timeslot, while other platforms allowed you to edit everyone's time slot- both of which were not features we wanted to include.",
+              "**I found that most platforms leveraged segregating the information by group, and by using visuals to reduce the information overload.**",
+              "After doing this, I set the following as the flow of information to be collected:",
             ],
-            images: [
-              { src: "/assets/65ecd23fceb36811f6a80533_62680ca5d632dc44f6ec38ec_Donation%20Information%20Desktop%20(1).png", alt: "Donation information scheduling form for KWCF donors", width: 1440, height: 482 },
-              { src: "/assets/65ecd23fe0e153f539020f8f_626712e3317d781622e73c4d_Scheduling%20-%2018%20(1).png", alt: "KWCF donor scheduling flow", width: 375, height: 421 },
+            listItems: [
+              "Date and time information, including frequency",
+              "Donation information",
+              "Summary",
+            ],
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/kf-market-flow.png", alt: "Flow diagram showing the item journey and status through the system", caption: "Flow of information through the system and where interactions were required", width: 1080, height: 367 },
+                ],
+              },
+              {
+                paragraphs: [
+                  "By having the information laid out in a more systematic way, it decreased the chance of donors feeling overwhelmed, and allowed for admin to view the information in a more approachable way. Breaking the complex tasks into smaller steps allows for the cognitive load to be decreased, and gave us the opportunity to gradually introduce the difference choices which needed to be made.",
+                ],
+              },
             ],
           },
         ],
       },
       {
         heading: "Designing the navigation bar",
+        paragraphs: [
+          "The first element of the page I tackled, and one of the most important parts of this feature was the navigation bar. Since the information was distributed into many sections, **the navigation bar was how the donors would be able to tell how far into the submission process they were,** and what information they needed to provide so they did not feel overwhelmed.",
+        ],
         subBlocks: [
           {
-            heading: "Version One",
             paragraphs: [
-              "In the first version of the navigation bar, I had a simple line which was filled in to indicate how much of the process was completed. While this solved the need to show donors how far into the process they were visually, there was no clear indicator on how many parts there were in total.",
+              "In the **first version** of the navigation bar, I had a simple line which was filled in to indicate how much of the process was completed. While this solved the need to show donors how far into the process they were visually, there was **no clear indicator on how many parts there were in total**.",
             ],
-          },
-          {
-            heading: "Version Two",
-            paragraphs: [
-              "To combat this problem. I created a version where there were circles as visual indicators with numbers in them to show how many parts were in the process in total, and which part the user was currently on. I also added in checkmarks and changed the colour of completed sections of the form to add a visual indicator to differentiate between completed sections, current sections, and sections left to complete. Doing this provided a holistic look at where the user was in a way which reflected patterns on other websites and did not overwhelm the user with too much information.",
-            ],
-          },
-          {
-            heading: "Desktop version",
-            paragraphs: [
-              "For the desktop version of the navigation bar I kept with the stylistic choices made in the mobile version, however instead of having the numbers present as indicators I changed it to include the title of each page since I had more room. This allowed for more information to be given to the user given the lack of space constraints present in this viewport.",
-            ],
+            imageCentered: true,
             images: [
-              { src: "/assets/65ecd23f3af4c369d4f75d70_626716bf4b5a92485fb98e14_Volunteer%20Information-2%20(1).png", alt: "KWCF volunteer information desktop view", width: 375, height: 421 },
+              { src: "/assets/65ecd23fe0e153f539020f8f_626712e3317d781622e73c4d_Scheduling%20-%2018%20(1).png", alt: "Version one of the KWCF navigation bar showing a simple line progress indicator", caption: "Version one of the navigation bar", width: 375, height: 421 },
+            ],
+          },
+          {
+            paragraphs: [
+              "To combat this problem. I created a version where there were circles as visual indicators with numbers in them to show how many parts were in the process in total, and which part the user was currently on.",
+              "I also added in checkmarks and changed the colour of completed sections of the form to add a visual indicator to differentiate between completed sections, current sections, and sections left to complete. Doing this provided a **holistic look at where the user was** in a way which reflected patterns on other websites and did not overwhelm the user with too much information.",
+            ],
+            imageCentered: true,
+            images: [
+              { src: "/assets/65ecd23f3af4c369d4f75d70_626716bf4b5a92485fb98e14_Volunteer%20Information-2%20(1).png", alt: "Version two of the KWCF navigation bar showing circle progress indicators with checkmarks", caption: "Version two of the navigation bar", width: 375, height: 421 },
+            ],
+          },
+          {
+            paragraphs: [
+              "For the desktop version of the navigation bar I kept with the stylistic choices made in the mobile version, however instead of having the numbers present as indicators I changed it to include the title of each page since I had more room. This allowed for more information to be given to the user given the **lack of space constraints present in this viewport**.",
+            ],
+            imageCentered: true,
+            images: [
+              { src: "/assets/65ecd23fceb36811f6a80533_62680ca5d632dc44f6ec38ec_Donation%20Information%20Desktop%20(1).png", alt: "Desktop version of the KWCF navigation bar showing step labels", caption: "Desktop version of the navigation bar", width: 1440, height: 482 },
             ],
           },
         ],
@@ -1059,13 +1399,13 @@ export const caseStudies: CaseStudy[] = [
         heading: "Key takeaways",
         subBlocks: [
           {
-            heading: "Scoping and strategy",
+            heading: "1. Scoping and strategy",
             paragraphs: [
               "This project was my first time taking part in the scoping and discovery process. I was able to understand how to dive into the root of a problem, and then break it down systematically to tackle it in different phases. I learnt how to strategize product features, and how it plays into the broader roadmap.",
             ],
           },
           {
-            heading: "Creating an iterative design system",
+            heading: "2. Creating an iterative design system",
             paragraphs: [
               "This was a really interesting experience for me! While I had the opportunity to interact with large design systems before, this was the first time I was tasked with creating one. I learnt that just like designing screens, it's important to have an iterative design system and make sure that the system you are creating makes sense for the final product.",
             ],
@@ -1077,7 +1417,9 @@ export const caseStudies: CaseStudy[] = [
       {
         src: "/assets/65ecd3eab95a73171e743003_Frame%2033986.png",
         alt: "KWCF Blueprint team photo collage",
-        caption: "The KWCF Blueprint team!",
+        caption: "L-R: Designers get bingsu, KWCF team social, designers catchup session x 2!",
+        width: 1826,
+        height: 497,
       },
     ],
     specialThanks:
@@ -1147,7 +1489,9 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: "/assets/65ee2af04e63c78ded5d4f0c_Frame%2033993-p-2600.png",
                 alt: "Jump Math admin management database view showing admin table and Add Admin modal",
-                caption: "Admins can manage teachers and admins through a searchable database, and add new users via the Add Admin modal",
+                caption: "The main database view of admin and teachers, as well as the modal to add a new admin",
+                width: 2600,
+                height: 871,
               },
             ],
           },
@@ -1161,17 +1505,17 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: "/assets/65ee315f474caed9e50057e0_Desktop%20-%2083.png",
                 alt: "Jump Math assessment creation editor showing question and response type components",
-                caption: "Teachers can build assessments using question, text, and image components with multiple response type options",
+                caption: "Onboarding flow for a first-time assessment creator showing how a question and text block looks, as well as the reorder and delete functions",
               },
               {
                 src: "/assets/65ee316175f511dd884b4987_Desktop%20-%2082.png",
                 alt: "Jump Math assessment creation image upload interface",
-                caption: "Images can be uploaded directly into question content to support visual problem types",
+                caption: "Image uploading",
               },
               {
                 src: "/assets/65ee315f328404b87b7ecb0b_Desktop%20-%2032.png",
                 alt: "Jump Math multiple choice question creation modal",
-                caption: "Creating a multiple choice question — admins define answer options and mark the correct answer",
+                caption: "Multiple choice question creation modal",
               },
               {
                 src: "/assets/65ee22944a77785f4db889c2_Apple%20Macbook%20Pro%2016_%20Silver-p-1600.png",
@@ -1186,7 +1530,7 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: "/assets/ass-preview-jm.png",
                 alt: "Jump Math student assessment preview showing a Grade 5 Ontario Math assessment",
-                caption: "Students complete assessments directly in the platform — all question types render in a clean, accessible format",
+                caption: "The preview screen of how an assessment would look for the student in order to allow the admin to validate accuracy",
               },
             ],
           },
@@ -1226,6 +1570,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "dr-pill",
     accentColor: "#BFE7E7",
+    calloutBg: "#BFE7E7",
     pageTitle: "MSCI 343 CLASS PROJECT FALL 2023",
     subtitle: "Improving medical intake practices for the elderly",
     skills: ["Physical prototype design", "User flows"],
@@ -1243,20 +1588,34 @@ export const caseStudies: CaseStudy[] = [
     sections: [
       {
         heading: "Overview",
-        paragraphs: [
-          "MSCI 343 (Human-Centered Design) focused on interaction design, the design of interactive products to support the way people communicate and interact in their everyday and working lives. For our term project my team chose to explore how physical and digital products work together by creating a prototype of a pill box and an accompanying mobile app.",
-        ],
         subBlocks: [
           {
-            heading: "Problem",
+            callout: true,
+            heading: "MSCI 343 TERM PROJECT",
             paragraphs: [
-              "With 69% of American adults aged 40-79 taking 1 or more prescriptions, and 39% of adults forgetting to take their medications, we looked to solving the problem of the lack of medical adherence.",
+              "MSCI 343 (Human-Centered Design) focused on interaction design, the design of interactive products to support the way people communicate and interact in their everyday and working lives. For our term project my team chose to **explore how physical and digital products work together** by creating a prototype of a pill box and an accompanying mobile app.",
             ],
           },
           {
-            heading: "Outcome",
-            paragraphs: [
-              "We combined a physical pill box which dispensed medicines with mobile app to track when refills were needed, automatically send alerts when medicines were missed, and alert emergency contacts if needed.",
+            columns: true,
+            subBlocks: [
+              {
+                heading: "Problem",
+                paragraphs: [
+                  "With 69% of American adults aged 40-79 taking 1 or more prescriptions, and 39% of adults forgetting to take their medications, we looked to solving the problem of the lack of medical adherence.",
+                ],
+              },
+              {
+                heading: "Outcome",
+                paragraphs: [
+                  "We combined a physical pill box which dispensed medicines with mobile app to track when refills were needed, automatically send alerts when medicines were missed, and alert emergency contacts if needed.",
+                ],
+              },
+            ],
+          },
+          {
+            images: [
+              { src: "/assets/65ee42a7c7531e8168e2f282_pill6%201.png", alt: "Building the Dr. Pill physical prototype", caption: "Building our physical prototype" },
             ],
           },
         ],
@@ -1269,8 +1628,20 @@ export const caseStudies: CaseStudy[] = [
         subBlocks: [
           {
             heading: "User flows",
-            paragraphs: [
-              "We created user flows of the setup process of the box, how it would ideally behave on a given day, the unhappy path, and various edge cases. It was very important that this product could very easily be integrated within the existing processes that a person would have in order to not inconvenience them and increase initial uptake. Two interesting edge cases we considered were that some medications had to be stored in cold temperatures, and people were often not at home all day and needed to be able to carry the required medications with them. We used the user flows as a summary of pain points we needed to address, and referred back to them when designing our solution space.",
+            subBlocks: [
+              {
+                paragraphs: [
+                  "We created user flows of the setup process of the box, how it would ideally behave on a given day, the unhappy path, and various edge cases. It was very important that this product could very easily be integrated within the existing processes that a person would have in order to not inconvenience them and increase initial uptake. Two interesting edge cases we considered were that some medications had to be stored in cold temperatures, and people were often not at home all day and needed to be able to carry the required medications with them.",
+                ],
+                images: [
+                  { src: "/assets/initial-user-flow.png", alt: "Initial user flow diagram showing setup, daily process, unhappy path, and edge cases", caption: "Initial user flow" },
+                ],
+              },
+              {
+                paragraphs: [
+                  "We used the user flows as a summary of pain points we needed to address, and referred back to them when designing our solution space.",
+                ],
+              },
             ],
           },
         ],
@@ -1300,6 +1671,13 @@ export const caseStudies: CaseStudy[] = [
                   "We included the above features in the box itself since these were the core functionalities of the box; even without the complementary mobile application, patients should be able to get the full benefit of the pillbox and ensure that they are adhering to their prescribed medication intake schedule.",
                 ],
               },
+              {
+                images: [
+                  { src: "/assets/box-side.png", alt: "Final physical prototype of the pillbox — side view" },
+                  { src: "/assets/box-top.png", alt: "Final physical prototype of the pillbox — top view" },
+                ],
+                blockCaption: "Final physical prototype of the pillbox (side and top)",
+              },
             ],
           },
           {
@@ -1310,17 +1688,19 @@ export const caseStudies: CaseStudy[] = [
             subBlocks: [
               {
                 heading: "Onboarding",
+                imageFloat: true,
                 paragraphs: [
                   "In the onboarding, after creating a profile we connected the physical box to the app through a QR code in order to easily facilitate the connection.",
                   "The primary user was also invited to connect caretaker to their account, who would then get sent a unique code they could enter on their app to connect to the primary user.",
                 ],
                 images: [
-                  { src: "/assets/65ee37fcf9067f2f20c2bf61_pill1.png", alt: "Dr. Pill app onboarding screen one" },
-                  { src: "/assets/65ee60d5428799557fab61ba_iPhone%2014%20%26%2015%20Pro%20Max%20-%2012.png", alt: "Dr. Pill app onboarding QR code connection screen" },
+                  { src: "/assets/next-1.png", alt: "Dr. Pill app onboarding QR code scan step" },
+                  { src: "/assets/next-2.png", alt: "Dr. Pill app onboarding caretaker connection step" },
                 ],
               },
               {
                 heading: "Notifications",
+                imageFloat: true,
                 paragraphs: [
                   "Notifications can be sent to both the patient and the caretaker. These can be about the status of medication intake, the pillbox, or emergency alerts.",
                 ],
@@ -1331,6 +1711,7 @@ export const caseStudies: CaseStudy[] = [
               },
               {
                 heading: "Home screen",
+                imageFloat: true,
                 paragraphs: [
                   "Both caretakers and patients are able to tell how many medications they have taken, how many are remaining, when they need to be taken, prerequisites and stock remaining reminders. This is present in order to provide a holistic view right off the bat of their intake health.",
                 ],
@@ -1341,15 +1722,13 @@ export const caseStudies: CaseStudy[] = [
               },
               {
                 heading: "Status monitoring",
+                imageFloat: true,
                 paragraphs: [
                   "In order to have both a history and forecast of medication intake, it is possible to see the upcoming schedule for a given date as well as taken and missed medicines for a specific day.",
                 ],
                 images: [
                   { src: "/assets/65ee65b5a4a3293c33fba6c9_Schedule2.png", alt: "Dr. Pill schedule and status monitoring screen" },
                   { src: "/assets/65ee65b6a6602ea7e7a6b9d5_Medicine%20-%20regular.png", alt: "Dr. Pill medication tracking screen" },
-                  { src: "/assets/65ee57f5e679f7ec3c9654b6_pill3%201.png", alt: "Dr. Pill app screen three" },
-                  { src: "/assets/65ee57888b7e9b7aa4e41e90_pill4%201.png", alt: "Dr. Pill app screen four" },
-                  { src: "/assets/65ee42280a440ab8f8d1c7b5_pill5.png", alt: "Dr. Pill app screen five" },
                 ],
               },
             ],
@@ -1393,8 +1772,8 @@ export const caseStudies: CaseStudy[] = [
     results: ["WLU Design for Change Finalist 2021"],
     timeline: "March 2021",
     team: [
-      { name: "Yi Nan Zhang", role: "Designer" },
-      { name: "Janice Chen", role: "Designer" },
+      { name: "Yi Nan Zhang", role: "Designer", linkedIn: "https://www.linkedin.com/in/yinanzhang1/" },
+      { name: "Janice Chen", role: "Designer", linkedIn: "https://www.linkedin.com/in/janice-chen/" },
     ],
     isNDA: false,
     sections: [
@@ -1403,6 +1782,7 @@ export const caseStudies: CaseStudy[] = [
         paragraphs: [
           "This project was done as part of the Wilfrid Laurier Design for Change designathon, where our team was one of the finalists!",
         ],
+        columns: true,
         subBlocks: [
           {
             heading: "Problem",
@@ -1422,19 +1802,41 @@ export const caseStudies: CaseStudy[] = [
         heading: "Discovering the problem",
         subBlocks: [
           {
-            heading: "USER SURVEYS",
+            heading: "User surveys",
             paragraphs: [
               "In order to get an understanding of the general public's knowledge of upcycling and gauge their enthusiasm to start learning, we created and distributed a survey which collected basic demographic information, current familiarity, and willingness to start upcycling if they learnt more about the process.",
               "Collecting demographic information allowed us to understand what parts of the population we were getting input from, and who was being excluded so that we could make more informed decisions for future iterations.",
-              "This data informed us that we would have to include an educational component during both the onboarding and throughout the application experience as well in order to continuously provide new knowledge on upcycling habits.",
-              "Since majority of our respondents were in the age group of 18-24, we decided to gear our design and user interface to be more modern, and using topical design themes.",
+            ],
+            subBlocks: [
+              {
+                imageCentered: true,
+                images: [
+                  { src: "/assets/65ed6c434891515fa158e426_1_Rd39pt7ZBOuMjkYyB3CClQ.png", alt: "LeafUp user survey key insights", width: 700, height: 393 },
+                ],
+              },
+              {
+                columns: true,
+                subBlocks: [
+                  {
+                    paragraphs: [
+                      "This data informed us that we would have to include an educational component during both the onboarding and throughout the application experience as well in order to continuously provide new knowledge on upcycling habits.",
+                    ],
+                  },
+                  {
+                    paragraphs: [
+                      "Since majority of our respondents were in the age group of 18-24, we decided to gear our design and user interface to be more modern, and using topical design themes.",
+                    ],
+                  },
+                ],
+              },
             ],
           },
           {
-            heading: "USER INTERVIEWS",
+            heading: "User interviews",
             paragraphs: [
               "To get a deeper understanding of peoples main motivations and frustrations in the current upcycling process, we conducted user interviews with 7 individuals, who fell under three main categories: undergraduate student, teenager, and adult. Based on the interviews, we came to the following conclusions:",
             ],
+            columns: true,
             subBlocks: [
               {
                 paragraphs: ["Biggest obstacles:"],
@@ -1460,12 +1862,12 @@ export const caseStudies: CaseStudy[] = [
         heading: "Who are the users?",
         subBlocks: [
           {
-            heading: "USER PERSONA",
+            heading: "User persona",
             paragraphs: [
               "In order to summarize all the data we found from our user interviews and surveys, we created a user persona which describes the main user base we were targeting the application to be for. Based on this, we created the features listed below.",
             ],
             images: [
-              { src: "/assets/65ed6b7c1d2d4ecefd5d9264_Group%252014-p-2000.png", alt: "Leafup user persona overview" },
+              { src: "/assets/65ed6c49c836e1218abbb7bd_Group%201425.jpg", alt: "Leafup user persona — Emily Stevens", width: 1712, height: 737 },
             ],
             listItems: [
               "Inspiration page for users to view others creations, as well as find instructions to create similar products",
@@ -1475,7 +1877,7 @@ export const caseStudies: CaseStudy[] = [
             ],
           },
           {
-            heading: "JOURNEY MAPPING",
+            heading: "Journey mapping",
             paragraphs: [
               "To ensure that the features we ideated and journey we created actually made a noticeably positive impact on the users' journeys, we mapped out a user journey of purchasing a new item to its end of usability, and compared the process with and without the application.",
               "We found that while there was still a dip in user emotion when the usability of a product ended, instead of continuing that dip downwards, the new application allowed for the feeling to be reversed. Since the user now had a new challenge to tackle, and was able to both be educated and take part in friendly competition, they felt better about their impact on the world compared to if they had simply thrown out their product.",
@@ -1490,30 +1892,34 @@ export const caseStudies: CaseStudy[] = [
         heading: "Bringing it to life!",
         subBlocks: [
           {
-            heading: "WIREFRAMES",
+            heading: "Wireframes",
+            imageFloat: true,
             paragraphs: [
               "Based on our user research, we created wireframes for each of the main features we planned on including. After deciding the finer points of what each of the features consisted of, we drew out multiple layout options for each of them in order to visualize how a user would navigate through it.",
               "Doing this helped us get an idea of which features provided the most benefits to the user and contributed to the user journey. By exploring various layout options in each of the sections, we found common UX principles which could be applied to make the features as easy to access as possible.",
             ],
             images: [
-              { src: "/assets/65ed6c434891515fa158e426_1_Rd39pt7ZBOuMjkYyB3CClQ.png", alt: "Leafup wireframe layouts for core features" },
-              { src: "/assets/65ed6c4e1d2d4ecefd5e1cda_1_2JhoPQuhGWqAEr4gDuc8QQ.png", alt: "Leafup wireframe exploration screen two" },
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1cdd_1_Gp4kiSS_EeOv0xcSl5GEjw.png", alt: "Leafup wireframe layouts for core features", width: 700, height: 442 },
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1ce0_1_1sh4tPBZIVx2YAH966WO4Q.png", alt: "Leafup wireframe exploration", width: 1577, height: 1080 },
             ],
           },
           {
-            heading: "STYLE GUIDE",
+            heading: "Style guide",
             paragraphs: [
               "Since this product was targeted at an extremely large audience, it was important to have an inclusive and accessible design. This was done by ensuring that our colour use met the WCAG standards, and that all the icons we used had some form of text accompanying it so as to avoid assumptions for a diverse audience.",
             ],
+            images: [
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1ce5_1_euoSOxgxlXTSEAPNXM9BGw.png", alt: "LeafUp accessible colour combinations", width: 1454, height: 995 },
+            ],
           },
           {
-            heading: "MEDIUM FIDELITY MOCKUPS",
+            heading: "Medium fidelity mockups",
+            imageCentered: true,
             paragraphs: [
               "Based on our initial wireframes, we created mid-fi prototypes on Figma. Throughout this process, we focused on the most important features we wanted to test, so that we could then get feedback on what to improve for future iterations.",
             ],
             images: [
-              { src: "/assets/65ed6c4e1d2d4ecefd5e1cdd_1_Gp4kiSS_EeOv0xcSl5GEjw.png", alt: "Leafup medium fidelity mockup one" },
-              { src: "/assets/65ed6c4e1d2d4ecefd5e1ce0_1_1sh4tPBZIVx2YAH966WO4Q.png", alt: "Leafup medium fidelity mockup two" },
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1cda_1_2JhoPQuhGWqAEr4gDuc8QQ.png", alt: "Leafup medium fidelity mockups overview", width: 700, height: 393 },
             ],
           },
         ],
@@ -1522,18 +1928,22 @@ export const caseStudies: CaseStudy[] = [
         heading: "Will it meet the test?",
         subBlocks: [
           {
-            heading: "USER TESTING",
-            paragraphs: [
-              "In order to get an unbiased response to the application, we used non-leading questions such as the following:",
-            ],
-            listItems: [
-              "What is the first task you would do?",
-              "How do you find the information on the page?",
-              "What is your thought process when seeing this screen?",
-              "What do you expect to happen based on your actions?",
-              "What do you like/dislike the most?",
-            ],
+            heading: "User testing",
+            columns: true,
             subBlocks: [
+              {
+                paragraphs: [
+                  "In order to get an unbiased response to the application, we used non-leading questions such as the following:",
+                ],
+                listOrdered: true,
+                listItems: [
+                  "What is the first task you would do?",
+                  "How do you find the information on the page?",
+                  "What is your thought process when seeing this screen?",
+                  "What do you expect to happen based on your actions?",
+                  "What do you like/dislike the most?",
+                ],
+              },
               {
                 paragraphs: ["Based on our user testing, we made the following changes:"],
                 listItems: [
@@ -1544,47 +1954,68 @@ export const caseStudies: CaseStudy[] = [
                 ],
               },
             ],
+            images: [
+              { src: "/assets/65ed6c4b1d59ddbdaad440fc_Group%201424.png", alt: "LeafUp before and after user testing comparison", width: 1726, height: 696 },
+            ],
           },
           {
-            heading: "ONBOARDING",
+            heading: "Onboarding",
+            imageFloat: true,
             paragraphs: [
               "Through a comprehensive onboarding, users are both able to understand the product and also set up their personal preferences to allow for customized recommendations to populate.",
             ],
+            images: [
+              { src: "/assets/65ed6c581e5bfcd07e55b100_profilev2.gif", alt: "LeafUp onboarding flow", width: 831, height: 777 },
+            ],
           },
           {
-            heading: "UPLOADING",
+            heading: "Uploading",
+            imageFloatReverse: true,
             paragraphs: [
               "One of the main features of the application is to easily allow users to upload their upcycled creation as a post for the global community to see. This allows them to get inspired by millions of people and their creations from across the world!",
             ],
+            images: [
+              { src: "/assets/65ed6c581e5bfcd07e55b0fa_4.gif", alt: "LeafUp upload and home screen flow", width: 831, height: 861 },
+            ],
           },
           {
-            heading: "HOME SCREEN",
+            heading: "Home screen",
+            imageFloat: true,
             paragraphs: [
               "Users can read the fact of the day for informative environmental news, and view their current standing.",
             ],
+            images: [
+              { src: "/assets/65ed6c581e5bfcd07e55b0f8_profilev4.gif", alt: "LeafUp home screen", width: 831, height: 730 },
+            ],
           },
           {
-            heading: "INSPIRATION",
+            heading: "Inspiration",
+            imageFloatReverse: true,
             paragraphs: [
               "Users can follow quick blogs or videos for an easy tutorial on hundreds of creations.",
             ],
-          },
-          {
-            heading: "LEADERBOARD",
-            paragraphs: [
-              "They can also collect leaf points to compete with their friends, and check their standings on the leaderboard.",
+            images: [
+              { src: "/assets/65ed6c581e5bfcd07e55b0fe_6.gif", alt: "LeafUp inspiration screen", width: 831, height: 861 },
             ],
           },
           {
-            heading: "PROFILE",
+            heading: "Leaderboard",
+            imageFloat: true,
+            paragraphs: [
+              "They can also collect leaf points to compete with their friends, and check their standings on the leaderboard.",
+            ],
+            images: [
+              { src: "/assets/65ed6c581e5bfcd07e55b0f6_profilev5.gif", alt: "LeafUp leaderboard screen", width: 831, height: 730 },
+            ],
+          },
+          {
+            heading: "Profile",
+            imageFloatReverse: true,
             paragraphs: [
               "Users can admire their previous creations and collections, as well as view, share, and save their impact on the environment.",
             ],
             images: [
-              { src: "/assets/65ed6c49c836e1218abbb7bd_Group%201425.jpg", alt: "Leafup final profile screen mockup" },
-              { src: "/assets/65ed6c4b1d59ddbdaad440fc_Group%201424.png", alt: "Leafup final app screens collection" },
-              { src: "/assets/65ed6c581e5bfcd07e55b0f6_profilev5.gif", alt: "Leafup profile page interaction" },
-              { src: "/assets/65ed6c581e5bfcd07e55b0fa_4.gif", alt: "Leafup create post flow" },
+              { src: "/assets/65ed6c581e5bfcd07e55b0fc_profilev6.gif", alt: "LeafUp profile page interaction", width: 831, height: 730 },
             ],
           },
         ],
@@ -1619,6 +2050,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "olt",
     accentColor: "#D5F0D4",
+    calloutBg: "#D5F0D4",
     pageTitle: "ONTARIO DIGITAL SERVICE PRODUCT DESIGN INTERNSHIP SUMMER 2021",
     subtitle: "Redesigning the Ontario Land Tribunal's website",
     skills: [
@@ -1649,7 +2081,13 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Problem",
         paragraphs: [
-          "In order to design a new website for the Ontario Land Tribunal, my team and I were brought in to conduct discovery work to determine user pain points, as well as make recommendations on what could be improved for the new site. The Ontario Land Tribunal website encounters about 3000 new users a month, but is found to be vastly confusing due to recent legislative changes and a lack of tested information architecture.",
+          "In order to design a new website for the Ontario Land Tribunal, my team and I were brought in to conduct discovery work to determine user pain points, as well as make recommendations on what could be improved for the new site.",
+          "The Ontario Land Tribunal website encounters about 3000 new users a month, but is found to be vastly confusing due to recent legislative changes and a lack of tested information architecture.",
+        ],
+        imagesMaxWidth: 720,
+        images: [
+          { src: "/assets/olt2.png", alt: "Existing OLT website design showing the E-Calendar page with dense navigation", caption: "Existing design", width: 1080, height: 1448 },
+          { src: "/assets/olt3.png", alt: "New OLT website design showing a redesigned Calendar page with cleaner layout", caption: "New design", width: 1080, height: 1448 },
         ],
       },
       {
@@ -1657,27 +2095,60 @@ export const caseStudies: CaseStudy[] = [
         subBlocks: [
           {
             heading: "A LITTLE BIT ABOUT GOVERNMENT",
+            imageFloat: true,
+            images: [
+              { src: "/assets/ab-gov-olt.png", alt: "Diagram showing LPAT, ERO, BON, CRB, and MLT merging into the Ontario Land Tribunal", width: 500, height: 499 },
+            ],
             paragraphs: [
               "The reason this project was started was because the Local Planning Appeal Tribunal (LPAT), Environmental Review Tribunal (ERO), Board of Negotiation (BON), Conservation Review Board (CRB), and the Mining and Lands Tribunal (MLT) were merged into a single entity called the Ontario Land Tribunal (OLT). Due to this, the OLT put together a quickly constructed website which is loaded with too much information. As a part of this project we were working with the Ontario Land Tribunals Business and Communication Team under the Ministry of the Attorney General to redesign their current website.",
+            ],
+            subBlocks: [
+              {
+                paragraphs: [
+                  "Redesigning the site allowed us to examine and iterate on **both OLT's online and offline processes**. The website is a medium of communication for information such as case status and hearing dates. Due to this, it was important to ensure that any bottlenecks in the process of uploading the information that could cause a delay in providing it to the end users were either resolved or clearly communicated.",
+                ],
+              },
             ],
           },
           {
             heading: "WHAT IS HAPPENING RIGHT NOW",
             paragraphs: [
-              "We laid out the current site flows that users were using to best understand the problem space we would be tackling, as well as the users we would be talking to. We started off the project by setting out expectations, scoping out what needed to be done, and discussing what status the current website was at. During this process, we identified what changes had been made based on the amalgamation and understood what the OLT team assumed to be the main goal of the website.",
-              "We also identified the key user groups based on the analytics the OLT team currently had.",
-              "In order to better understand the functionalities of the current website, we went mapped out the three main flows users were going through (below).",
+              "We laid out the current site flows that users were using to best understand the problem space we would be tackling, as well as the users we would be talking to",
             ],
-            images: [
-              { src: "/assets/65ed718bdb726d79da2ac68b_OLT-vm-full.jpg", alt: "Current OLT user flows: filing an appeal, attending a hearing, and checking case status", caption: "Three processes illustrated: filing an appeal, attending a hearing, and checking case status." },
+            subBlocks: [
+              {
+                imageFloat: true,
+                paragraphs: [
+                  "We started off the project by setting out expectations, scoping out what needed to be done, and discussing what status the current website was at. During this process, we identified what changes had been made based on the amalgamation and understood what the OLT team assumed to be the main goal of the website.",
+                  "We also identified the key user groups based on the analytics the OLT team currently had.",
+                  "In order to better understand the functionalities of the current website, we went mapped out the three main flows users were going through (below).",
+                ],
+                images: [
+                  { src: "/assets/now1-olt.png", alt: "25% of users used the planning page", width: 500, height: 660 },
+                  { src: "/assets/now2-olt.png", alt: "3,255 users in the last month", width: 500, height: 660 },
+                  { src: "/assets/now3-olt.png", alt: "87% desktop users", width: 500, height: 594 },
+                  { src: "/assets/now4-olt.png", alt: "22.5% of users used forms or e-status", width: 500, height: 660 },
+                ],
+              },
+              {
+                images: [
+                  { src: "/assets/65ed718bdb726d79da2ac68b_OLT-vm-full.jpg", alt: "Current OLT user flows: filing an appeal, attending a hearing, and checking case status", caption: "Current user flow of the website" },
+                ],
+              },
+              {
+                paragraphs: [
+                  "Based on this we were able to get a clearer understanding of who would be using the website, and the key areas of the website that were often accessed.",
+                ],
+              },
             ],
           },
         ],
       },
       {
-        heading: "PROJECT CONSTRAINT",
+        heading: "Project constraint",
         paragraphs: [
-          "After coming to a preliminary understanding of the project scope, we decided to conduct user research sessions with lawyers, planning professionals, municipal workers, and homeowners. However, the OLT team mentioned that they were against compensation due to a possibility of being seen as partial in a case outcome.",
+          "After coming to a preliminary understanding of the project scope, we decided to conduct user research sessions with lawyers, planning professionals, municipal workers, and homeowners.",
+          "However, the OLT team mentioned that they were **against compensation** due to a possibility of being seen as partial in a case outcome.",
           "While we understood where they were coming from, it was imperative for us to compensate users, especially those from the general public in order to get a diverse range of participants. After spending various meeting sessions discussing the importance of inclusivity and accessibility within our research and communicating this to the Ministry of the Attorney General, we were able to set out very clear guidelines on which participant types would and would not receive compensation.",
         ],
       },
@@ -1710,11 +2181,20 @@ export const caseStudies: CaseStudy[] = [
         heading: "Identifying the problem statement",
         paragraphs: [
           "Based off of this we identified the key problem statement to be:",
-          "The current Ontario Land Tribunal's website is not meeting user needs, which has resulted in increased workflow time, inefficient use of resources, and users feeling an overall lack of care from the Tribunal.",
-          "Our goal as a team was to:",
-          "Create a one-stop shop where users would be able to easily find access and edit the information they needed, and feel as though they were being supported throughout the entire process.",
         ],
         subBlocks: [
+          {
+            callout: true,
+            paragraphs: [
+              "The current Ontario Land Tribunal's website is not meeting user needs, which has resulted in increased workflow time, inefficient use of resources, and users feeling an overall lack of care from the Tribunal.",
+            ],
+          },
+          {
+            paragraphs: [
+              "Our goal as a team was to:",
+              "Create a one-stop shop where users would be able to easily find access and edit the information they needed, and feel as though they were being supported throughout the entire process.",
+            ],
+          },
           {
             heading: "EMPATHY MAPPING",
             paragraphs: [
@@ -1740,85 +2220,175 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         heading: "What we found and what it meant",
+        imageCentered: true,
+        images: [
+          { src: "/assets/found-means-olt.png", alt: "Illustration of a person organizing website content cards", width: 280, height: 216 },
+        ],
         paragraphs: [
           "Our recommendations were broken down into nine categories based on the various parts of the website, but focused on the overall information architecture, E-Services (Calendar, Status, Decisions), content reframing, improving accessibility, and embedding changes in the offline process.",
         ],
         subBlocks: [
           {
-            heading: "ASSUMPTIONS",
-            paragraphs: [
-              "An assumption we made in our recommendations was that users would know what tribunal their case was filed under, and some basic information to identify their individual case (appellant name, defendant name, location, etc.). We also assumed that the information presented on the website would be timely, and up-to-date from all of the municipal and provincial offices involved.",
+            columns: true,
+            subBlocks: [
+              {
+                heading: "ASSUMPTIONS",
+                paragraphs: [
+                  "An assumption we made in our recommendations was that users would know what tribunal their case was filed under, and some basic information to identify their individual case (appellant name, defendant name, location, etc.). We also assumed that the information presented on the website would be timely, and up-to-date from all of the municipal and provincial offices involved.",
+                ],
+              },
+              {
+                heading: "CONSTRAINTS",
+                paragraphs: [
+                  "A constraint that we faced was that the large amount of information posted on the website (various versions of laws, forms, etc.) cannot be saved on the database. Due to this, it became important to clearly identify when external links would be leading the user to a different page and what actions could be completed on the next page.",
+                ],
+              },
             ],
           },
           {
-            heading: "CONSTRAINTS",
             paragraphs: [
-              "A constraint that we faced was that the large amount of information posted on the website (various versions of laws, forms, etc.) cannot be saved on the database. Due to this, it became important to clearly identify when external links would be leading the user to a different page and what actions could be completed on the next page.",
+              "Here is a link to the full list of recommendations.",
             ],
           },
           {
-            heading: "KEY FINDING 1",
+            heading: "Key Finding 1",
             paragraphs: [
               "Users have difficulty locating their case due to the large number of open and closed cases present, with very limited searching capacities.",
-              "Recommendations: Allow for increased searching options beyond just the case file number; Add a filtering functionality for year and tribunal type; Reorder cases to show open cases first; Allow users to sign up to receive email notifications for updates on a case; Improve the municipality selection option with a type-ahead search; Change file naming and description conventions to make them more descriptive following industry standards.",
             ],
-            images: [
-              { src: "/assets/65e3f3dff75f133236b89c1a_kf1-p-2600.png", alt: "OLT key finding 1: case search and filtering redesign recommendations" },
-              { src: "/assets/65ed71ab34196b9c90b56d30_olt-q1-1.png", alt: "OLT e-services case status redesign screen one" },
-              { src: "/assets/65ed71ab34196b9c90b56d35_olt-q1-2.png", alt: "OLT e-services case status redesign screen two" },
-              { src: "/assets/65ed71ab34196b9c90b56d32_olt-q1-3.png", alt: "OLT e-services case status redesign screen three" },
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65ed71ab34196b9c90b56d32_olt-q1-3.png", alt: "User quote: 'This is the most horrendous, I would only use it if I'm really desperate.'", width: 525, height: 146 },
+                  { src: "/assets/65ed71ab34196b9c90b56d35_olt-q1-2.png", alt: "User quote: 'It would be nice to be able to search on a breadth of topics.'", width: 507, height: 154 },
+                  { src: "/assets/65ed71ab34196b9c90b56d30_olt-q1-1.png", alt: "User icon illustration", width: 232, height: 262 },
+                ],
+              },
+              {
+                heading: "RECOMMENDATIONS FOR CASE SEARCH",
+                imageFloat: true,
+                images: [
+                  { src: "/assets/rec1-olt.png", alt: "Case search redesign mockup", width: 800, height: 1072 },
+                ],
+                listItems: [
+                  "Allow for **increased searching options** beyond just the case file number",
+                  "Add a **filtering functionality** for year and tribunal type",
+                  "Reorder cases to show **open cases first**",
+                  "Allow users to sign up to receive **email notifications** for updates on a case",
+                  "Improve the municipality selection option with a **type-ahead search**",
+                  "Change file naming and description conventions to be more **descriptive** following industry standards",
+                ],
+              },
             ],
           },
           {
-            heading: "KEY FINDING 2",
+            heading: "Key Finding 2",
             paragraphs: [
               "Users do not have enough accurate information being shown in a timely manner to determine what availabilities there are in the calendar.",
-              "Recommendations: Consolidate the case dates for all the tribunals into one calendar to ensure all the information is kept up to date; Follow the Apple/Google Calendar standard of display to increase readability and reduce interactions required; Evaluate the offline process to understand where there are bottlenecks in scheduling; Provide clarity on what dates are available for booking.",
             ],
-            images: [
-              { src: "/assets/65e3f467342fae21f3e2bc8e_kf2-p-2600.png", alt: "OLT key finding 2: calendar and scheduling redesign recommendations" },
-              { src: "/assets/65ed7184823b2294e185b798_olt2-p-1080.png", alt: "Screenshot of the OLT current E-Calendar page", caption: "Screenshot of the Ontario Land Tribunal's current E-Calendar page." },
-              { src: "/assets/65ed7184823b2294e185b79e_olt3-p-1080.png", alt: "Screenshot of the OLT redesigned E-Calendar page", caption: "Screenshot of the Ontario Land Tribunal's redesigned E-Calendar page." },
-              { src: "/assets/65ed71ad84b3fb349d5f1491_olt-q2-1.png", alt: "OLT calendar redesign screen one" },
-              { src: "/assets/65ed71ad84b3fb349d5f148b_olt-q2-2.png", alt: "OLT calendar redesign screen two" },
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65ed71ad84b3fb349d5f148e_olt-q1-3.png", alt: "User quote: 'I would go to E-Status or E-Decisions because I could figure out more than if I would go to the calendar.'", width: 525, height: 142 },
+                  { src: "/assets/65ed71ad84b3fb349d5f148b_olt-q2-2.png", alt: "User quote: \"You're kind of randomly hoping to goodness to find what you're after.\"", width: 518, height: 154 },
+                  { src: "/assets/65ed71ad84b3fb349d5f1491_olt-q2-1.png", alt: "User icon illustration", width: 232, height: 245 },
+                ],
+              },
+              {
+                heading: "RECOMMENDATIONS FOR THE CALENDAR",
+                imageFloat: true,
+                images: [
+                  { src: "/assets/rec2-olt.png", alt: "Calendar redesign mockup", width: 1960, height: 2627 },
+                ],
+                listItems: [
+                  "**Consolidate** the case dates for all the tribunals into one calendar to ensure all information is kept up to date",
+                  "Follow the **Apple/Google Calendar standard** of display to increase readability and reduce interactions required",
+                  "**Evaluate the offline process** to understand where there are bottlenecks in scheduling",
+                  "Provide clarity on **what dates are available** for booking",
+                ],
+              },
             ],
           },
           {
-            heading: "KEY FINDING 3",
+            heading: "Key Finding 3",
             paragraphs: [
               "Hyperlinks and headings are identical in forms and users can only differentiate between the two using hover state which is not available on mobile.",
-              "Recommendations: Improve the visual hierarchy and formatting of how forms are displayed by following Ontario.ca style guidelines; Create a scannable and searchable table for forms; Clearly indicate the difference between PDF, HTML, and Word documents as well as what each of their functionalities are.",
             ],
-            images: [
-              { src: "/assets/65e3f467200e9c39f9a56daf_kf3-p-2600.png", alt: "OLT key finding 3: forms and document hierarchy recommendations" },
-              { src: "/assets/65ed71b0567ae9e58b2cadd5_olt-q3-1.png", alt: "OLT forms redesign screen one" },
-              { src: "/assets/65ed71b0567ae9e58b2cadd2_olt-q3-2.png", alt: "OLT forms redesign screen two" },
-              { src: "/assets/65ed71b0567ae9e58b2cadd7_olt-q3-3.png", alt: "OLT forms redesign screen three" },
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65ed71b0567ae9e58b2cadd7_olt-q3-3.png", alt: "User quote about forms and document navigation", width: 525, height: 144 },
+                  { src: "/assets/65ed71b0567ae9e58b2cadd2_olt-q3-2.png", alt: "User quote about forms and document navigation", width: 507, height: 154 },
+                  { src: "/assets/65ed71b0567ae9e58b2cadd5_olt-q3-1.png", alt: "User icon illustration", width: 300, height: 282 },
+                ],
+              },
+              {
+                heading: "RECOMMENDATIONS FOR FORMS",
+                imageFloat: true,
+                images: [
+                  { src: "/assets/rec3-olt-1.png", alt: "Forms redesign mockup — page 1", width: 800, height: 1072 },
+                  { src: "/assets/rec3-olt-2.png", alt: "Forms redesign mockup — page 2", width: 800, height: 1072 },
+                ],
+                listItems: [
+                  "Improve the **visual hierarchy and formatting** of how forms are displayed by following Ontario.ca style guidelines",
+                  "Create a **scannable and searchable table** for forms",
+                  "Clearly indicate the **difference between PDF, HTML, and Word** documents as well as what each of their functionalities are",
+                ],
+              },
             ],
           },
           {
-            heading: "KEY FINDING 4",
+            heading: "Key Finding 4",
             paragraphs: [
               "All of the many fees are listed in a long table that makes finding specific information difficult, especially given users' lack of knowledge regarding the process.",
-              "Recommendations: Implement a better visual hierarchy with grouped components; Allow for an ability to filter or search through different types of fees; Provide pricing based on an interactive model, such as a diagnostic quiz.",
             ],
-            images: [
-              { src: "/assets/65e3f466c7732269dfa3dec2_kf4-p-2600.png", alt: "OLT key finding 4: fees table redesign recommendations" },
-              { src: "/assets/65ed71b54fd479f1cb2f6fd5_olt-q4-1.png", alt: "OLT fees redesign screen one" },
-              { src: "/assets/65ed71b54fd479f1cb2f6fd7_olt-q4-3.png", alt: "OLT fees redesign screen two" },
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65ed71b54fd479f1cb2f6fda_olt-q4-3.png", alt: "User quote about fees table difficulty", width: 507, height: 154 },
+                  { src: "/assets/65ed71b54fd479f1cb2f6fd7_olt-q4-3.png", alt: "User quote about fees table difficulty", width: 526, height: 142 },
+                  { src: "/assets/65ed71b54fd479f1cb2f6fd5_olt-q4-1.png", alt: "User icon illustration", width: 251, height: 260 },
+                ],
+              },
+              {
+                heading: "RECOMMENDATIONS FOR FEES",
+                imageFloat: true,
+                images: [
+                  { src: "/assets/rec4-olt.png", alt: "Fees page redesign mockup", width: 800, height: 1072 },
+                ],
+                listItems: [
+                  "Implement a better **visual hierarchy** with grouped components",
+                  "Allow for an ability to **filter or search** through different types of fees",
+                  "Provide pricing based on an **interactive model**, such as a diagnostic quiz",
+                ],
+              },
             ],
           },
           {
-            heading: "KEY FINDING 5",
+            heading: "Key Finding 5",
             paragraphs: [
               "Users find it difficult to understand the purpose of each part of the website and how to find important information relevant to them.",
-              "Recommendations: Use the homepage to provide users with access to frequently-used content; Improve navigability and discoverability of pages by implementing a single navigation bar with minimal sub-groups; Provide a clearer overview and timeline of the appeals process for those who are unfamiliar with the system; Consider using elements of the Ontario Design System such as typography and form components.",
             ],
-            images: [
-              { src: "/assets/65e3f464140209a7c216b109_kf5-p-2600.png", alt: "OLT key finding 5: homepage and navigation redesign recommendations" },
-              { src: "/assets/65ed71b9bebb9ab36f8930b5_olt-q5-1.png", alt: "OLT homepage redesign screen one" },
-              { src: "/assets/65ed71b9bebb9ab36f8930b7_olt-q5-2.png", alt: "OLT homepage redesign screen two" },
-              { src: "/assets/65ed71b9bebb9ab36f8930ba_olt-q5-3.png", alt: "OLT homepage redesign screen three" },
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65ed71b9bebb9ab36f8930b7_olt-q5-2.png", alt: "User quote about navigation difficulty", width: 507, height: 151 },
+                  { src: "/assets/65ed71b9bebb9ab36f8930ba_olt-q5-3.png", alt: "User quote about navigation difficulty", width: 525, height: 142 },
+                  { src: "/assets/65ed71b9bebb9ab36f8930b5_olt-q5-1.png", alt: "User icon illustration", width: 273, height: 300 },
+                ],
+              },
+              {
+                heading: "RECOMMENDATIONS FOR NAVIGATION",
+                imageFloat: true,
+                images: [
+                  { src: "/assets/rec5-olt.png", alt: "Homepage and navigation redesign mockup", width: 2000, height: 1479 },
+                ],
+                listItems: [
+                  "Use the homepage to provide users with access to **frequently-used content**",
+                  "Improve **navigability and discoverability** of pages by implementing a single navigation bar with minimal sub-groups",
+                  "Provide a clearer **overview and timeline** of the appeals process for those who are unfamiliar with the system",
+                  "Consider using elements of the **Ontario Design System** such as typography and form components",
+                ],
+              },
             ],
           },
         ],
@@ -1879,21 +2449,26 @@ export const caseStudies: CaseStudy[] = [
         heading: "Overview",
         subBlocks: [
           {
-            heading: "Problem",
-            paragraphs: [
-              "Drivers are often unsure on how to plan their trip, whether it is long queues at curb-side pickup or not knowing where to find a parking spot, making trip planning a tedious process",
-            ],
-          },
-          {
-            heading: "Solution",
-            paragraphs: [
-              "Having a community driven platform where users contribute information about current conditions to inform others so that they can plan appropriately.",
+            columns: true,
+            subBlocks: [
+              {
+                heading: "Problem",
+                paragraphs: [
+                  "Drivers are often unsure on how to plan their trip, whether it is long queues at curb-side pickup or not knowing where to find a parking spot, making trip planning a tedious process",
+                ],
+              },
+              {
+                heading: "Solution",
+                paragraphs: [
+                  "Having a community driven platform where users contribute information about current conditions to inform others so that they can plan appropriately.",
+                ],
+              },
             ],
           },
         ],
       },
       {
-        heading: "BACKGROUND",
+        heading: "Background",
         paragraphs: [
           "I first encountered this problem at the elementary school near my house where parents complained about having to wait almost two hours ahead of time to secure a spot in line at the end of the day.",
           "I found that this problem was not isolated and occurred at various locations everyday during peoples commutes.",
@@ -1901,7 +2476,7 @@ export const caseStudies: CaseStudy[] = [
         ],
       },
       {
-        heading: "User Research",
+        heading: "User research",
         subBlocks: [
           {
             heading: "AS-IS MAPPING",
@@ -1917,13 +2492,26 @@ export const caseStudies: CaseStudy[] = [
             heading: "PERFECTING PERSONAS",
             paragraphs: [
               "In order to identify how the application will fit in with the lifestyle and practices of the user, I created user personas of the target users. The two user personas helped formulate the paths a standard user would take and determine where the two types of actions would cause the path to diverge.",
-              "Since Esther's problems are geared towards calculating line wait times, determining the optimal time and route to take to arrive at a location by a specific time, this user persona was used to determine the potential constraints that she may face when navigating the application.",
-              "Jacob's persona focused on using the application to plan ahead and find parking spots- his persona helped determine the finer points that the application would address and how to incorporate it with the rest of the platform.",
+            ],
+            subBlocks: [
+              {
+                columns: true,
+                subBlocks: [
+                  {
+                    paragraphs: [
+                      "Since Esther's problems are geared towards calculating line wait times, determining the optimal time and route to take to arrive at a location by a specific time, this user persona was used to determine the potential constraints that she may face when navigating the application.",
+                    ],
+                  },
+                  {
+                    paragraphs: [
+                      "Jacob's persona focused on using the application to plan ahead and find parking spots- his persona helped determine the finer points that the application would address and how to incorporate it with the rest of the platform.",
+                    ],
+                  },
+                ],
+              },
             ],
             images: [
               { src: "/assets/65ed6e09c7531e81687e6a26_Group%25202-p-1600.png", alt: "SmartStop user personas overview" },
-              { src: "/assets/65ed6e1b37778e83140f6385_image%252022-p-1080.png", alt: "SmartStop Esther user persona — focused on line wait times" },
-              { src: "/assets/65ed6e1b37778e83140f6397_image%252023-p-1080.png", alt: "SmartStop Jacob user persona — focused on parking planning" },
             ],
           },
         ],
@@ -1932,17 +2520,22 @@ export const caseStudies: CaseStudy[] = [
         heading: "Ideation",
         subBlocks: [
           {
-            heading: "HOW MIGHT WE MAP",
-            paragraphs: [
-              "After identifying the place in the journey the user would be most affected, I began ideating potential problem areas that could be addressed through a How Might We Map (click here to view). This was done to create a frame around which I would solidify my ideas- by having the outer boundaries of what the solution would encompass, I knew how far in the problem space to ideate for.",
-              "Doing this helped me put out all of the possible ideas that could be implemented into the solution area, and then break it down into what would work as an MVP feature compared to what would be less important. Instead of immediately considering feasibility, I was able to put down any idea that could solve the problem.",
-            ],
-          },
-          {
-            heading: "MOSCOW PRIORITIZATION",
-            paragraphs: [
-              "In order to lay out the functional requirements of the application and gain a full understanding of what the project entails, I made a MoSCoW Prioritization chart (click here to view) in order to relate all the various aspects of the application together.",
-              "After coming to an understanding of initial features, I used this to make a value by feasibility chart to come up with the worthiness of implementing each feature into the application. Doing this filtered the ideas that were most relevant to the problem at hand and allowed considerations for what should be included in the minimum viable product. During this process I found that some features such as recommending an optimal entry- way into a location diverged from the original purpose, and removed it during the mockups.",
+            columns: true,
+            subBlocks: [
+              {
+                heading: "HOW MIGHT WE MAP",
+                paragraphs: [
+                  "After identifying the place in the journey the user would be most affected, I began ideating potential problem areas that could be addressed through a How Might We Map (click here to view). This was done to create a frame around which I would solidify my ideas- by having the outer boundaries of what the solution would encompass, I knew how far in the problem space to ideate for.",
+                  "Doing this helped me put out all of the possible ideas that could be implemented into the solution area, and then break it down into what would work as an MVP feature compared to what would be less important. Instead of immediately considering feasibility, I was able to put down any idea that could solve the problem.",
+                ],
+              },
+              {
+                heading: "MOSCOW PRIORITIZATION",
+                paragraphs: [
+                  "In order to lay out the functional requirements of the application and gain a full understanding of what the project entails, I made a MoSCoW Prioritization chart (click here to view) in order to relate all the various aspects of the application together.",
+                  "After coming to an understanding of initial features, I used this to make a value by feasibility chart to come up with the worthiness of implementing each feature into the application. Doing this filtered the ideas that were most relevant to the problem at hand and allowed considerations for what should be included in the minimum viable product. During this process I found that some features such as recommending an optimal entry- way into a location diverged from the original purpose, and removed it during the mockups.",
+                ],
+              },
             ],
           },
           {
@@ -1951,6 +2544,20 @@ export const caseStudies: CaseStudy[] = [
               "Upon ideating what features to include, I drew out these initial wireframes to go through the flow of how they will be laid out, using usability heuristics to guide the layout. This was done to get a better understanding of the whole user flow, and how each part would fit together.",
               "This created the base for the UI of the application. It informed me where to keep room for icons, what content should be present, what images and taskbar to use, and how I wanted notification screens to appear based on certain commands.",
             ],
+            subBlocks: [
+              {
+                images: [
+                  { src: "/assets/65ed6e1b37778e83140f6380_1-ss-p-1080.png", alt: "SmartStop onboarding wireframe sketch", width: 1080, height: 720 },
+                  { src: "/assets/65ed6e1b37778e83140f638d_2-ss-p-1080.png", alt: "SmartStop add conditions wireframe sketch", width: 1080, height: 720 },
+                ],
+              },
+              {
+                images: [
+                  { src: "/assets/65ed6e1b37778e83140f6392_3-s-p-1080.png", alt: "SmartStop search wireframe sketch", width: 1080, height: 720 },
+                  { src: "/assets/65ed6e1b37778e83140f637a_4-ss-p-1080.png", alt: "SmartStop create alert wireframe sketch", width: 1080, height: 720 },
+                ],
+              },
+            ],
           },
           {
             heading: "MOCKUPS AND TYPOGRAPHY",
@@ -1958,47 +2565,51 @@ export const caseStudies: CaseStudy[] = [
               "In order to begin the visual design process and set out a sitemap for how the application would be structured, I created medium fidelity mockups to illustrate where example content would be, the hierarchy of the headings compared to the text, and what images would need to be sourced. I also set out the the typography and colours for the design.",
               "This set the base for what would become the final version of the application. I was thoroughly able to create an understanding of the core flows to employ, and how to best display the information required for each of these flows. I set out the primary and secondary buttons to use, as well as designed the main selection screens.",
             ],
+            images: [
+              { src: "/assets/65ed6e1b37778e83140f6385_image%252022-p-1080.png", alt: "SmartStop typography and colour palette" },
+              { src: "/assets/65ed6e1b37778e83140f6397_image%252023-p-1080.png", alt: "SmartStop medium fidelity mockups" },
+            ],
           },
         ],
       },
       {
         heading: "Onboarding",
+        imageFloat: true,
         paragraphs: [
           "The onboarding process is a way to introduce new users to what SmartStop offers, provides them with a change to setup their initial information, and gives them a run through of important functions in the application. Here, I have chosen to focus on the searching and viewing of a location during the onboarding so that any potential user has a chance to utilize the application for its core purpose right off the bat.",
         ],
         images: [
           { src: "/assets/65ed6edc0fd2d285794f5b1f_onboarding.gif", alt: "SmartStop onboarding flow" },
-          { src: "/assets/65ed6e1b37778e83140f6380_1-ss-p-1080.png", alt: "SmartStop onboarding screen" },
         ],
       },
       {
-        heading: "Add Conditions",
+        heading: "Add conditions",
+        imageFloatReverse: true,
         paragraphs: [
           "Due to the community-based nature of the application, users will have to contribute information regarding the current conditions of locations they are at. They will be able to search through both locations, and parking lots to find the one they are looking for and add both numerical and general information about the current conditions. If a location does not currently exist on the map, the user will be able to manually add it in.",
         ],
         images: [
           { src: "/assets/65ed6edc0fd2d285794f5b25_add-locations.gif", alt: "SmartStop add conditions flow" },
-          { src: "/assets/65ed6e1b37778e83140f638d_2-ss-p-1080.png", alt: "SmartStop add location conditions screen" },
         ],
       },
       {
         heading: "Search",
+        imageFloat: true,
         paragraphs: [
           "When looking to depart to a destination, users can use the Search function to find the current wait times/space at the location. This also presents them with directions to the locations, and then prompts them to add information about the locations current information to help future users.",
         ],
         images: [
           { src: "/assets/65ed6edc0fd2d285794f5b21_search.gif", alt: "SmartStop search flow" },
-          { src: "/assets/65ed6e1b37778e83140f6392_3-s-p-1080.png", alt: "SmartStop search screen" },
         ],
       },
       {
-        heading: "Create Alert",
+        heading: "Create alert",
+        imageFloatReverse: true,
         paragraphs: [
           "Instead of simply looking at current conditions, it is also possible to plan trips in advance, whether alone or with friends. Users will select a location, date, indicate the possibility of repetition, and will be allowed to invite friends to the trip as well. Each confirmed trip will have its own screen where each invitee's status can be seen, as well as allow for changes to the trip's information. The prototype also allows for a view of the notification the user will get prior to the time of departure.",
         ],
         images: [
           { src: "/assets/65ed6edc0fd2d285794f5b23_alert.gif", alt: "SmartStop create alert flow" },
-          { src: "/assets/65ed6e1b37778e83140f637a_4-ss-p-1080.png", alt: "SmartStop create alert screen" },
         ],
       },
       {
@@ -2027,6 +2638,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "howl",
     accentColor: "#EDDBD9",
+    calloutBg: "#EDDBD9",
     pageTitle: "HOWL",
     subtitle: "Allowing managers to curate personality based groups",
     skills: [
@@ -2046,15 +2658,20 @@ export const caseStudies: CaseStudy[] = [
         heading: "Overview",
         subBlocks: [
           {
-            heading: "Problem",
-            paragraphs: [
-              "How can we improve the efficiency of work, and collaboration between members of a team to ensure optimal output of tasks and the completion of the team's purpose while maintaining team relations?",
-            ],
-          },
-          {
-            heading: "Solution",
-            paragraphs: [
-              "By gathering information regarding each member to assign them to tasks which play to their strengths/interests, and providing the team with a methodology to follow which removes a strict order of project phases, but instead focuses on constantly evolving processes through rapid iteration.",
+            columns: true,
+            subBlocks: [
+              {
+                heading: "Problem",
+                paragraphs: [
+                  "How can we improve the efficiency of work, and collaboration between members of a team to ensure optimal output of tasks and the completion of the team's purpose while maintaining team relations?",
+                ],
+              },
+              {
+                heading: "Solution",
+                paragraphs: [
+                  "By gathering information regarding each member to assign them to tasks which play to their strengths/interests, and providing the team with a methodology to follow which removes a strict order of project phases, but instead focuses on constantly evolving processes through rapid iteration.",
+                ],
+              },
             ],
           },
           {
@@ -2087,12 +2704,20 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             heading: "AFFINITY MAPPING",
+            imageFloat: true,
             paragraphs: [
               "After having a jumble of ideas all together, I put them in different groups. By doing this I planned out clear concepts I wanted to address in the objective of the application, creating the Affinity Map.",
               "This allowed me to remove any redundancies and determine which concepts came up multiple times, as well as the depth of each group.",
             ],
             images: [
-              { src: "/assets/65ed72c04fd479f1cb2ffbc6_Affinity%2520Mapping-p-1600.jpeg", alt: "Howl affinity map grouping all problem space ideas" },
+              { src: "/assets/65ed72c04fd479f1cb2ffbc6_Affinity%2520Mapping-p-1600.jpeg", alt: "Howl affinity map grouping all problem space ideas", width: 700, height: 448 },
+            ],
+          },
+          {
+            callout: true,
+            heading: "THIS HELPED ME DEVELOP THE FOLLOWING DESIGN STATEMENT",
+            paragraphs: [
+              "\"How can we improve the efficiency of work, and collaboration between members of a team to ensure optimal output of tasks and the completion of the team's purpose while maintaining team relations?\"",
             ],
           },
         ],
@@ -2114,6 +2739,9 @@ export const caseStudies: CaseStudy[] = [
             ],
             subBlocks: [
               { paragraphs: ["The product journey map assesses how each user would interact with the project and if their need for using it is met."] },
+            ],
+            images: [
+              { src: "/assets/65ed71a2b4235d718c586771_user-journey.jpg", alt: "Howl product journey map across all five user roles", width: 20750, height: 3689 },
             ],
           },
           {
@@ -2148,12 +2776,13 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             heading: "SITEMAPPING",
+            imageFloat: true,
             paragraphs: [
               "In order to break down the attributes of each group and what commands the system would have to provide to the user for ease of use, I created a sitemap with an overview of all pages (blue), actions required (red), and system commands (green).",
               "Doing this allows for a clear outline of every page in the application and how it causes further actions down the line, creating the information architecture of the application.",
             ],
             images: [
-              { src: "/assets/65ed72c837778e8314119ea5_sitemap-small-p-1080.png", alt: "Howl sitemap showing all pages, required actions, and system commands" },
+              { src: "/assets/65ed72c837778e8314119ea5_sitemap-small-p-1080.png", alt: "Howl sitemap showing all pages, required actions, and system commands", width: 1080, height: 591 },
             ],
           },
           {
@@ -2163,7 +2792,7 @@ export const caseStudies: CaseStudy[] = [
               "It is important to ensure intuitiveness for the user, and the mockup presents a check for this. While there are not any images or colour present, the overall ideas remain the same.",
             ],
             images: [
-              { src: "/assets/65ed72c837778e8314119ead_medfi.png", alt: "Howl medium fidelity mockup screens" },
+              { src: "/assets/65ed72c837778e8314119ead_medfi.png", alt: "Howl medium fidelity mockup screens", width: 1232, height: 320 },
             ],
           },
           {
@@ -2173,72 +2802,77 @@ export const caseStudies: CaseStudy[] = [
               "The fonts used were Open Sans, Montserrat, PT Sans and Source Sans Pro in various sizes and highlights. The Serif fonts lent themselves to the professional theme throughout, and the use of Montserrat as a geometric sans typeface was used for titles and headings.",
             ],
             images: [
-              { src: "/assets/65ed72c837778e8314119eb2_image%252032-p-1600.png", alt: "Howl typography and colour palette overview" },
-              { src: "/assets/65ed72c837778e8314119eba_image%2035.png", alt: "Howl typography style guide detail" },
+              { src: "/assets/65ed72c837778e8314119eba_image%2035.png", alt: "Howl typography and colour palette overview", width: 1205, height: 237 },
             ],
           },
         ],
       },
       {
-        heading: "Final Version",
-        images: [
-          { src: "/assets/65ed72d053c949d83042f002_Group%201(1).png", alt: "Howl final version screen: manage members" },
-          { src: "/assets/65ed72d053c949d83042efe6_Group%201(2).png", alt: "Howl final version screen: update sprint information" },
-          { src: "/assets/65ed72d053c949d83042efee_Group%201(3).png", alt: "Howl final version screen: edit profile" },
-          { src: "/assets/65ed72d053c949d83042eff6_Group%201(4).png", alt: "Howl final version screen: manage sprint" },
-          { src: "/assets/65ed72d053c949d83042eff2_Group%201(5).png", alt: "Howl final version screen: view personality type" },
-          { src: "/assets/65ed72d053c949d83042efea_Group%201(6).png", alt: "Howl final version screen: project overview" },
-          { src: "/assets/65ed72d053c949d83042effa_Group%201(7).png", alt: "Howl final version screen: calendar" },
-          { src: "/assets/65ed72d053c949d83042effe_Group%201(8).png", alt: "Howl final version screen: chats and announcements" },
-        ],
+        heading: "Final version",
         subBlocks: [
           {
             heading: "MANAGE MEMBERS",
+            imageFloat: true,
             paragraphs: [
               "Team members are able to view others' profiles, their current roles and their information (strengths, personality type, interests). Team managers will use this area to add or remove team members, as well as reassign them to a different team.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042f002_Group%201(1).png", alt: "Howl manage members screen", width: 892, height: 524 }],
           },
           {
             heading: "UPDATE SPRINT INFORMATION",
+            imageFloatReverse: true,
             paragraphs: [
               "Members are able to schedule meetings, add tasks to sprint, update sprint status with comments, and move items from the backlog to the burndown- allowing for member autonomy. These can only be done in sprints that they have been assigned to. Team leaders set the initial values for each sprint upon creation of the team and subteams.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042efe6_Group%201(2).png", alt: "Howl update sprint information screen", width: 892, height: 524 }],
           },
           {
             heading: "EDIT PROFILE",
+            imageFloat: true,
             paragraphs: [
               "Users are able to control the information shown on their own profile, as well as modify their interests and skills as they change. This area also leads to the Calendar where they can input their working hours, and also view the roles they are presently assigned to.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042efee_Group%201(3).png", alt: "Howl edit profile screen", width: 892, height: 524 }],
           },
           {
             heading: "MANAGE SPRINT",
+            imageFloatReverse: true,
             paragraphs: [
               "Team leaders are able to get an immediate understanding of the project, an overview of its health and any key information that needs to be addressed. They can choose to select meetings, tasks, health, or project information to edit it or view more information. Leaders can also send announcements to sub-teams/general teams.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042eff6_Group%201(4).png", alt: "Howl manage sprint screen", width: 892, height: 524 }],
           },
           {
             heading: "VIEW PERSONALITY TYPE",
+            imageFloat: true,
             paragraphs: [
               "The 'Results' screen shows the user an overview of their individual results to the MBTI test, as well as the accompanying characteristics, and a small description. Members can chose to have these results displayed or hidden from their profile.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042eff2_Group%201(5).png", alt: "Howl view personality type screen", width: 892, height: 524 }],
           },
           {
             heading: "PROJECT OVERVIEW",
+            imageFloatReverse: true,
             paragraphs: [
               "All team members are able to get an overview of all deliverables in the project, the product backlog, what sprints are present and other information regarding the team. This helps keep everyone on the same page regarding any changes and allows for optimal collaboration.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042efea_Group%201(6).png", alt: "Howl project overview screen", width: 892, height: 524 }],
           },
           {
             heading: "CALENDAR",
+            imageFloat: true,
             paragraphs: [
               "In order to allow members to use HOWL to work across various teams, the Calendar option allows them to specify working hours for each team as well as input any events they may have. These events can be recurring or one-time.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042effa_Group%201(7).png", alt: "Howl calendar screen", width: 892, height: 524 }],
           },
           {
             heading: "CHATS AND ANNOUNCEMENTS",
+            imageFloatReverse: true,
             paragraphs: [
               "Members are able to send messages to each others, view changes to their project through notifications, and receive announcements from their team lead.",
             ],
+            images: [{ src: "/assets/65ed72d053c949d83042effe_Group%201(8).png", alt: "Howl chats and announcements screen", width: 892, height: 524 }],
           },
         ],
       },
@@ -2425,7 +3059,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     gallery: [],
-    galleryTitle: "Photo Library",
+    galleryTitle: "Photo library",
     galleryDescription: "Check out my photo collection below to check out some of my adventures in Montreal, and the surrounding areas!",
     specialThanks:
       "I had an absolutely phenomenal time working with the Deep Tech team in Montreal! Thank you so much to the entire Deep Tech team – *Charles*, *Jenn*, *Duncan*, *Ines*, *Elisha*, *Anna*, and *Jackson* – for making me feel so welcome and always being available to chat. I learnt so much about the world of venture capital, had the opportunity to meet with extremely smart founders, and learn about the startup process from a business lens.",

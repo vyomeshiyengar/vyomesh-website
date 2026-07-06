@@ -13,7 +13,18 @@ export default function ProfileHighlights() {
               Looking for a <em>Summer 2027 internship</em> and a{" "}
               <em>2027-28 fellowship</em> at the intersection of tech and policy.
             </p>
-            <p>{homepageHighlights.current[1]}</p>
+            <p>
+              Doing a{" "}
+              <a
+                href="https://www.heinz.cmu.edu/programs/public-policy-management-master/washington-dc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.link}
+              >
+                Masters of Science in Public Policy and Management
+              </a>{" "}
+              with a focus on AI and Technology at Carnegie Mellon University.
+            </p>
           </div>
         </div>
 

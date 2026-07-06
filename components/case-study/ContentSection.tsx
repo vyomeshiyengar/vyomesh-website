@@ -19,15 +19,13 @@ function isAllCaps(str: string) {
 }
 
 function parseInlineBold(text: string): React.ReactNode {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
   if (parts.length === 1) return text;
-  return parts.map((part, i) =>
-    part.startsWith("**") && part.endsWith("**") ? (
-      <strong key={i}>{part.slice(2, -2)}</strong>
-    ) : (
-      part
-    )
-  );
+  return parts.map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+    if (part.startsWith("*") && part.endsWith("*")) return <em key={i}>{part.slice(1, -1)}</em>;
+    return part;
+  });
 }
 
 export default function ContentSection({
@@ -46,7 +44,7 @@ export default function ContentSection({
   }
 
   const HeadingTag = headingTag;
-  const hasFloatImage = block.imageFloat && block.images?.length;
+  const hasFloatImage = (block.imageFloat || block.imageFloatReverse) && block.images?.length;
   const stackClass = depth === 0 ? "stack-md" : "stack-sm";
 
   const paragraphsEl = block.paragraphs?.map((paragraph, index) => (
@@ -85,39 +83,32 @@ export default function ContentSection({
     <div
       className={`inline-images${
         hasFloatImage
-          ? " inline-images--side"
+          ? block.images.length > 1
+            ? " inline-images--side inline-images--side-grid"
+            : " inline-images--side"
           : block.images.length > 1
           ? " inline-images--multi"
+          : block.imageCentered
+          ? " inline-images--centered"
           : ""
       }`}
+      style={block.imagesMaxWidth ? { maxWidth: block.imagesMaxWidth, margin: "0 auto" } : undefined}
     >
       {block.images.map((img, i) => {
         const src = webflowAsset(img.src);
         const isGif = img.src.toLowerCase().endsWith(".gif");
         return (
           <figure key={i} className="inline-image-figure">
-            {img.width && img.height ? (
-              <Image
-                src={src}
-                alt={img.alt}
-                width={img.width}
-                height={img.height}
-                unoptimized={isGif}
-                className="inline-image-natural"
-                style={{ maxWidth: img.width }}
-              />
-            ) : (
-              <div className="inline-image-frame">
-                <Image
-                  src={src}
-                  alt={img.alt}
-                  fill
-                  unoptimized={isGif}
-                  className={img.caption ? "object-cover" : "object-contain"}
-                  sizes="(max-width: 640px) 100vw, 260px"
-                />
-              </div>
-            )}
+            <Image
+              src={src}
+              alt={img.alt}
+              width={img.width ?? 0}
+              height={img.height ?? 0}
+              unoptimized={isGif}
+              className="inline-image-natural"
+              sizes="(max-width: 640px) 100vw, 800px"
+              style={{ width: "100%", height: "auto", maxWidth: img.width ?? "none" }}
+            />
             {img.caption ? (
               <figcaption className="caption-text mt-2">{img.caption}</figcaption>
             ) : null}
@@ -133,9 +124,21 @@ export default function ContentSection({
         {block.heading ? (
           <p className="eyebrow eyebrow--strong">{block.heading}</p>
         ) : null}
-        {paragraphsEl}
-        {listEl}
-        {imagesEl}
+        {hasFloatImage ? (
+          <div className="section-with-side-image">
+            <div className={stackClass}>
+              {paragraphsEl}
+              {listEl}
+            </div>
+            {imagesEl}
+          </div>
+        ) : (
+          <>
+            {paragraphsEl}
+            {listEl}
+            {imagesEl}
+          </>
+        )}
         {block.subBlocks?.map((subBlock, index) => (
           <ContentSection key={index} block={subBlock} depth={depth + 1} />
         ))}
@@ -155,9 +158,23 @@ export default function ContentSection({
               </HeadingTag>
             ) : null}
             {paragraphsEl}
+            {block.subBlocks?.length ? (
+              block.columns ? (
+                <div className="subblocks-columns">
+                  {block.subBlocks.map((subBlock, index) => (
+                    <ContentSection key={index} block={subBlock} depth={depth + 1} />
+                  ))}
+                </div>
+              ) : (
+                block.subBlocks.map((subBlock, index) => (
+                  <ContentSection key={index} block={subBlock} depth={depth + 1} />
+                ))
+              )
+            ) : null}
           </div>
         </div>
-        {block.quote ? (
+        {imagesEl}
+      {block.quote ? (
           <div className="finding-quote">
             {block.quoteIcon ? (
               <div className="finding-icon">
@@ -182,7 +199,7 @@ export default function ContentSection({
       ) : null}
 
       {hasFloatImage ? (
-        <div className={`section-with-side-image${block.imageCentered ? " section-with-side-image--centered" : ""}`}>
+        <div className={`section-with-side-image${block.imageCentered ? " section-with-side-image--centered" : ""}${block.imageFloatReverse ? " section-with-side-image--reverse" : ""}`}>
           <div className={stackClass}>
             {paragraphsEl}
             {listEl}
@@ -211,6 +228,9 @@ export default function ContentSection({
       ) : null}
 
       {!hasFloatImage ? imagesEl : null}
+      {block.blockCaption ? (
+        <p className="caption-text">{block.blockCaption}</p>
+      ) : null}
     </section>
   );
 }

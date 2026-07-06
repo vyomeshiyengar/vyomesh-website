@@ -104,7 +104,7 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
                   className="case-panel"
                   style={{ backgroundColor: "var(--callout-bg, var(--color-cream))" }}
                 >
-                  <span className="eyebrow eyebrow--muted">Special thank you</span>
+                  <span className="eyebrow eyebrow--strong">SPECIAL THANK YOU</span>
                   <p className="body-text mt-3">{renderWithItalics(caseStudy.specialThanks)}</p>
                 </div>
               ) : null}
@@ -113,7 +113,7 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
         </section>
 
         {galleryPhotos.length ? (
-          <div className="site-shell--content section-space section-rule">
+          <div className="site-shell--content section-space">
             {caseStudy.galleryTitle ? (
               <div className="stack-sm" style={{ marginBottom: "2rem" }}>
                 <h2 className="section-title">{caseStudy.galleryTitle}</h2>

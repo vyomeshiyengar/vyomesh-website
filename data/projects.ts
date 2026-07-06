@@ -16,7 +16,7 @@ export const projects: Project[] = [
   {
     slug: "capstone",
     company: "Capstone Project",
-    role: "HVAC Anomaly Detection",
+    role: "CAPSTONE PROJECT",
     period: "Winter 2025",
     tagline: "Building an anomaly detection platform for HVAC technicians",
     category: "School",

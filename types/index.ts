@@ -37,7 +37,10 @@ export interface ContentBlock {
   listItems?: string[];
   listOrdered?: boolean;
   images?: ContentImage[];
+  imagesMaxWidth?: number;
+  blockCaption?: string;
   imageFloat?: boolean;
+  imageFloatReverse?: boolean;
   imageCentered?: boolean;
   callout?: boolean;
   columns?: boolean;
