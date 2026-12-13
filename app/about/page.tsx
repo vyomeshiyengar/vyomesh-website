@@ -15,7 +15,7 @@ export default function AboutPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main className="about-page flex-1">
         <section className="site-shell section-space stack-lg">
           <div className="stack-sm">
             <p className="eyebrow">A little bit</p>
@@ -106,7 +106,7 @@ export default function AboutPage() {
             <h2 className="section-title">How I think about building</h2>
           </div>
 
-          <div className="triptych-grid">
+          <div className="triptych-grid about-philosophy-grid">
             <article className="stack-sm">
               <p className="eyebrow eyebrow--strong">Humans are the centerpiece</p>
               <p className="body-text">

@@ -17,9 +17,6 @@ export interface Project {
   ctaLabel: string;
   ctaKind: CTAKind;
   externalUrl?: string;
-  featured: boolean;
-  featuredDescription?: string;
-  featuredSkills?: string[];
 }
 
 export interface ContentImage {
@@ -37,7 +34,7 @@ export interface ContentBlock {
   listItems?: string[];
   listOrdered?: boolean;
   images?: ContentImage[];
-  imagesMaxWidth?: number;
+  imagesMaxWidth?: string;
   blockCaption?: string;
   imageFloat?: boolean;
   imageFloatReverse?: boolean;
@@ -85,8 +82,3 @@ export interface CaseStudy {
   galleryDescription?: string;
 }
 
-export interface Employer {
-  name: string;
-  logoSrc: string;
-  logoAlt: string;
-}

@@ -498,7 +498,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     timeline: "May - August 2021",
     team: [
-      { name: "Sharon Lam", role: "Mentor" },
+      { name: "Sharon Lam", role: "Mentor", linkedIn: "https://ca.linkedin.com/in/sharonlamsy" },
       { name: "Flora Guo", role: "Co-intern" },
     ],
     isNDA: false,
@@ -804,9 +804,9 @@ export const caseStudies: CaseStudy[] = [
     ],
     timeline: "May - August 2021",
     team: [
-      { name: "Judy Zhong", role: "Design mentor" },
-      { name: "Amanda Du", role: "Designer" },
-      { name: "Ainley Peña", role: "Product" },
+      { name: "Judy Zhong", role: "Design mentor", linkedIn: "https://www.linkedin.com/in/judy-zhongg/" },
+      { name: "Amanda Du", role: "Designer", linkedIn: "https://www.linkedin.com/in/atdu" },
+      { name: "Ainley Peña", role: "Product", linkedIn: "https://ca.linkedin.com/in/ainleypena" },
       { name: "Megan Niu", role: "Developer" },
       { name: "Anand Issac", role: "Developer" },
       { name: "Phillips Xu", role: "Developer" },
@@ -1439,9 +1439,9 @@ export const caseStudies: CaseStudy[] = [
     ],
     timeline: "September - December 2022",
     team: [
-      { name: "Bonnie Chin", role: "Designer" },
-      { name: "Riishi Jeevakumar", role: "Designer" },
-      { name: "Mehak Dhaliwal", role: "Product" },
+      { name: "Bonnie Chin", role: "Designer", linkedIn: "https://www.linkedin.com/in/bonnie-c/" },
+      { name: "Riishi Jeevakumar", role: "Designer", linkedIn: "https://www.linkedin.com/in/riishij/" },
+      { name: "Mehak Dhaliwal", role: "Product", linkedIn: "https://www.linkedin.com/in/mehakdhaliwal/" },
       { name: "Joyce Shi", role: "Developer" },
       { name: "Carissa Tang", role: "Developer" },
       { name: "Boya Zhang", role: "Developer" },
@@ -1694,8 +1694,8 @@ export const caseStudies: CaseStudy[] = [
                   "The primary user was also invited to connect caretaker to their account, who would then get sent a unique code they could enter on their app to connect to the primary user.",
                 ],
                 images: [
-                  { src: "/assets/next-1.png", alt: "Dr. Pill app onboarding QR code scan step" },
-                  { src: "/assets/next-2.png", alt: "Dr. Pill app onboarding caretaker connection step" },
+                  { src: "/assets/dp-o-1.png", alt: "Dr. Pill app onboarding QR code scan step" },
+                  { src: "/assets/dp-o-2.png", alt: "Dr. Pill app onboarding caretaker connection step" },
                 ],
               },
               {
@@ -1772,7 +1772,7 @@ export const caseStudies: CaseStudy[] = [
     results: ["WLU Design for Change Finalist 2021"],
     timeline: "March 2021",
     team: [
-      { name: "Yi Nan Zhang", role: "Designer", linkedIn: "https://www.linkedin.com/in/yinanzhang1/" },
+      { name: "Yinan Zhang", role: "Designer", linkedIn: "https://www.linkedin.com/in/yinanzhang1/" },
       { name: "Janice Chen", role: "Designer", linkedIn: "https://www.linkedin.com/in/janice-chen/" },
     ],
     isNDA: false,
@@ -2575,6 +2575,8 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Onboarding",
         imageFloat: true,
+        imageCentered: true,
+        imagesMaxWidth: "240px",
         paragraphs: [
           "The onboarding process is a way to introduce new users to what SmartStop offers, provides them with a change to setup their initial information, and gives them a run through of important functions in the application. Here, I have chosen to focus on the searching and viewing of a location during the onboarding so that any potential user has a chance to utilize the application for its core purpose right off the bat.",
         ],
@@ -2585,6 +2587,8 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Add conditions",
         imageFloatReverse: true,
+        imageCentered: true,
+        imagesMaxWidth: "240px",
         paragraphs: [
           "Due to the community-based nature of the application, users will have to contribute information regarding the current conditions of locations they are at. They will be able to search through both locations, and parking lots to find the one they are looking for and add both numerical and general information about the current conditions. If a location does not currently exist on the map, the user will be able to manually add it in.",
         ],
@@ -2595,6 +2599,8 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Search",
         imageFloat: true,
+        imageCentered: true,
+        imagesMaxWidth: "240px",
         paragraphs: [
           "When looking to depart to a destination, users can use the Search function to find the current wait times/space at the location. This also presents them with directions to the locations, and then prompts them to add information about the locations current information to help future users.",
         ],
@@ -2605,6 +2611,8 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: "Create alert",
         imageFloatReverse: true,
+        imageCentered: true,
+        imagesMaxWidth: "240px",
         paragraphs: [
           "Instead of simply looking at current conditions, it is also possible to plan trips in advance, whether alone or with friends. Users will select a location, date, indicate the possibility of repetition, and will be allowed to invite friends to the trip as well. Each confirmed trip will have its own screen where each invitee's status can be seen, as well as allow for changes to the trip's information. The prototype also allows for a view of the notification the user will get prior to the time of departure.",
         ],

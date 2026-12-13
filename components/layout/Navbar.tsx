@@ -44,7 +44,7 @@ export default function Navbar() {
                   rel="noopener noreferrer"
                   className={styles.link}
                 >
-                  {link.label.toUpperCase()}
+                  {link.label.toLowerCase()}
                 </a>
               ) : (
                 <Link
@@ -63,7 +63,7 @@ export default function Navbar() {
                       : undefined
                   }
                 >
-                  {link.label.toUpperCase()}
+                  {link.label.toLowerCase()}
                 </Link>
               )
             )}

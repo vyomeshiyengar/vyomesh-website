@@ -152,11 +152,6 @@ export const aboutGallery: GalleryPhoto[] = [
     caption: "Zermatt, Switzerland",
   },
   {
-    src: "/webflow/IMG_9194.jpeg",
-    alt: "Pier 94, New York",
-    caption: "Pier 94, New York",
-  },
-  {
     src: "/webflow/IMG_0289.jpeg",
     alt: "Lake Como, Italy",
     caption: "Lake Como, Italy",
@@ -276,9 +271,24 @@ export const aboutGallery: GalleryPhoto[] = [
     alt: "Casa Battló, Barcelona",
     caption: "Casa Battló, Barcelona",
   },
-    {
-      src: "/webflow/IMG_5237.jpg",
-      alt: "Montreal, Quebec",
-      caption: "Montreal, Quebec",
-    },
+  {
+    src: "/webflow/IMG_5237.jpg",
+    alt: "Montreal, Quebec",
+    caption: "Montreal, Quebec",
+  },
+  {
+    src: "/webflow/ACCA8C2B-7E3C-4A0F-BF0A-C982DBD11B63.jpeg",
+    alt: "Patrika Gate, Jaipiur",
+    caption: "Patrika Gate, Jaipiur",
+  },
+  {
+    src: "/webflow/41C1D7CF-47DF-4DAA-BEE5-3E2A714D8391.jpeg",
+    alt: "Eraivikulam National Park, Munnar",
+    caption: "Eraivikulam National Park, Munnar",
+  },
+  {
+    src: "/webflow/4613A88C-AF3D-4600-9F8B-E81277773286.JPG",
+    alt: "Backwaters, Alleppey",
+    caption: "Backwaters, Alleppey",
+  },
 ].map((photo) => ({ ...photo, src: asset(photo.src) }));

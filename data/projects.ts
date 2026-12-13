@@ -2,6 +2,17 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "embodied-ai",
+    company: "Embodied AI City Playbook",
+    role: "School Project",
+    period: "2026",
+    tagline: "Helping city staff make sense of embodied AI",
+    category: "School",
+    ctaLabel: "GO TO PROJECT",
+    ctaKind: "external",
+    externalUrl: "https://cmu-embodied-ai.vercel.app/",
+  },
+  {
     slug: "policy-simulator",
     company: "Personal Project",
     role: "Personal Project",
@@ -11,12 +22,11 @@ export const projects: Project[] = [
     ctaLabel: "GO TO PROJECT",
     ctaKind: "external",
     externalUrl: "https://policy-simulator-phi.vercel.app/",
-    featured: false,
   },
   {
     slug: "capstone",
     company: "Capstone Project",
-    role: "CAPSTONE PROJECT",
+    role: "Capstone Project",
     period: "Winter 2025",
     tagline: "Building an anomaly detection platform for HVAC technicians",
     category: "School",
@@ -24,7 +34,6 @@ export const projects: Project[] = [
     ctaKind: "external",
     externalUrl:
       "https://drive.google.com/file/d/1b5t_8fD-CScdDZBTuY1iedaZggDWwi1r/view?usp=drive_link",
-    featured: false,
   },
   {
     slug: "deep-tech",
@@ -35,7 +44,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ ABOUT MY EXPERIENCE",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "zynga",
@@ -46,14 +54,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ ABOUT MY EXPERIENCE",
     ctaKind: "case-study",
-    featured: true,
-    featuredDescription:
-      "Launching hypothesis-driven A/B tests within the platform, and ideating new features focused on user acquisition and growth.",
-    featuredSkills: [
-      "A/B testing",
-      "Hypothesis-driven experiments",
-      "Feature specification documents",
-    ],
   },
   {
     slug: "dr-pill",
@@ -64,7 +64,6 @@ export const projects: Project[] = [
     category: "School",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "roblox",
@@ -75,14 +74,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ ABOUT MY EXPERIENCE",
     ctaKind: "case-study",
-    featured: true,
-    featuredDescription:
-      "Creating a data-driven experimental framework to discover safety opportunities in the platform and evaluating voice safety",
-    featuredSkills: [
-      "Competitive analysis",
-      "Proof of concept",
-      "Stakeholder management",
-    ],
   },
   {
     slug: "kpmg",
@@ -93,10 +84,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ ABOUT MY EXPERIENCE",
     ctaKind: "case-study",
-    featured: true,
-    featuredDescription:
-      "Leading the redesign of the internal homepage, and working with stakeholders to scope out new projects for the team",
-    featuredSkills: ["Cross-functional collaboration", "Product launch"],
   },
   {
     slug: "jump-math",
@@ -107,7 +94,6 @@ export const projects: Project[] = [
     category: "Non-profit",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "builddirect",
@@ -120,7 +106,6 @@ export const projects: Project[] = [
     ctaKind: "external",
     externalUrl:
       "https://drive.google.com/file/d/1fC4NgjsGNkyjpsUMiB8pkVTcn1PxT3IF/view",
-    featured: false,
   },
   {
     slug: "uber-accessibility",
@@ -133,7 +118,6 @@ export const projects: Project[] = [
     ctaKind: "external",
     externalUrl:
       "https://www.figma.com/proto/UPxgLSoo0NLydpA3jY48p1/Kleiner-Perkins-Application---Vyomesh-Iyengar?page-id=0%3A1&type=design&node-id=2-2&viewport=-1326%2C-800%2C0.46&t=9WDVxsA3in0tOLGo-1&scaling=contain&starting-point-node-id=2%3A2&mode=design",
-    featured: false,
   },
   {
     slug: "accuweather",
@@ -144,14 +128,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: true,
-    featuredDescription:
-      "Partnering with AccuWeather and Volvo to launch the first AAOS weather app in over 64,000 Polestar 2 vehicles",
-    featuredSkills: [
-      "Client collaboration",
-      "Visual design",
-      "Android Automotive OS",
-    ],
   },
   {
     slug: "community-fridge",
@@ -162,7 +138,6 @@ export const projects: Project[] = [
     category: "Non-profit",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "tpc",
@@ -173,10 +148,6 @@ export const projects: Project[] = [
     category: "Non-profit",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: true,
-    featuredDescription:
-      "Creating an admin matching portal to facilitate a 200% increase in donation matches for new mothers",
-    featuredSkills: ["Interaction design", "Engineering collaboration"],
   },
   {
     slug: "cookies",
@@ -187,7 +158,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "olt",
@@ -198,7 +168,6 @@ export const projects: Project[] = [
     category: "Internships",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "mental-health",
@@ -211,7 +180,6 @@ export const projects: Project[] = [
     ctaKind: "external",
     externalUrl:
       "https://drive.google.com/file/d/1SVWCsckZkJdeBikYsl2a1K0AKjXVSEA1/view",
-    featured: false,
   },
   {
     slug: "leafup",
@@ -222,7 +190,6 @@ export const projects: Project[] = [
     category: "Competitions",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "howl",
@@ -233,7 +200,6 @@ export const projects: Project[] = [
     category: "Personal Projects",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
   {
     slug: "smartstop",
@@ -244,8 +210,5 @@ export const projects: Project[] = [
     category: "Personal Projects",
     ctaLabel: "READ THE CASE STUDY",
     ctaKind: "case-study",
-    featured: false,
   },
 ];
-
-export const featuredProjects = projects.filter((p) => p.featured);

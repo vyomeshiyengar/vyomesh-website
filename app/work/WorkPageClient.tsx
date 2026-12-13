@@ -9,16 +9,52 @@ interface WorkPageClientProps {
   projects: Project[];
 }
 
+// Newest first
+const chronologicalOrder = [
+  "embodied-ai",
+  "policy-simulator",
+  "capstone",
+  "deep-tech",
+  "zynga",
+  "dr-pill",
+  "roblox",
+  "kpmg",
+  "jump-math",
+  "builddirect",
+  "uber-accessibility",
+  "accuweather",
+  "community-fridge",
+  "olt",
+  "cookies",
+  "tpc",
+  "mental-health",
+  "leafup",
+  "howl",
+  "smartstop",
+];
+
+const projectOrder = new Map(
+  chronologicalOrder.map((slug, index) => [slug, index]),
+);
+
 export default function WorkPageClient({ projects }: WorkPageClientProps) {
   const [activeCategory, setActiveCategory] = useState<ProjectCategory | "All">(
     "All"
   );
 
   const filteredProjects = useMemo(
-    () =>
-      activeCategory === "All"
-        ? projects
-        : projects.filter((project) => project.category === activeCategory),
+    () => {
+      const visibleProjects =
+        activeCategory === "All"
+          ? projects
+          : projects.filter((project) => project.category === activeCategory);
+
+      return [...visibleProjects].sort(
+        (a, b) =>
+          (projectOrder.get(a.slug) ?? Number.MAX_SAFE_INTEGER) -
+          (projectOrder.get(b.slug) ?? Number.MAX_SAFE_INTEGER),
+      );
+    },
     [activeCategory, projects]
   );
 

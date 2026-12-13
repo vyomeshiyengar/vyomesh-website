@@ -29,26 +29,29 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   return (
     <article className="work-card">
       {visual?.workImageNatural ? (
-        <div style={{ lineHeight: 0 }}>
+        <div className="work-card__image-band">
           {visual.workImage ? (
             <Image
               src={visual.workImage}
               alt={project.company}
               width={1600}
               height={435}
-              style={{ width: "100%", height: "auto", display: "block" }}
+              className="work-card__image work-card__image--natural"
+              style={{ width: "100%", height: "auto" }}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           ) : null}
         </div>
       ) : (
-        <div className="image-frame image-frame--landscape image-frame--bleed">
+        <div className="work-card__image-band">
           {visual?.workImage ? (
             <Image
               src={visual.workImage}
               alt={project.company}
-              fill
-              className={`object-contain ${visual.workImageCentered ? "object-center" : "object-bottom"}`}
+              width={430}
+              height={200}
+              className={`work-card__image ${visual.workImageCentered ? "work-card__image--centered" : ""}`}
+              style={{ width: "auto", height: "auto" }}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           ) : null}

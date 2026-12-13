@@ -25,6 +25,27 @@ export default function ProfileHighlights() {
               </a>{" "}
               with a focus on AI and Technology at Carnegie Mellon University.
             </p>
+            <p>
+              Interning with the{" "}
+              <a
+                href="https://www.alleghenycounty.us/Services/Human-Services-DHS/DHS-Offices/Area-Agency-on-Aging"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.link}
+              >
+                Allegheny County Area Agency on Aging
+              </a>{" "}
+              and the{" "}
+              <a
+                href="https://consumerfed.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.link}
+              >
+                Consumer Federation of America
+              </a>
+              .
+            </p>
           </div>
         </div>
 
@@ -44,7 +65,16 @@ export default function ProfileHighlights() {
               at the University of Waterloo.
             </p>
             <p>
-              Worked at{" "}
+              Worked at the{" "}
+              <a
+                href="https://democrats.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.link}
+              >
+                Democratic National Committee
+              </a>
+              ,{" "}
               <a
                 href="https://scale.com/"
                 target="_blank"

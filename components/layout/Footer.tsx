@@ -35,7 +35,7 @@ export default function Footer() {
             />
           </a>
           <a
-            href="mailto:v2iyenga@uwaterloo.ca?subject=Hey%2C%20let%27s%20chat!"
+            href="mailto:vyomeshiyengar@gmail.com?subject=Hey%2C%20let%27s%20chat!"
             aria-label="Email Vyomesh Iyengar"
           >
             <Image src={siteAssets.mailIcon} alt="" width={32} height={32} />

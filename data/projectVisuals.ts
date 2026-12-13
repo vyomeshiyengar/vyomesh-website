@@ -218,6 +218,10 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
     externalUrl:
       "https://drive.google.com/file/d/1b5t_8fD-CScdDZBTuY1iedaZggDWwi1r/view?usp=drive_link",
   },
+  "embodied-ai": {
+    workImage: "/assets/embodied-ai-work-half.png",
+    externalUrl: "https://cmu-embodied-ai.vercel.app/",
+  },
   "policy-simulator": {
     workImage: "/assets/policysim-work-half.png",
     externalUrl: "https://policy-simulator-phi.vercel.app/",
