@@ -10,7 +10,6 @@ interface CaseStudyHeaderProps {
   results: string[];
   timeline: string;
   team: TeamMember[];
-  isNDA: boolean;
   heroImageSrc?: string;
   heroImageAlt: string;
   externalLink?: {
@@ -28,7 +27,6 @@ export default function CaseStudyHeader({
   results,
   timeline,
   team,
-  isNDA,
   heroImageSrc,
   heroImageAlt,
   externalLink,

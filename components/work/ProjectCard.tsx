@@ -20,10 +20,10 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       target="_blank"
       rel="noopener noreferrer"
       className="work-card__link-overlay"
-      aria-label={project.ctaLabel}
+      aria-label={`${project.ctaLabel}: ${project.tagline}`}
     />
   ) : (
-    <Link href={href} className="work-card__link-overlay" aria-label={project.ctaLabel} />
+    <Link href={href} className="work-card__link-overlay" aria-label={`${project.ctaLabel}: ${project.tagline}`} />
   );
 
   return (
@@ -60,7 +60,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
       <div className="work-card__body stack-md">
         <div className="stack-sm">
-          <h3 className="section-title section-title--card">{project.tagline}</h3>
+          <h2 className="section-title section-title--card">{project.tagline}</h2>
           <p className="eyebrow eyebrow--muted">
             {project.role} · {project.period}
           </p>

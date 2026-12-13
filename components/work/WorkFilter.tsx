@@ -26,6 +26,7 @@ export default function WorkFilter({
         <button
           key={category}
           type="button"
+          aria-pressed={activeCategory === category}
           onClick={() => onCategoryChange(category)}
           className={`button-base filter-tab ${
             activeCategory === category ? "button-primary" : "button-secondary"

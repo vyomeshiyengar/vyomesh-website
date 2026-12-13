@@ -1,4 +1,3 @@
-import { homepageHighlights } from "@/data/homepage";
 import styles from "./ProfileHighlights.module.css";
 
 export default function ProfileHighlights() {
@@ -21,7 +20,7 @@ export default function ProfileHighlights() {
                 rel="noopener noreferrer"
                 className={styles.link}
               >
-                Masters of Science in Public Policy and Management
+                Master of Science in Public Policy and Management
               </a>{" "}
               with a focus on AI and Technology at Carnegie Mellon University.
             </p>
@@ -139,7 +138,10 @@ export default function ProfileHighlights() {
               </a>
               .
             </p>
-            <p>{homepageHighlights.previous[2]}</p>
+            <p>
+              Designed products for The Pregnancy Center, Jump Math, and
+              Kitchener Waterloo Community Fridge.
+            </p>
           </div>
         </div>
       </div>

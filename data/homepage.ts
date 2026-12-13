@@ -9,18 +9,6 @@ export const homepageHero = {
     "I am a technologist with the goal of building data-driven, accessible solutions that improve the quality of living for people around the world.",
 };
 
-export const homepageHighlights = {
-  current: [
-    "Looking for a Summer 2027 internship and a 2027-28 fellowship at the intersection of tech and policy.",
-    "Doing a Masters of Science in Public Policy and Management with a focus on AI and Technology at Carnegie Mellon University.",
-  ],
-  previous: [
-    "Graduated from Management Engineering at the University of Waterloo.",
-    "Worked at Scale AI, BDC, Zynga, Roblox, KPMG, TribalScale, and the Ontario Digital Service.",
-    "Designed products for The Pregnancy Center, Jump Math, and Kitchener Waterloo Community Fridge.",
-  ],
-};
-
 export const homepageFeaturedProjects = [
   {
     slug: "zynga",
@@ -91,9 +79,9 @@ export const homepageFeaturedProjects = [
 export const homepageAdventureCards = [
   {
     href: "/about",
-    imageSrc: asset("/webflow/65fb302f4d5e70a664b541c9_Mask%20group%20(3).png"),
+    imageSrc: asset("/webflow/65fb302f4d5e70a664b541c9_Mask%20group%20(3).webp"),
     hoverImageSrc: asset(
-      "/webflow/65fb302f4aa572901ac9bd94_Mask%20group%20(4).png",
+      "/webflow/65fb302f4aa572901ac9bd94_Mask%20group%20(4).webp",
     ),
     imageAlt: "About page preview",
     description: "Learn more about me and what I want to work on next!",

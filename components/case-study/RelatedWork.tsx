@@ -38,10 +38,10 @@ export default function RelatedWork({ slugs }: RelatedWorkProps) {
               target="_blank"
               rel="noopener noreferrer"
               className="work-card__link-overlay"
-              aria-label={project.ctaLabel}
+              aria-label={`${project.ctaLabel}: ${project.tagline}`}
             />
           ) : (
-            <Link href={href} className="work-card__link-overlay" aria-label={project.ctaLabel} />
+            <Link href={href} className="work-card__link-overlay" aria-label={`${project.ctaLabel}: ${project.tagline}`} />
           );
 
           return (

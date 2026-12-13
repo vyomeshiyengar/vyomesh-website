@@ -15,7 +15,7 @@ export default function AboutPage() {
   return (
     <>
       <Navbar />
-      <main className="about-page flex-1">
+      <main id="main" tabIndex={-1} className="about-page flex-1">
         <section className="site-shell section-space stack-lg">
           <div className="stack-sm">
             <p className="eyebrow">A little bit</p>
@@ -31,7 +31,7 @@ export default function AboutPage() {
               <p className="body-text">
                 Hey there! Thanks for stopping by my corner of the internet. My
                 name is Vyomesh (<em>vyo-may-sh</em>) Iyengar, and I&apos;m
-                currently doing my Masters in Public Policy and Management with
+                currently doing my Master&apos;s in Public Policy and Management with
                 a focus on AI and Technology, living in Pittsburgh.
               </p>
 

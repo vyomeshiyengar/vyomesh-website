@@ -41,28 +41,28 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
     caseStudyHero: "/webflow/659c0aa1bf5fc6fbb219148c_image-109.png",
     caseStudyGallery: [
       {
-        src: "/webflow/65ecc11914e3e398a7152d5a_Frame%2033987.png",
+        src: "/webflow/65ecc11914e3e398a7152d5a_Frame%2033987.webp",
         alt: "Roblox summer collage one",
         caption: "L-R: Skydiving in Tahoe, a small portion of our intern class on the last day.",
         width: 1593,
         height: 552,
       },
       {
-        src: "/webflow/65ecc11963d1d30d01553dd4_Frame%2033988.png",
+        src: "/webflow/65ecc11963d1d30d01553dd4_Frame%2033988.webp",
         alt: "Roblox summer collage two",
         caption: "L-R: Happy hour food, our welcome sign, and my roommates and I on our first day.",
         width: 1594,
         height: 569,
       },
       {
-        src: "/webflow/65ecc118b779bee7cbfc8727_Frame%2033990.png",
+        src: "/webflow/65ecc118b779bee7cbfc8727_Frame%2033990.webp",
         alt: "Roblox summer collage three",
         caption: "L-R: Harry Potter World, my first half-marathon, and Fourth of July in Tahoe.",
         width: 1593,
         height: 569,
       },
       {
-        src: "/webflow/65ecc118c7f9997fe46e5b1c_Frame%2033991.png",
+        src: "/webflow/65ecc118c7f9997fe46e5b1c_Frame%2033991.webp",
         alt: "Roblox summer collage four",
         caption: "L-R: My favorite late-night burrito place, views from the pier, and Highway 1.",
         width: 1594,
@@ -76,7 +76,7 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
     caseStudyHero: "/assets/kpmg-hero.png",
     caseStudyGallery: [
       {
-        src: "/webflow/65e532631e32529c073ce582_Frame%2033937.png",
+        src: "/webflow/65e532631e32529c073ce582_Frame%2033937.webp",
         alt: "KPMG end of term collage",
         caption: "L-R: End of term meal, views from the office, on-site presentation, cake!",
         width: 996,
@@ -87,10 +87,10 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
   accuweather: {
     workImage: "/webflow/65ed5ecafa620f55521aba84_works3.png",
     featuredImage: "/webflow/65fba5a6287b017d856cb84a_Frame%2033998.svg",
-    caseStudyHero: "/webflow/65adcd22063e092862b278dd_image%20137.png",
+    caseStudyHero: "/webflow/65adcd22063e092862b278dd_image%20137.webp",
     caseStudyGallery: [
       {
-        src: "/webflow/65bdb64168ba9d8bfcc5acc9_Frame%2033970.png",
+        src: "/webflow/65bdb64168ba9d8bfcc5acc9_Frame%2033970.webp",
         alt: "AccuWeather internship photo collage",
         caption: "L-R: A team member and I at a WeWork, Design team meetup in Toronto, views and meal from our in-person intern day",
       },
@@ -100,7 +100,7 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
   },
   cookies: {
     workImage: "/webflow/65ed5ece47c52fa772ff019e_works4.png",
-    caseStudyHero: "/assets/ods-cookie-hero.png",
+    caseStudyHero: "/assets/ods-cookie-hero.webp",
   },
   tpc: {
     workImage: "/webflow/65ed5ecdc8c77c845c50f90f_works5.png",
@@ -109,7 +109,7 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
   },
   "community-fridge": {
     workImage: "/webflow/65ed5ecd6902fcfa6cec38af_works6.png",
-    caseStudyHero: "/assets/kwcf-hero.png",
+    caseStudyHero: "/assets/kwcf-hero.webp",
   },
   builddirect: {
     workImage: "/webflow/65fe68a6f0f9c76243fc1f4c_Frame%2034001.svg",
@@ -121,23 +121,23 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
   },
   "dr-pill": {
     workImage: "/webflow/65fe69c6f0f9c76243fd0660_Frame%2033842.svg",
-    caseStudyHero: "/assets/pill-hero.png",
+    caseStudyHero: "/assets/pill-hero.webp",
   },
   leafup: {
     workImage: "/webflow/65fe6a3d2989eb1e1188c1e1_Frame%2033829.png",
-    caseStudyHero: "/assets/leafup-hero.png",
+    caseStudyHero: "/assets/leafup-hero.webp",
   },
   olt: {
     workImage: "/webflow/65fe6912a468bd6cc638a0f3_Frame%2033824.svg",
-    caseStudyHero: "/assets/olt-hero.png",
+    caseStudyHero: "/assets/olt-hero.webp",
   },
   smartstop: {
     workImage: "/webflow/65fe6a68a19da42340039941_Frame%2033831.png",
-    caseStudyHero: "/assets/smartstop-hero.png",
+    caseStudyHero: "/assets/smartstop-hero.webp",
   },
   howl: {
     workImage: "/webflow/65fe6dac61e9120bf532035c_Frame%2034002.png",
-    caseStudyHero: "/assets/howl-hero.png",
+    caseStudyHero: "/assets/howl-hero.webp",
   },
   "mental-health": {
     workImage: "/webflow/65fe6e54a11db0de2dee6f9b_Frame%2034003.png",
@@ -154,7 +154,7 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
     caseStudyHero: "/webflow/6793b8b242d23c59e44ccc32_unnamed.png",
     caseStudyGallery: [
       {
-        src: "/webflow/6793c551c35e2c59ec3149ca_Group%20301.png",
+        src: "/webflow/6793c551c35e2c59ec3149ca_Group%20301.webp",
         alt: "Zynga Toronto office collage one",
         caption:
           "L-R: Posing in front of the Zynga sign in the Toronto office, the setup in front of the Harry Potter team",
@@ -162,7 +162,7 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
         height: 1024,
       },
       {
-        src: "/webflow/6793c54e0a92f309ddb52919_Group%20302.png",
+        src: "/webflow/6793c54e0a92f309ddb52919_Group%20302.webp",
         alt: "Zynga Toronto office collage two",
         caption:
           "L-R: Winter social event with the Toronto office, celebrating Lunar New Year with sweet treats",
@@ -177,35 +177,35 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
     caseStudyHero: "/assets/bdc-hero.png",
     caseStudyGallery: [
       {
-        src: "/webflow/6795af530964bad836764ddf_Frame%2034009.png",
+        src: "/webflow/6795af530964bad836764ddf_Frame%2034009.webp",
         alt: "BDC Montreal collage one",
         caption: "L-R: At the BDC office, having the best hot chocolate ever at Juliette et Chocolat, incredible cookies from Brookies",
         width: 1618,
         height: 382,
       },
       {
-        src: "/webflow/6795af81693d7780c01750eb_Frame%2034006.png",
+        src: "/webflow/6795af81693d7780c01750eb_Frame%2034006.webp",
         alt: "BDC Montreal collage two",
         caption: "L-R: Sunset view from the Oratory, views from a winter hike in Jacques Cartier National Park, Jean-Talon farmers market",
         width: 1614,
         height: 509,
       },
       {
-        src: "/webflow/6795af7f6773a63174297b16_Frame%2034010-p-1600.png",
+        src: "/webflow/6795af7f6773a63174297b16_Frame%2034010-p-1600.webp",
         alt: "BDC Montreal collage three",
         caption: "L-R: Maple bread from Mollo, Tintin exhibition (!!), Quebec City day trip",
         width: 1600,
         height: 378,
       },
       {
-        src: "/webflow/6795af8179f5325b87f84c9c_Frame%2034007.png",
+        src: "/webflow/6795af8179f5325b87f84c9c_Frame%2034007.webp",
         alt: "BDC Montreal collage four",
         caption: "L-R: Views on the way to work, Bingham Falls, sights from my night run, Ben & Jerry's straight from the factory",
         width: 1618,
         height: 509,
       },
       {
-        src: "/webflow/6795af81cb71ba04e7a92e61_Frame%2034008.png",
+        src: "/webflow/6795af81cb71ba04e7a92e61_Frame%2034008.webp",
         alt: "BDC Montreal collage five",
         caption: "L-R: Winter in the Eastern Townships, candlelight concert, Parc La Fontaine, breakfast from Cafe Santropol",
         width: 1618,
@@ -219,11 +219,11 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
       "https://drive.google.com/file/d/1b5t_8fD-CScdDZBTuY1iedaZggDWwi1r/view?usp=drive_link",
   },
   "embodied-ai": {
-    workImage: "/assets/embodied-ai-work-half.png",
+    workImage: "/assets/embodied-ai-work-half.webp",
     externalUrl: "https://cmu-embodied-ai.vercel.app/",
   },
   "policy-simulator": {
-    workImage: "/assets/policysim-work-half.png",
+    workImage: "/assets/policysim-work-half.webp",
     externalUrl: "https://policy-simulator-phi.vercel.app/",
   },
 };

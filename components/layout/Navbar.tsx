@@ -13,9 +13,8 @@ const navLinks = [
 ];
 
 export default function Navbar() {
-  const pathname = usePathname();
-  const isWorkActive = pathname === "/work";
-  const isAboutActive = pathname.startsWith("/about");
+  // trailingSlash is on, so strip it before comparing
+  const pathname = usePathname().replace(/\/$/, "");
 
   return (
     <header className={styles.wrap}>
@@ -51,17 +50,11 @@ export default function Navbar() {
                   key={link.label}
                   href={link.href}
                   className={`${styles.link} ${
-                    (link.href === "/work" && isWorkActive) ||
-                    (link.href === "/about" && isAboutActive)
+                    pathname === link.href || pathname.startsWith(`${link.href}/`)
                       ? styles.active
                       : ""
                   }`}
-                  aria-current={
-                    (link.href === "/work" && isWorkActive) ||
-                    (link.href === "/about" && isAboutActive)
-                      ? "page"
-                      : undefined
-                  }
+                  aria-current={pathname === link.href ? "page" : undefined}
                 >
                   {link.label.toLowerCase()}
                 </Link>

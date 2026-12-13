@@ -22,6 +22,11 @@ export default function Typewriter() {
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const t = setTimeout(() => setDisplayed(PHRASES[0]), 0);
+      return () => clearTimeout(t);
+    }
+
     const phrase = PHRASES[phraseIdx];
 
     if (!deleting && displayed === phrase) {
@@ -49,5 +54,12 @@ export default function Typewriter() {
     return () => clearTimeout(t);
   }, [displayed, phraseIdx, deleting]);
 
-  return <span className="home-typewriter">{displayed}</span>;
+  return (
+    <>
+      <span className="home-typewriter" aria-hidden="true">
+        {displayed}
+      </span>
+      <span className="sr-only">{PHRASES.join(" ")}</span>
+    </>
+  );
 }

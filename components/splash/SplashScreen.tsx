@@ -10,6 +10,11 @@ export default function SplashScreen() {
   const [rightRef, animateRight] = useAnimate();
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      router.replace("/landing");
+      return;
+    }
+
     let cancelled = false;
 
     const run = async () => {

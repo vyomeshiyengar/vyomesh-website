@@ -14,7 +14,7 @@ export default function WorkPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main" tabIndex={-1} className="flex-1">
         <WorkPageClient projects={projects} />
       </main>
       <Footer />

@@ -14,7 +14,7 @@ export default function FeaturedProjects() {
             className={`home-project-row ${index === homepageFeaturedProjects.length - 1 ? "home-project-row--last" : ""}`}
           >
             <div className="home-project-media">
-              <Link href={project.href} className="home-project-image-link">
+              <Link href={project.href} className="home-project-image-link" tabIndex={-1} aria-hidden="true">
                 <Image
                   src={project.imageSrc}
                   alt={project.imageAlt}

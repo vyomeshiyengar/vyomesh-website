@@ -13,7 +13,7 @@ export default function DeploymentStrategistsPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main" tabIndex={-1} className="flex-1">
         <article className="site-shell--content section-space stack-lg">
           <div className="stack-sm">
             <p className="eyebrow">Essay</p>

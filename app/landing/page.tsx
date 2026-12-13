@@ -16,7 +16,7 @@ export default function LandingPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main" tabIndex={-1} className="flex-1">
         <Hero />
         <ProfileHighlights />
         <FeaturedProjects />

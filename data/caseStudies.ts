@@ -32,7 +32,7 @@ export const caseStudies: CaseStudy[] = [
         subBlocks: [
           {
             images: [
-              { src: "/webflow/65da60e68c280d989d8f8c9c_IMG_4698.jpg", alt: "My incredible Trust and Safety team at Roblox", caption: "My incredible Trust and Safety team at Roblox" },
+              { src: "/webflow/65da60e68c280d989d8f8c9c_IMG_4698.webp", alt: "My incredible Trust and Safety team at Roblox", caption: "My incredible Trust and Safety team at Roblox" },
             ],
           },
           {
@@ -124,7 +124,7 @@ export const caseStudies: CaseStudy[] = [
         ],
         imageFloat: true,
         images: [
-          { src: "/webflow/65ad7151c19cc829661979f9_image%20132.png", alt: "KPMG intern group photo", caption: "Some of my fellow interns and I!" },
+          { src: "/webflow/65ad7151c19cc829661979f9_image%20132.webp", alt: "KPMG intern group photo", caption: "Some of my fellow interns and I!" },
         ],
       },
       {
@@ -163,7 +163,7 @@ export const caseStudies: CaseStudy[] = [
             ],
             imageFloat: true,
             images: [
-              { src: "/webflow/65fafa850c917d3c1da206a5_IMG_0428-p-1600.png", alt: "KPMG user training session" },
+              { src: "/webflow/65fafa850c917d3c1da206a5_IMG_0428-p-1600.webp", alt: "KPMG user training session" },
             ],
           },
           {
@@ -304,7 +304,7 @@ export const caseStudies: CaseStudy[] = [
             ],
             images: [
               { src: "/assets/aaos-emulator.png", alt: "The AAOS emulator", caption: "The AAOS emulator" },
-              { src: "/assets/65adeed202af1193aeda95d3_IMG_9007.png", alt: "The maps AAOS application in a Polestar vehicle", caption: "The maps AAOS application" },
+              { src: "/assets/65adeed202af1193aeda95d3_IMG_9007.webp", alt: "The maps AAOS application in a Polestar vehicle", caption: "The maps AAOS application" },
             ],
           },
         ],
@@ -324,7 +324,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             images: [
-              { src: "/assets/65adf0425912b424138b9551_Frame%2033964.png", alt: "Competitive analysis of in-car weather displays on Android Auto", caption: "Existing car systems with weather information" },
+              { src: "/assets/65adf0425912b424138b9551_Frame%2033964.webp", alt: "Competitive analysis of in-car weather displays on Android Auto", caption: "Existing car systems with weather information" },
             ],
           },
         ],
@@ -378,7 +378,7 @@ export const caseStudies: CaseStudy[] = [
               "While there was some level of hierarchy in the information displayed, there was still too much information presented on the screen. We found that at a quick glance it was not possible to immediately find the required information. After talking to the engineers, we also realized that it was not possible to have a dynamic background page.",
             ],
             images: [
-              { src: "/assets/65adf4a5b9187368a0d0c1f5_Frame%2033965.png", alt: "First iteration of the current weather screen with dynamic background and combined hourly and daily view" },
+              { src: "/assets/65adf4a5b9187368a0d0c1f5_Frame%2033965.webp", alt: "First iteration of the current weather screen with dynamic background and combined hourly and daily view" },
             ],
           },
           {
@@ -386,7 +386,7 @@ export const caseStudies: CaseStudy[] = [
               "**In the second iteration we focused on only including the necessary information.** After exploring different versions of how the current weather should be placed in relation to the navigation bar, we found that having a top navigation bar with the current weather centered worked best.",
             ],
             images: [
-              { src: "/assets/65adf6c0d6e8611d021444b7_Frame%2033966.png", alt: "Second iteration explorations of the current weather screen showing different navigation and layout options" },
+              { src: "/assets/65adf6c0d6e8611d021444b7_Frame%2033966.webp", alt: "Second iteration explorations of the current weather screen showing different navigation and layout options" },
             ],
           },
           {
@@ -394,7 +394,7 @@ export const caseStudies: CaseStudy[] = [
               "In the third iteration, we explored alternative visual representations of the information, as well as the different states that would have to be present. We found that having visual representation was very important, but one clear icon helped convey the message best. A very important state in weather applications is the alert state which should both be visible and clear. In all of the designs, it was important that there was space for this state without making any of the other information too small.",
             ],
             images: [
-              { src: "/assets/65adf6b3ca4e4a4adea35a13_Frame%2033967.png", alt: "Third iteration explorations showing alternative visual representations and alert states" },
+              { src: "/assets/65adf6b3ca4e4a4adea35a13_Frame%2033967.webp", alt: "Third iteration explorations showing alternative visual representations and alert states" },
             ],
           },
           {
@@ -582,7 +582,7 @@ export const caseStudies: CaseStudy[] = [
               "Finally, we mapped out the various user flows that participants could encounter, depending on their entry point into the Ontario website, and their subsequent actions.",
             ],
             images: [
-              { src: "/assets/user-flows.png", alt: "User flows mapping for Ontario.ca cookie consent banner", width: 500, height: 688 },
+              { src: "/assets/user-flows.webp", alt: "User flows mapping for Ontario.ca cookie consent banner", width: 500, height: 688 },
             ],
           },
         ],
@@ -778,7 +778,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     gallery: [
-      { src: "/assets/65bf02a077a6b18b995038fa_Frame%2033982.png", alt: "ODS Lab summer meetup group photo", caption: "Summer meetup after COVID lockdown!", width: 998, height: 384 },
+      { src: "/assets/65bf02a077a6b18b995038fa_Frame%2033982.webp", alt: "ODS Lab summer meetup group photo", caption: "Summer meetup after COVID lockdown!", width: 998, height: 384 },
     ],
     specialThanks: "A huge thank you to the ODS Lab – *Shannah*, *Mira*, *Sukhi*, *Sharon*, *Joel*, *Flora*, *Garima*, *Jamie*, *Fatima*, *Mehak*, and *Gianina* – for helping me through my first internship, allowing me to bring products to the people of Ontario, and letting me work doing so many things I enjoy!",
     relatedWork: ["olt", "tpc"],
@@ -1111,7 +1111,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [
       {
-        src: "/assets/tpc-team-1.png",
+        src: "/assets/tpc-team-1.webp",
         alt: "TPC Blueprint team photos",
         width: 1708,
         height: 1335,
@@ -1237,7 +1237,7 @@ export const caseStudies: CaseStudy[] = [
               },
             ],
             images: [
-              { src: "/assets/65e3f3dff75f133236b89c1a_kf1-p-2600.png", alt: "Discovery board showing pain points, opportunities, and problem statements for donors, volunteers, and admin", caption: "Core pain points, areas of opportunity, and problem statement for each user group", width: 2600, height: 2610 },
+              { src: "/assets/65e3f3dff75f133236b89c1a_kf1-p-2600.webp", alt: "Discovery board showing pain points, opportunities, and problem statements for donors, volunteers, and admin", caption: "Core pain points, areas of opportunity, and problem statement for each user group", width: 2600, height: 2610 },
             ],
           },
           {
@@ -1293,7 +1293,7 @@ export const caseStudies: CaseStudy[] = [
               "Since the KWCF already had some typography, colors, and branding elements, we used that as a starting point for our system. We drew inspiration from their colourful personality and brand of being welcoming to everyone.",
             ],
             images: [
-              { src: "/assets/65e3f467200e9c39f9a56daf_kf3-p-2600.png", alt: "Version one KWCF mobile app screens showing the donation scheduling flow", caption: "Version one of our design system implemented in our designs", width: 2600, height: 1089 },
+              { src: "/assets/65e3f467200e9c39f9a56daf_kf3-p-2600.webp", alt: "Version one KWCF mobile app screens showing the donation scheduling flow", caption: "Version one of our design system implemented in our designs", width: 2600, height: 1089 },
             ],
           },
           {
@@ -1307,7 +1307,7 @@ export const caseStudies: CaseStudy[] = [
               "To fix this we chose to use pink as the primary theme in the system, with dark and light tones as well as grey, black, and white. This presented a more cohesive look, and allowed us to leverage darker colours as to denote important functions and lighter colours to show less urgent functions. By putting our design system into practice and iterating on it, we were able to identify faults which did not stand out to us when theoretically constructing the system.",
             ],
             images: [
-              { src: "/assets/65e3f466c7732269dfa3dec2_kf4-p-2600.png", alt: "Version two KWCF mobile app screens with updated pink design system", caption: "Version two of our design system implemented in our designs", width: 2600, height: 1089 },
+              { src: "/assets/65e3f466c7732269dfa3dec2_kf4-p-2600.webp", alt: "Version two KWCF mobile app screens with updated pink design system", caption: "Version two of our design system implemented in our designs", width: 2600, height: 1089 },
             ],
           },
         ],
@@ -1328,7 +1328,7 @@ export const caseStudies: CaseStudy[] = [
               "I created a persona which went over the key needs of the user as well as their current solutions to identify what currently worked, and what didn't.",
             ],
             images: [
-              { src: "/assets/65e3f464140209a7c216b109_kf5-p-2600.png", alt: "User persona for Donor Debbie showing demographics, platform, tasks, motivations, needs, and frustrations", caption: "User persona of a typical volunteer to inform the target pain points being addressed", width: 2600, height: 2714 },
+              { src: "/assets/65e3f464140209a7c216b109_kf5-p-2600.webp", alt: "User persona for Donor Debbie showing demographics, platform, tasks, motivations, needs, and frustrations", caption: "User persona of a typical volunteer to inform the target pain points being addressed", width: 2600, height: 2714 },
             ],
           },
           {
@@ -1415,7 +1415,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [
       {
-        src: "/assets/65ecd3eab95a73171e743003_Frame%2033986.png",
+        src: "/assets/65ecd3eab95a73171e743003_Frame%2033986.webp",
         alt: "KWCF Blueprint team photo collage",
         caption: "L-R: Designers get bingsu, KWCF team social, designers catchup session x 2!",
         width: 1826,
@@ -1508,7 +1508,7 @@ export const caseStudies: CaseStudy[] = [
                 caption: "Onboarding flow for a first-time assessment creator showing how a question and text block looks, as well as the reorder and delete functions",
               },
               {
-                src: "/assets/65ee316175f511dd884b4987_Desktop%20-%2082.png",
+                src: "/assets/65ee316175f511dd884b4987_Desktop%20-%2082.webp",
                 alt: "Jump Math assessment creation image upload interface",
                 caption: "Image uploading",
               },
@@ -1528,7 +1528,7 @@ export const caseStudies: CaseStudy[] = [
             heading: "Assessment preview",
             images: [
               {
-                src: "/assets/ass-preview-jm.png",
+                src: "/assets/ass-preview-jm.webp",
                 alt: "Jump Math student assessment preview showing a Grade 5 Ontario Math assessment",
                 caption: "The preview screen of how an assessment would look for the student in order to allow the admin to validate accuracy",
               },
@@ -1556,7 +1556,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [
       {
-        src: "/assets/65ee28be06620d0d7bde6d3d_Frame%2033992.png",
+        src: "/assets/65ee28be06620d0d7bde6d3d_Frame%2033992.webp",
         alt: "Jump Math Blueprint team photos — escape room and team dinner",
         caption: "L-R: The team fails to get out of an escape room in Waterloo, team dinner in Toronto!",
         width: 998,
@@ -1615,7 +1615,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             images: [
-              { src: "/assets/65ee42a7c7531e8168e2f282_pill6%201.png", alt: "Building the Dr. Pill physical prototype", caption: "Building our physical prototype" },
+              { src: "/assets/65ee42a7c7531e8168e2f282_pill6%201.webp", alt: "Building the Dr. Pill physical prototype", caption: "Building our physical prototype" },
             ],
           },
         ],
@@ -1634,7 +1634,7 @@ export const caseStudies: CaseStudy[] = [
                   "We created user flows of the setup process of the box, how it would ideally behave on a given day, the unhappy path, and various edge cases. It was very important that this product could very easily be integrated within the existing processes that a person would have in order to not inconvenience them and increase initial uptake. Two interesting edge cases we considered were that some medications had to be stored in cold temperatures, and people were often not at home all day and needed to be able to carry the required medications with them.",
                 ],
                 images: [
-                  { src: "/assets/initial-user-flow.png", alt: "Initial user flow diagram showing setup, daily process, unhappy path, and edge cases", caption: "Initial user flow" },
+                  { src: "/assets/initial-user-flow.webp", alt: "Initial user flow diagram showing setup, daily process, unhappy path, and edge cases", caption: "Initial user flow" },
                 ],
               },
               {
@@ -1673,8 +1673,8 @@ export const caseStudies: CaseStudy[] = [
               },
               {
                 images: [
-                  { src: "/assets/box-side.png", alt: "Final physical prototype of the pillbox — side view" },
-                  { src: "/assets/box-top.png", alt: "Final physical prototype of the pillbox — top view" },
+                  { src: "/assets/box-side.webp", alt: "Final physical prototype of the pillbox — side view" },
+                  { src: "/assets/box-top.webp", alt: "Final physical prototype of the pillbox — top view" },
                 ],
                 blockCaption: "Final physical prototype of the pillbox (side and top)",
               },
@@ -1705,8 +1705,8 @@ export const caseStudies: CaseStudy[] = [
                   "Notifications can be sent to both the patient and the caretaker. These can be about the status of medication intake, the pillbox, or emergency alerts.",
                 ],
                 images: [
-                  { src: "/assets/65ee65c631eb4ae0c2904c5c_Basic%20reminder%20-%20Caretaker.png", alt: "Dr. Pill caretaker reminder notification" },
-                  { src: "/assets/65ee65c666cb99503d20d194_iPhone%20-%20Lock%20Screen%20-%20Notifications%20Collapsed%20-%20Light.png", alt: "Dr. Pill lock screen notification collapsed" },
+                  { src: "/assets/65ee65c631eb4ae0c2904c5c_Basic%20reminder%20-%20Caretaker.webp", alt: "Dr. Pill caretaker reminder notification" },
+                  { src: "/assets/65ee65c666cb99503d20d194_iPhone%20-%20Lock%20Screen%20-%20Notifications%20Collapsed%20-%20Light.webp", alt: "Dr. Pill lock screen notification collapsed" },
                 ],
               },
               {
@@ -1867,7 +1867,7 @@ export const caseStudies: CaseStudy[] = [
               "In order to summarize all the data we found from our user interviews and surveys, we created a user persona which describes the main user base we were targeting the application to be for. Based on this, we created the features listed below.",
             ],
             images: [
-              { src: "/assets/65ed6c49c836e1218abbb7bd_Group%201425.jpg", alt: "Leafup user persona — Emily Stevens", width: 1712, height: 737 },
+              { src: "/assets/65ed6c49c836e1218abbb7bd_Group%201425.webp", alt: "Leafup user persona — Emily Stevens", width: 1712, height: 737 },
             ],
             listItems: [
               "Inspiration page for users to view others creations, as well as find instructions to create similar products",
@@ -1883,7 +1883,7 @@ export const caseStudies: CaseStudy[] = [
               "We found that while there was still a dip in user emotion when the usability of a product ended, instead of continuing that dip downwards, the new application allowed for the feeling to be reversed. Since the user now had a new challenge to tackle, and was able to both be educated and take part in friendly competition, they felt better about their impact on the world compared to if they had simply thrown out their product.",
             ],
             images: [
-              { src: "/assets/65ed6c54fdebfc980f46cd8c_Group%2079.png", alt: "Leafup user journey map with and without the application" },
+              { src: "/assets/65ed6c54fdebfc980f46cd8c_Group%2079.webp", alt: "Leafup user journey map with and without the application" },
             ],
           },
         ],
@@ -1909,7 +1909,7 @@ export const caseStudies: CaseStudy[] = [
               "Since this product was targeted at an extremely large audience, it was important to have an inclusive and accessible design. This was done by ensuring that our colour use met the WCAG standards, and that all the icons we used had some form of text accompanying it so as to avoid assumptions for a diverse audience.",
             ],
             images: [
-              { src: "/assets/65ed6c4e1d2d4ecefd5e1ce5_1_euoSOxgxlXTSEAPNXM9BGw.png", alt: "LeafUp accessible colour combinations", width: 1454, height: 995 },
+              { src: "/assets/65ed6c4e1d2d4ecefd5e1ce5_1_euoSOxgxlXTSEAPNXM9BGw.webp", alt: "LeafUp accessible colour combinations", width: 1454, height: 995 },
             ],
           },
           {
@@ -1965,7 +1965,7 @@ export const caseStudies: CaseStudy[] = [
               "Through a comprehensive onboarding, users are both able to understand the product and also set up their personal preferences to allow for customized recommendations to populate.",
             ],
             images: [
-              { src: "/assets/65ed6c581e5bfcd07e55b100_profilev2.gif", alt: "LeafUp onboarding flow", width: 831, height: 777 },
+              { src: "/assets/65ed6c581e5bfcd07e55b100_profilev2.webp", alt: "LeafUp onboarding flow", width: 831, height: 777 },
             ],
           },
           {
@@ -1975,7 +1975,7 @@ export const caseStudies: CaseStudy[] = [
               "One of the main features of the application is to easily allow users to upload their upcycled creation as a post for the global community to see. This allows them to get inspired by millions of people and their creations from across the world!",
             ],
             images: [
-              { src: "/assets/65ed6c581e5bfcd07e55b0fa_4.gif", alt: "LeafUp upload and home screen flow", width: 831, height: 861 },
+              { src: "/assets/65ed6c581e5bfcd07e55b0fa_4.webp", alt: "LeafUp upload and home screen flow", width: 831, height: 861 },
             ],
           },
           {
@@ -1985,7 +1985,7 @@ export const caseStudies: CaseStudy[] = [
               "Users can read the fact of the day for informative environmental news, and view their current standing.",
             ],
             images: [
-              { src: "/assets/65ed6c581e5bfcd07e55b0f8_profilev4.gif", alt: "LeafUp home screen", width: 831, height: 730 },
+              { src: "/assets/65ed6c581e5bfcd07e55b0f8_profilev4.webp", alt: "LeafUp home screen", width: 831, height: 730 },
             ],
           },
           {
@@ -1995,7 +1995,7 @@ export const caseStudies: CaseStudy[] = [
               "Users can follow quick blogs or videos for an easy tutorial on hundreds of creations.",
             ],
             images: [
-              { src: "/assets/65ed6c581e5bfcd07e55b0fe_6.gif", alt: "LeafUp inspiration screen", width: 831, height: 861 },
+              { src: "/assets/65ed6c581e5bfcd07e55b0fe_6.webp", alt: "LeafUp inspiration screen", width: 831, height: 861 },
             ],
           },
           {
@@ -2005,7 +2005,7 @@ export const caseStudies: CaseStudy[] = [
               "They can also collect leaf points to compete with their friends, and check their standings on the leaderboard.",
             ],
             images: [
-              { src: "/assets/65ed6c581e5bfcd07e55b0f6_profilev5.gif", alt: "LeafUp leaderboard screen", width: 831, height: 730 },
+              { src: "/assets/65ed6c581e5bfcd07e55b0f6_profilev5.webp", alt: "LeafUp leaderboard screen", width: 831, height: 730 },
             ],
           },
           {
@@ -2015,7 +2015,7 @@ export const caseStudies: CaseStudy[] = [
               "Users can admire their previous creations and collections, as well as view, share, and save their impact on the environment.",
             ],
             images: [
-              { src: "/assets/65ed6c581e5bfcd07e55b0fc_profilev6.gif", alt: "LeafUp profile page interaction", width: 831, height: 730 },
+              { src: "/assets/65ed6c581e5bfcd07e55b0fc_profilev6.webp", alt: "LeafUp profile page interaction", width: 831, height: 730 },
             ],
           },
         ],
@@ -2084,9 +2084,9 @@ export const caseStudies: CaseStudy[] = [
           "In order to design a new website for the Ontario Land Tribunal, my team and I were brought in to conduct discovery work to determine user pain points, as well as make recommendations on what could be improved for the new site.",
           "The Ontario Land Tribunal website encounters about 3000 new users a month, but is found to be vastly confusing due to recent legislative changes and a lack of tested information architecture.",
         ],
-        imagesMaxWidth: 720,
+        imagesMaxWidth: "720px",
         images: [
-          { src: "/assets/olt2.png", alt: "Existing OLT website design showing the E-Calendar page with dense navigation", caption: "Existing design", width: 1080, height: 1448 },
+          { src: "/assets/olt2.webp", alt: "Existing OLT website design showing the E-Calendar page with dense navigation", caption: "Existing design", width: 1080, height: 1448 },
           { src: "/assets/olt3.png", alt: "New OLT website design showing a redesigned Calendar page with cleaner layout", caption: "New design", width: 1080, height: 1448 },
         ],
       },
@@ -2132,7 +2132,7 @@ export const caseStudies: CaseStudy[] = [
               },
               {
                 images: [
-                  { src: "/assets/65ed718bdb726d79da2ac68b_OLT-vm-full.jpg", alt: "Current OLT user flows: filing an appeal, attending a hearing, and checking case status", caption: "Current user flow of the website" },
+                  { src: "/assets/65ed718bdb726d79da2ac68b_OLT-vm-full.webp", alt: "Current OLT user flows: filing an appeal, attending a hearing, and checking case status", caption: "Current user flow of the website" },
                 ],
               },
               {
@@ -2172,7 +2172,7 @@ export const caseStudies: CaseStudy[] = [
               "We then combined the recurring user quotes for each user group into affinity maps, as well as identified the main uses they had for the website.",
             ],
             images: [
-              { src: "/assets/65ed71988090071627c94129_olt-kf-1.jpg", alt: "Affinity map for homeowners with key findings and main website uses", caption: "Affinity map for homeowners, with key findings and main website uses." },
+              { src: "/assets/65ed71988090071627c94129_olt-kf-1.webp", alt: "Affinity map for homeowners with key findings and main website uses", caption: "Affinity map for homeowners, with key findings and main website uses." },
             ],
           },
         ],
@@ -2202,8 +2202,8 @@ export const caseStudies: CaseStudy[] = [
               "From the empathy maps we noted the key jobs to be done which connected the tasks to the current website workflow and UI issues present which were presented to the stakeholders as 'easy fixes' for them to tackle.",
             ],
             images: [
-              { src: "/assets/65ed719f823b2294e185ca2e_jtbd-olt.jpg", alt: "OLT jobs to be done page", caption: "One of the jobs to be done pages." },
-              { src: "/assets/65ed719f823b2294e185ca37_uii-olt.jpg", alt: "OLT UI issues observation board", caption: "One of the UI issues observation boards." },
+              { src: "/assets/65ed719f823b2294e185ca2e_jtbd-olt.webp", alt: "OLT jobs to be done page", caption: "One of the jobs to be done pages." },
+              { src: "/assets/65ed719f823b2294e185ca37_uii-olt.webp", alt: "OLT UI issues observation board", caption: "One of the UI issues observation boards." },
             ],
           },
           {
@@ -2213,7 +2213,7 @@ export const caseStudies: CaseStudy[] = [
               "Doing this allowed us to isolate key problems, ideate improvements, and come up with new functionalities which would provide a better solution for the user's needs.",
             ],
             images: [
-              { src: "/assets/65ed71a2b4235d718c586771_user-journey.jpg", alt: "OLT user journey map for key website navigation areas" },
+              { src: "/assets/65ed71a2b4235d718c586771_user-journey.webp", alt: "OLT user journey map for key website navigation areas" },
             ],
           },
         ],
@@ -2297,7 +2297,7 @@ export const caseStudies: CaseStudy[] = [
                 heading: "RECOMMENDATIONS FOR THE CALENDAR",
                 imageFloat: true,
                 images: [
-                  { src: "/assets/rec2-olt.png", alt: "Calendar redesign mockup", width: 1960, height: 2627 },
+                  { src: "/assets/rec2-olt.webp", alt: "Calendar redesign mockup", width: 1960, height: 2627 },
                 ],
                 listItems: [
                   "**Consolidate** the case dates for all the tribunals into one calendar to ensure all information is kept up to date",
@@ -2380,7 +2380,7 @@ export const caseStudies: CaseStudy[] = [
                 heading: "RECOMMENDATIONS FOR NAVIGATION",
                 imageFloat: true,
                 images: [
-                  { src: "/assets/rec5-olt.png", alt: "Homepage and navigation redesign mockup", width: 2000, height: 1479 },
+                  { src: "/assets/rec5-olt.webp", alt: "Homepage and navigation redesign mockup", width: 2000, height: 1479 },
                 ],
                 listItems: [
                   "Use the homepage to provide users with access to **frequently-used content**",
@@ -2485,7 +2485,7 @@ export const caseStudies: CaseStudy[] = [
               "Doing this allowed me to identify where in the users' life the solution would fit into. I found that the solution created would have to be quick and easily navigable, with little onboarding. Since the user is approaching the application from a place of frustration, it is imperative to reduce that with as little user input as possible.",
             ],
             images: [
-              { src: "/assets/65ed6e184fd479f1cb2d7134_As%2520Is%2520Map%2520Parking-p-1080.jpeg", alt: "SmartStop as-is map for the parking and wait time user journey" },
+              { src: "/assets/65ed6e184fd479f1cb2d7134_As%2520Is%2520Map%2520Parking-p-1080.webp", alt: "SmartStop as-is map for the parking and wait time user journey" },
             ],
           },
           {
@@ -2511,7 +2511,7 @@ export const caseStudies: CaseStudy[] = [
               },
             ],
             images: [
-              { src: "/assets/65ed6e09c7531e81687e6a26_Group%25202-p-1600.png", alt: "SmartStop user personas overview" },
+              { src: "/assets/65ed6e09c7531e81687e6a26_Group%25202-p-1600.webp", alt: "SmartStop user personas overview" },
             ],
           },
         ],
@@ -2547,7 +2547,7 @@ export const caseStudies: CaseStudy[] = [
             subBlocks: [
               {
                 images: [
-                  { src: "/assets/65ed6e1b37778e83140f6380_1-ss-p-1080.png", alt: "SmartStop onboarding wireframe sketch", width: 1080, height: 720 },
+                  { src: "/assets/65ed6e1b37778e83140f6380_1-ss-p-1080.webp", alt: "SmartStop onboarding wireframe sketch", width: 1080, height: 720 },
                   { src: "/assets/65ed6e1b37778e83140f638d_2-ss-p-1080.png", alt: "SmartStop add conditions wireframe sketch", width: 1080, height: 720 },
                 ],
               },
@@ -2567,7 +2567,7 @@ export const caseStudies: CaseStudy[] = [
             ],
             images: [
               { src: "/assets/65ed6e1b37778e83140f6385_image%252022-p-1080.png", alt: "SmartStop typography and colour palette" },
-              { src: "/assets/65ed6e1b37778e83140f6397_image%252023-p-1080.png", alt: "SmartStop medium fidelity mockups" },
+              { src: "/assets/65ed6e1b37778e83140f6397_image%252023-p-1080.webp", alt: "SmartStop medium fidelity mockups" },
             ],
           },
         ],
@@ -2581,7 +2581,7 @@ export const caseStudies: CaseStudy[] = [
           "The onboarding process is a way to introduce new users to what SmartStop offers, provides them with a change to setup their initial information, and gives them a run through of important functions in the application. Here, I have chosen to focus on the searching and viewing of a location during the onboarding so that any potential user has a chance to utilize the application for its core purpose right off the bat.",
         ],
         images: [
-          { src: "/assets/65ed6edc0fd2d285794f5b1f_onboarding.gif", alt: "SmartStop onboarding flow" },
+          { src: "/assets/65ed6edc0fd2d285794f5b1f_onboarding.webp", alt: "SmartStop onboarding flow" },
         ],
       },
       {
@@ -2593,7 +2593,7 @@ export const caseStudies: CaseStudy[] = [
           "Due to the community-based nature of the application, users will have to contribute information regarding the current conditions of locations they are at. They will be able to search through both locations, and parking lots to find the one they are looking for and add both numerical and general information about the current conditions. If a location does not currently exist on the map, the user will be able to manually add it in.",
         ],
         images: [
-          { src: "/assets/65ed6edc0fd2d285794f5b25_add-locations.gif", alt: "SmartStop add conditions flow" },
+          { src: "/assets/65ed6edc0fd2d285794f5b25_add-locations.webp", alt: "SmartStop add conditions flow" },
         ],
       },
       {
@@ -2605,7 +2605,7 @@ export const caseStudies: CaseStudy[] = [
           "When looking to depart to a destination, users can use the Search function to find the current wait times/space at the location. This also presents them with directions to the locations, and then prompts them to add information about the locations current information to help future users.",
         ],
         images: [
-          { src: "/assets/65ed6edc0fd2d285794f5b21_search.gif", alt: "SmartStop search flow" },
+          { src: "/assets/65ed6edc0fd2d285794f5b21_search.webp", alt: "SmartStop search flow" },
         ],
       },
       {
@@ -2617,7 +2617,7 @@ export const caseStudies: CaseStudy[] = [
           "Instead of simply looking at current conditions, it is also possible to plan trips in advance, whether alone or with friends. Users will select a location, date, indicate the possibility of repetition, and will be allowed to invite friends to the trip as well. Each confirmed trip will have its own screen where each invitee's status can be seen, as well as allow for changes to the trip's information. The prototype also allows for a view of the notification the user will get prior to the time of departure.",
         ],
         images: [
-          { src: "/assets/65ed6edc0fd2d285794f5b23_alert.gif", alt: "SmartStop create alert flow" },
+          { src: "/assets/65ed6edc0fd2d285794f5b23_alert.webp", alt: "SmartStop create alert flow" },
         ],
       },
       {
@@ -2749,7 +2749,7 @@ export const caseStudies: CaseStudy[] = [
               { paragraphs: ["The product journey map assesses how each user would interact with the project and if their need for using it is met."] },
             ],
             images: [
-              { src: "/assets/65ed71a2b4235d718c586771_user-journey.jpg", alt: "Howl product journey map across all five user roles", width: 20750, height: 3689 },
+              { src: "/assets/65ed71a2b4235d718c586771_user-journey.webp", alt: "Howl product journey map across all five user roles", width: 20750, height: 3689 },
             ],
           },
           {
@@ -2790,7 +2790,7 @@ export const caseStudies: CaseStudy[] = [
               "Doing this allows for a clear outline of every page in the application and how it causes further actions down the line, creating the information architecture of the application.",
             ],
             images: [
-              { src: "/assets/65ed72c837778e8314119ea5_sitemap-small-p-1080.png", alt: "Howl sitemap showing all pages, required actions, and system commands", width: 1080, height: 591 },
+              { src: "/assets/65ed72c837778e8314119ea5_sitemap-small-p-1080.webp", alt: "Howl sitemap showing all pages, required actions, and system commands", width: 1080, height: 591 },
             ],
           },
           {
@@ -2824,7 +2824,7 @@ export const caseStudies: CaseStudy[] = [
             paragraphs: [
               "Team members are able to view others' profiles, their current roles and their information (strengths, personality type, interests). Team managers will use this area to add or remove team members, as well as reassign them to a different team.",
             ],
-            images: [{ src: "/assets/65ed72d053c949d83042f002_Group%201(1).png", alt: "Howl manage members screen", width: 892, height: 524 }],
+            images: [{ src: "/assets/65ed72d053c949d83042f002_Group%201(1).webp", alt: "Howl manage members screen", width: 892, height: 524 }],
           },
           {
             heading: "UPDATE SPRINT INFORMATION",
@@ -2848,7 +2848,7 @@ export const caseStudies: CaseStudy[] = [
             paragraphs: [
               "Team leaders are able to get an immediate understanding of the project, an overview of its health and any key information that needs to be addressed. They can choose to select meetings, tasks, health, or project information to edit it or view more information. Leaders can also send announcements to sub-teams/general teams.",
             ],
-            images: [{ src: "/assets/65ed72d053c949d83042eff6_Group%201(4).png", alt: "Howl manage sprint screen", width: 892, height: 524 }],
+            images: [{ src: "/assets/65ed72d053c949d83042eff6_Group%201(4).webp", alt: "Howl manage sprint screen", width: 892, height: 524 }],
           },
           {
             heading: "VIEW PERSONALITY TYPE",

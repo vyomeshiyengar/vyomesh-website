@@ -28,6 +28,7 @@ const dmSerifText = DM_Serif_Text({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://vyomeshiyengar.com"),
   title: "Vyomesh Iyengar",
   description:
     "Portfolio of Vyomesh Iyengar — Product Manager and Designer. Management Engineering graduate from University of Waterloo.",
@@ -50,6 +51,9 @@ export default function RootLayout({
       className={`${montserrat.variable} ${dmSans.variable} ${lora.variable} ${dmSerifText.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-offwhite text-navy">
+        <a href="#main" className="skip-link">
+          Skip to content
+        </a>
         {children}
       </body>
     </html>

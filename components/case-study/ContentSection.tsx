@@ -32,7 +32,7 @@ export default function ContentSection({
   block,
   depth = 0,
 }: ContentSectionProps) {
-  let headingTag: "h2" | "h3" = depth === 0 ? "h2" : "h3";
+  const headingTag: "h2" | "h3" = depth === 0 ? "h2" : "h3";
   let headingClass: string;
 
   if (depth === 0) {
@@ -96,7 +96,6 @@ export default function ContentSection({
     >
       {block.images.map((img, i) => {
         const src = webflowAsset(img.src);
-        const isGif = img.src.toLowerCase().endsWith(".gif");
         return (
           <figure key={i} className="inline-image-figure">
             <Image
@@ -104,7 +103,6 @@ export default function ContentSection({
               alt={img.alt}
               width={img.width ?? 0}
               height={img.height ?? 0}
-              unoptimized={isGif}
               className="inline-image-natural"
               sizes="(max-width: 640px) 100vw, 800px"
               style={{ width: "100%", height: "auto", maxWidth: img.width ?? "none" }}
@@ -153,7 +151,7 @@ export default function ContentSection({
           <span className="finding-number" aria-hidden="true">{block.findingNumber}</span>
           <div className={stackClass}>
             {block.heading ? (
-              <HeadingTag id={slugify(block.heading)} className={headingClass}>
+              <HeadingTag id={depth === 0 ? slugify(block.heading) : undefined} className={headingClass}>
                 {block.heading}
               </HeadingTag>
             ) : null}
@@ -193,7 +191,7 @@ export default function ContentSection({
   return (
     <section className={stackClass}>
       {block.heading ? (
-        <HeadingTag id={slugify(block.heading)} className={headingClass}>
+        <HeadingTag id={depth === 0 ? slugify(block.heading) : undefined} className={headingClass}>
           {block.heading}
         </HeadingTag>
       ) : null}

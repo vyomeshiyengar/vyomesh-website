@@ -50,6 +50,8 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
     <>
       <Navbar />
       <main
+        id="main"
+        tabIndex={-1}
         className="flex-1 cs-page"
         style={{
           ...(caseStudy.calloutBg ? { "--callout-bg": caseStudy.calloutBg } : {}),
@@ -65,7 +67,6 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
           results={caseStudy.results}
           timeline={caseStudy.timeline}
           team={caseStudy.team}
-          isNDA={caseStudy.isNDA}
           heroImageSrc={visual?.caseStudyHero || visual?.featuredImage}
           heroImageAlt={caseStudy.subtitle}
           externalLink={externalLink}
@@ -73,14 +74,14 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
 
         <section className="site-shell section-space section-rule">
           <div className="case-layout">
-            <aside className="case-toc">
+            <nav className="case-toc" aria-label="Sections on this page">
               <a href="#top">Go to top</a>
               {headings.map((heading) => (
                 <a key={heading} href={`#${slugify(heading)}`}>
                   {heading}
                 </a>
               ))}
-            </aside>
+            </nav>
 
             <div id="top" className="stack-lg">
               {caseStudy.isNDA ? (
