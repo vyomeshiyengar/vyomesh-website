@@ -10,7 +10,7 @@ export default function ProfileHighlights() {
           <div className={`${styles.copy} ${styles.currentCopy}`}>
             <p>
               Looking for a <em>Summer 2027 internship</em> and a{" "}
-              <em>2027-28 fellowship</em> at the intersection of tech and policy.
+              <em>2027-28 fellowship</em> at the intersection of tech and government.
             </p>
             <p>
               Doing a{" "}

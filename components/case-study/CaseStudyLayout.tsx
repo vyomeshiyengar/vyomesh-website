@@ -68,7 +68,7 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
           timeline={caseStudy.timeline}
           team={caseStudy.team}
           heroImageSrc={visual?.caseStudyHero || visual?.featuredImage}
-          heroImageAlt={caseStudy.subtitle}
+          heroImageAlt={visual?.caseStudyHeroAlt ?? caseStudy.subtitle}
           externalLink={externalLink}
         />
 
@@ -85,10 +85,7 @@ export default function CaseStudyLayout({ caseStudy }: CaseStudyLayoutProps) {
 
             <div id="top" className="stack-lg">
               {caseStudy.isNDA ? (
-                <div
-                  className="case-panel"
-                  style={{ backgroundColor: "var(--callout-bg, var(--color-cream))" }}
-                >
+                <div className="case-panel case-panel--nda">
                   This work is still under NDA, but feel free to{" "}
                   <a href="mailto:vyomeshiyengar@gmail.com" className="inline-link">
                     reach out

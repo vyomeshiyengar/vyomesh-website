@@ -176,7 +176,7 @@ export default function ContentSection({
           <div className="finding-quote">
             {block.quoteIcon ? (
               <div className="finding-icon">
-                <Image src={block.quoteIcon} alt="Participant quote" fill className="object-cover" />
+                <Image src={block.quoteIcon} alt="" fill className="object-cover" />
               </div>
             ) : (
               <div className="finding-icon finding-icon--placeholder" aria-hidden="true" />
@@ -197,7 +197,10 @@ export default function ContentSection({
       ) : null}
 
       {hasFloatImage ? (
-        <div className={`section-with-side-image${block.imageCentered ? " section-with-side-image--centered" : ""}${block.imageFloatReverse ? " section-with-side-image--reverse" : ""}`}>
+        <div
+          className={`section-with-side-image${block.imageCentered ? " section-with-side-image--centered" : ""}${block.imageFloatReverse ? " section-with-side-image--reverse" : ""}${block.sideImageWidth ? " section-with-side-image--sized" : ""}`}
+          style={block.sideImageWidth ? ({ "--side-width": block.sideImageWidth } as React.CSSProperties) : undefined}
+        >
           <div className={stackClass}>
             {paragraphsEl}
             {listEl}

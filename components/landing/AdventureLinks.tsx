@@ -17,7 +17,7 @@ export default function AdventureLinks() {
               <div className="home-adventure-image-wrap">
                 <Image
                   src={card.imageSrc}
-                  alt={card.imageAlt}
+                  alt=""
                   width={171}
                   height={171}
                   className="home-adventure-image home-adventure-image--default"

@@ -170,7 +170,7 @@ export default function AboutPage() {
                 <div className="image-frame image-frame--landscape">
                   <Image
                     src={quest.imageSrc}
-                    alt={quest.title}
+                    alt={quest.imageAlt}
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"

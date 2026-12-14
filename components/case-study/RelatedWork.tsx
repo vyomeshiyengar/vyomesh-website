@@ -30,7 +30,7 @@ export default function RelatedWork({ slugs }: RelatedWorkProps) {
             : `/work/${project.slug}`;
 
           const imgSrc =
-            visual?.featuredImage || visual?.workImage || null;
+            visual?.relatedImage || visual?.featuredImage || visual?.workImage || null;
 
           const overlay = isExternal ? (
             <a

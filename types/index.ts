@@ -38,6 +38,8 @@ export interface ContentBlock {
   blockCaption?: string;
   imageFloat?: boolean;
   imageFloatReverse?: boolean;
+  /** Fixed width for a side image, e.g. "16rem" for a single phone. Text is centred beside it. */
+  sideImageWidth?: string;
   imageCentered?: boolean;
   callout?: boolean;
   columns?: boolean;

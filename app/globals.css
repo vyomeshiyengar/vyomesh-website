@@ -965,11 +965,16 @@ img {
   color: var(--color-navy);
 }
 
+/* The NDA notice is the same peach on every case study */
+.case-panel--nda {
+  background-color: #f8e9de;
+}
+
 /* Subsection title — DM Sans sans-serif, used on case study pages */
 .subsection-title {
-  font-family: var(--font-dm-sans-var), "DM Sans", sans-serif;
+  font-family: var(--font-lora-var), serif;
   font-size: clamp(1.2rem, 2vw, 1.75rem);
-  font-weight: 700;
+  font-weight: var(--type-heading-weight);
   line-height: 1.2;
   letter-spacing: -0.01em;
   margin: 0;
@@ -1152,8 +1157,26 @@ img {
   order: -1;
 }
 
+/* side image held to its natural size (phones), with the text centred beside it */
+.section-with-side-image--sized {
+  grid-template-columns: minmax(0, 1fr) min(var(--side-width), 55%);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.section-with-side-image--sized.section-with-side-image--reverse {
+  grid-template-columns: min(var(--side-width), 55%) minmax(0, 1fr);
+}
+
 @media (max-width: 600px) {
-  .section-with-side-image {
+  .section-with-side-image--sized .inline-images--side {
+    width: min(100%, var(--side-width));
+    justify-self: center;
+  }
+
+  .section-with-side-image,
+  .section-with-side-image--sized,
+  .section-with-side-image--sized.section-with-side-image--reverse {
     grid-template-columns: 1fr;
   }
   .section-with-side-image .inline-images--side {
