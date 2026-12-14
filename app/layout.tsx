@@ -31,11 +31,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://vyomeshiyengar.com"),
   title: "Vyomesh Iyengar",
   description:
-    "Portfolio of Vyomesh Iyengar — Product Manager and Designer. Management Engineering graduate from University of Waterloo.",
+    "Portfolio of Vyomesh Iyengar, a technologist looking for a Summer 2027 internship and a 2027-28 fellowship at the intersection of tech and government.",
   openGraph: {
     title: "Vyomesh Iyengar",
     description:
-      "Portfolio of Vyomesh Iyengar — Product Manager and Designer.",
+      "Portfolio of Vyomesh Iyengar, a technologist looking for a Summer 2027 internship and a 2027-28 fellowship at the intersection of tech and government.",
     url: "https://vyomeshiyengar.com",
   },
 };

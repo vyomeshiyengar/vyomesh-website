@@ -9,7 +9,7 @@ import AdventureLinks from "@/components/landing/AdventureLinks";
 export const metadata: Metadata = {
   title: "Vyomesh Iyengar — Product & Design",
   description:
-    "Portfolio of Vyomesh Iyengar — Management Engineering graduate from University of Waterloo. Seeking roles in Product, Operations, or Deployment Strategy.",
+    "Portfolio of Vyomesh Iyengar, a technologist looking for a Summer 2027 internship and a 2027-28 fellowship at the intersection of tech and government.",
 };
 
 export default function LandingPage() {
