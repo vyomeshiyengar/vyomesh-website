@@ -28,19 +28,18 @@ export const aboutSideQuests = [
       'My roommate and I directed a play! Titled "EngPlay Presents: The Asscrack Bandit Returns", it was based off of the sitcom Community by Dan Harmon. Yes I do have a video, and yes the toilet humor went over great with the audience of primarily university students.',
   },
   {
-    title: "TILE 2.0",
-    imageSrc:
-      "/webflow/65ed4d477f57a313b756dfcf_343731312_1521693815329520_7924638794086494857_n%201.webp",
-    imageAlt: "Two organizers in matching sweatshirts fist-bumping in front of a Blueprint 'tech for social good' banner",
+    title: "Travelling in India",
+    imageSrc: "/assets/india-munnar.webp",
+    imageAlt: "Me giving two thumbs up at a lookout over misty green tea hills in India",
     description:
-      "We put together a designathon! In a full circle moment, we worked with the team at UW/UX to organize 'TILE 2.0' an in-person designathon with attendees from across 5 schools in Ontario.",
+      "I spent 2 months travelling around India, from Chennai to Kerala to Jaipur. I learnt so much about my own culture, saw art everywhere, and took a break from technology. Seeing life on the other side of the world was a great reminder to me of how connected everyone is and how much we have to learn from each other.",
   },
   {
-    title: "Tech for Social Good",
-    imageSrc: "/webflow/65ed4e9e59ef35193f5ca9c2_IMG_8879%201.webp",
-    imageAlt: "A large Blueprint team posing together in a crowded room",
+    title: "Shooting on film",
+    imageSrc: "/assets/film-hawaii.webp",
+    imageAlt: "Film photo of tall palm trees and leafy branches by a roadside, with people walking past in the evening sun",
     description:
-      "Building tech for social good! I recently completed 8 terms on the team, with my last two terms as Co-President. I focused on developing processes on the craft side of the team, and organizing events on the community side.",
+      "I recently found my Patti (grandma)'s old film camera and have been learning about how to take pictures on film, and have loved taking it around with me on my adventures.",
   },
   {
     title: "Mamdani for Mayor",
