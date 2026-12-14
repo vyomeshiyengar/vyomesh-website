@@ -12,9 +12,7 @@ export const siteAssets = {
     "/webflow/65dfc56d4809d7a6eca2e019_LinkedIn_icon_circle.svg.png",
   ),
   mailIcon: asset("/webflow/65ed3743ce96860741f05b5f_mail.png"),
-  resume: asset(
-    "/webflow/678c81c05ec190519e653bdf_VyomeshIyengarWebsite2025.pdf",
-  ),
+  resume: asset("/assets/VyomeshIyengar-Resume.pdf"),
   aboutPortrait: asset(
     "/webflow/65dc24118748b962f8f818a4_9D520082-FF36-4BA0-9566-C1AB6EE54DBF.webp",
   ),
