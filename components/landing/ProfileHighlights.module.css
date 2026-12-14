@@ -1,5 +1,5 @@
 .section {
-  width: 80%;
+  width: var(--page-width);
   margin: 3.75rem auto 0;
 }
 

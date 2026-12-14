@@ -18,6 +18,8 @@
   --content-max: 62rem;
   --narrow-max: 48rem;
   --nav-height: 5.5rem;
+  /* one side margin for the whole site: the nav bar and page content share these edges */
+  --page-width: min(90%, var(--page-max));
   --radius-card: 1.75rem;
   --radius-image: 0.5rem;
   --shadow-soft: 0 24px 64px rgba(6, 60, 92, 0.08);
@@ -51,7 +53,7 @@ body {
 }
 
 .home-shell {
-  width: 80%;
+  width: var(--page-width);
   margin-inline: auto;
 }
 
@@ -338,12 +340,12 @@ img {
 }
 
 .site-shell {
-  width: min(calc(100% - 2rem), var(--page-max));
+  width: var(--page-width);
   margin-inline: auto;
 }
 
 .site-shell--content {
-  width: min(calc(100% - 2rem), var(--content-max));
+  width: min(90%, var(--content-max));
   margin-inline: auto;
 }
 
@@ -1417,10 +1419,6 @@ img {
 }
 
 @media (max-width: 42rem) {
-  .about-page .site-shell {
-    width: 90%;
-  }
-
   .home-typewriter,
   .home-project-description,
   .home-adventure-description,

@@ -218,6 +218,11 @@ const rawProjectVisuals: Record<string, ProjectVisual> = {
     externalUrl:
       "https://drive.google.com/file/d/1b5t_8fD-CScdDZBTuY1iedaZggDWwi1r/view?usp=drive_link",
   },
+  "youth-nature-program": {
+    workImage: "/assets/youth-nature-program-work-half.webp",
+    externalUrl:
+      "https://drive.google.com/file/d/10pgSV58t9zlwwkXu11Nob2hrQ-4zVBlW/view?usp=drive_link",
+  },
   "embodied-ai": {
     workImage: "/assets/embodied-ai-work-half.webp",
     externalUrl: "https://cmu-embodied-ai.vercel.app/",

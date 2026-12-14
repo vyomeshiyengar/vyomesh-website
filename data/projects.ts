@@ -2,6 +2,17 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "youth-nature-program",
+    company: "Allegheny County Local Government Case Competition",
+    role: "Allegheny County Local Government Case Competition",
+    period: "November 2026",
+    tagline: "Designing an after-school nature program for youth mental health",
+    category: "Competitions",
+    ctaLabel: "GO TO DECK",
+    ctaKind: "external",
+    externalUrl: "https://drive.google.com/file/d/10pgSV58t9zlwwkXu11Nob2hrQ-4zVBlW/view?usp=drive_link",
+  },
+  {
     slug: "embodied-ai",
     company: "Embodied AI City Playbook",
     role: "School Project",

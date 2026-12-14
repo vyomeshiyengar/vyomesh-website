@@ -3,7 +3,7 @@
 }
 
 .shell {
-  width: 80%;
+  width: var(--page-width);
   margin-inline: auto;
 }
 

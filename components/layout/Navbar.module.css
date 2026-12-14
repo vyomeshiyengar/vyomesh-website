@@ -6,7 +6,7 @@
 }
 
 .shell {
-  width: 90%;
+  width: var(--page-width);
   margin-inline: auto;
 }
 

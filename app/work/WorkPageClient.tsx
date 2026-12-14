@@ -11,6 +11,7 @@ interface WorkPageClientProps {
 
 // Newest first
 const chronologicalOrder = [
+  "youth-nature-program",
   "embodied-ai",
   "policy-simulator",
   "capstone",
