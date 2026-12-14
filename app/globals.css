@@ -231,7 +231,7 @@ body {
 }
 
 .home-project-copy-link:hover .home-selection-icon {
-  transform: rotate(90deg) scale(1.03);
+  transform: rotate(45deg) scale(1.03);
   opacity: 0.8;
 }
 
@@ -491,7 +491,7 @@ img {
 }
 
 .case-hero-external-link:hover .case-hero-external-btn {
-  transform: rotate(90deg) scale(1.03);
+  transform: rotate(45deg) scale(1.03);
   opacity: 0.8;
 }
 
@@ -1077,7 +1077,7 @@ img {
 
 .work-card:hover .related-card__cta-btn,
 .related-grid .related-card:hover .related-card__cta-btn {
-  transform: rotate(90deg) scale(1.03);
+  transform: rotate(45deg) scale(1.03);
   opacity: 0.8;
 }
 
